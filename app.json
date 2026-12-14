@@ -1,28 +1,18 @@
 {
   "expo": {
-    "name": "VocabLockApp",
-    "slug": "VocabLockApp",
+    "name": "VocabLock",
+    "slug": "vocab-lock",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "com.baro.vocablock",
+      "entitlements": {
+        "com.apple.security.application-groups": [
+          "group.com.baro.vocablock"
+        ]
+      }
     },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    },
-    "plugins": [
-      "@bacons/apple-targets"
-    ]
+    "plugins": ["@bacons/apple-targets"]
   }
 }
