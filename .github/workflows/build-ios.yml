@@ -27,21 +27,27 @@ jobs:
       - name: Build Unsigned .app
         run: |
           cd ios
+          WORKSPACE=$(ls -d *.xcworkspace | head -n 1)
+          SCHEME="${WORKSPACE%.xcworkspace}"
+          echo "Building workspace: $WORKSPACE | scheme: $SCHEME"
           xcodebuild \
-            -workspace VocabLock.xcworkspace \
-            -scheme VocabLock \
+            -workspace "$WORKSPACE" \
+            -scheme "$SCHEME" \
             -configuration Release \
             -sdk iphoneos \
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ENTITLEMENTS="" \
             CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM=""
 
       - name: Package IPA
         run: |
           mkdir -p Payload
-          cp -r ios/build/Build/Products/Release-iphoneos/VocabLock.app Payload/
+          APP_PATH=$(find ios/build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          echo "Packaging app: $APP_PATH"
+          cp -r "$APP_PATH" Payload/
           zip -r VocabLock.ipa Payload
 
       - name: Upload IPA Artifact
