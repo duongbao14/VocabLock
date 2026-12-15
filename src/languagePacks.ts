@@ -95,6 +95,21 @@ export const CATEGORIES = [
 export const REMOTE_CATALOG_URL =
   "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/catalog.json";
 
+const LOCAL_PACK_FILES: Record<string, RemotePackItem[]> = {
+  pack_en_a1_a2: require("../packs/en_a1_a2.json"),
+  pack_en_b1_b2: require("../packs/en_b1_b2.json"),
+  pack_en_c1_c2: require("../packs/en_c1_c2.json"),
+  pack_ja_n5: require("../packs/ja_n5.json"),
+  pack_ja_n4_n3: require("../packs/ja_n4_n3.json"),
+  pack_ja_n2_n1: require("../packs/ja_n2_n1.json"),
+  pack_ko_topik1: require("../packs/ko_topik1.json"),
+  pack_ko_topik2_mid: require("../packs/ko_topik2_mid.json"),
+  pack_ko_topik2_high: require("../packs/ko_topik2_high.json"),
+  pack_zh_hsk1_2: require("../packs/zh_hsk1_2.json"),
+  pack_zh_hsk3_4: require("../packs/zh_hsk3_4.json"),
+  pack_zh_hsk5_6: require("../packs/zh_hsk5_6.json"),
+};
+
 export const LANGUAGES: LanguageMeta[] = [
   {
     code: "en",
@@ -331,9 +346,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "communication",
     titleVi: "Tiếng Anh Sơ cấp (A1–A2)",
     titleEn: "English Elementary (A1–A2)",
-    subtitleVi: "Từ vựng giao tiếp nền tảng tải từ máy chủ",
-    subtitleEn: "Core elementary vocabulary synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng giao tiếp nền tảng",
+    subtitleEn: "Core elementary vocabulary",
+    wordCount: (LOCAL_PACK_FILES.pack_en_a1_a2 || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_en_a1_a2 || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/en_a1_a2.json",
   },
@@ -345,9 +361,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "work",
     titleVi: "Tiếng Anh Trung cấp & Công việc (B1–B2)",
     titleEn: "English Intermediate & Work (B1–B2)",
-    subtitleVi: "Từ vựng công sở, tài chính, công nghệ tải từ máy chủ",
-    subtitleEn: "Workplace, finance & tech vocabulary synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng công sở, tài chính, công nghệ",
+    subtitleEn: "Workplace, finance & tech vocabulary",
+    wordCount: (LOCAL_PACK_FILES.pack_en_b1_b2 || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_en_b1_b2 || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/en_b1_b2.json",
   },
@@ -359,9 +376,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "exam",
     titleVi: "Tiếng Anh Cao cấp & IELTS (C1–C2)",
     titleEn: "English Advanced & IELTS (C1–C2)",
-    subtitleVi: "Từ vựng học thuật band 7.0+ tải từ máy chủ",
-    subtitleEn: "Band 7.0+ academic vocabulary synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng học thuật band 7.0+",
+    subtitleEn: "Band 7.0+ academic vocabulary",
+    wordCount: (LOCAL_PACK_FILES.pack_en_c1_c2 || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_en_c1_c2 || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/en_c1_c2.json",
   },
@@ -373,9 +391,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "communication",
     titleVi: "Tiếng Nhật Nhập môn (JLPT N5)",
     titleEn: "Japanese Beginner (JLPT N5)",
-    subtitleVi: "Từ vựng Kanji + Hiragana + Romaji N5 từ máy chủ",
-    subtitleEn: "JLPT N5 vocabulary synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng Kanji + Hiragana + Romaji N5",
+    subtitleEn: "JLPT N5 vocabulary",
+    wordCount: (LOCAL_PACK_FILES.pack_ja_n5 || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_ja_n5 || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ja_n5.json",
   },
@@ -387,9 +406,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "work",
     titleVi: "Tiếng Nhật Trung cấp & Công sở (N4–N3)",
     titleEn: "Japanese Intermediate (JLPT N4–N3)",
-    subtitleVi: "Từ vựng hội thoại đời sống & văn phòng từ máy chủ",
-    subtitleEn: "Daily & office Japanese vocabulary synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng hội thoại đời sống & văn phòng",
+    subtitleEn: "Daily & office Japanese vocabulary",
+    wordCount: (LOCAL_PACK_FILES.pack_ja_n4_n3 || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_ja_n4_n3 || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ja_n4_n3.json",
   },
@@ -401,9 +421,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "academic",
     titleVi: "Tiếng Nhật Cao cấp (JLPT N2–N1)",
     titleEn: "Japanese Advanced (JLPT N2–N1)",
-    subtitleVi: "Từ vựng thương mại, báo chí & kính ngữ từ máy chủ",
-    subtitleEn: "Advanced business & media Japanese synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng thương mại, báo chí & kính ngữ",
+    subtitleEn: "Advanced business & media Japanese",
+    wordCount: (LOCAL_PACK_FILES.pack_ja_n2_n1 || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_ja_n2_n1 || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ja_n2_n1.json",
   },
@@ -415,9 +436,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "communication",
     titleVi: "Tiếng Hàn Sơ cấp (TOPIK I)",
     titleEn: "Korean Beginner (TOPIK I)",
-    subtitleVi: "Từ vựng giao tiếp sinh hoạt TOPIK 1–2 từ máy chủ",
-    subtitleEn: "TOPIK I vocabulary synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng giao tiếp sinh hoạt TOPIK 1–2",
+    subtitleEn: "TOPIK I vocabulary",
+    wordCount: (LOCAL_PACK_FILES.pack_ko_topik1 || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_ko_topik1 || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ko_topik1.json",
   },
@@ -429,9 +451,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "work",
     titleVi: "Tiếng Hàn Trung cấp (TOPIK II 3–4)",
     titleEn: "Korean Intermediate (TOPIK II 3–4)",
-    subtitleVi: "Từ vựng công sở, du học và xã hội từ máy chủ",
-    subtitleEn: "Workplace & social Korean synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng công sở, du học và xã hội",
+    subtitleEn: "Workplace & social Korean",
+    wordCount: (LOCAL_PACK_FILES.pack_ko_topik2_mid || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_ko_topik2_mid || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ko_topik2_mid.json",
   },
@@ -443,9 +466,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "academic",
     titleVi: "Tiếng Hàn Cao cấp (TOPIK II 5–6)",
     titleEn: "Korean Advanced (TOPIK II 5–6)",
-    subtitleVi: "Từ vựng chuyên ngành & học thuật từ máy chủ",
-    subtitleEn: "Specialized & academic Korean synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng chuyên ngành & học thuật",
+    subtitleEn: "Specialized & academic Korean",
+    wordCount: (LOCAL_PACK_FILES.pack_ko_topik2_high || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_ko_topik2_high || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ko_topik2_high.json",
   },
@@ -457,9 +481,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "communication",
     titleVi: "Tiếng Trung Nhập môn (HSK 1–2)",
     titleEn: "Chinese Beginner (HSK 1–2)",
-    subtitleVi: "Chữ Hán giản thể + Pinyin HSK 1–2 từ máy chủ",
-    subtitleEn: "HSK 1–2 vocabulary synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Chữ Hán giản thể + Pinyin HSK 1–2",
+    subtitleEn: "HSK 1–2 vocabulary",
+    wordCount: (LOCAL_PACK_FILES.pack_zh_hsk1_2 || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_zh_hsk1_2 || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/zh_hsk1_2.json",
   },
@@ -471,9 +496,10 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "work",
     titleVi: "Tiếng Trung Thương mại (HSK 3–4)",
     titleEn: "Chinese Intermediate (HSK 3–4)",
-    subtitleVi: "Từ vựng giao tiếp, đặt hàng và công việc từ máy chủ",
-    subtitleEn: "Business & fluent Chinese synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng giao tiếp, đặt hàng và công việc",
+    subtitleEn: "Business & fluent Chinese",
+    wordCount: (LOCAL_PACK_FILES.pack_zh_hsk3_4 || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_zh_hsk3_4 || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/zh_hsk3_4.json",
   },
@@ -485,13 +511,26 @@ export const DEFAULT_PACK_CATALOG: LanguagePackMeta[] = [
     goalTag: "academic",
     titleVi: "Tiếng Trung Cao cấp (HSK 5–6)",
     titleEn: "Chinese Advanced (HSK 5–6)",
-    subtitleVi: "Từ vựng chuyên sâu và thành ngữ từ máy chủ",
-    subtitleEn: "Advanced Chinese & idioms synced from remote",
-    sizeLabel: "25 từ",
+    subtitleVi: "Từ vựng chuyên sâu và thành ngữ",
+    subtitleEn: "Advanced Chinese & idioms",
+    wordCount: (LOCAL_PACK_FILES.pack_zh_hsk5_6 || []).length,
+    sizeLabel: `${(LOCAL_PACK_FILES.pack_zh_hsk5_6 || []).length} từ`,
     remoteUrl:
       "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/zh_hsk5_6.json",
   },
 ];
+
+function sanitizePackItems(rawList: any[]): RemotePackItem[] {
+  return rawList
+    .filter((x: any) => x && x.word && x.meaning)
+    .map((x: any) => ({
+      word: String(x.word).trim(),
+      phonetic: String(x.phonetic || "").trim(),
+      meaning: String(x.meaning).trim(),
+      detail: String(x.detail || `(tv.) ${x.meaning}`).trim(),
+      category: String(x.category || "Cơ bản").trim(),
+    }));
+}
 
 export async function fetchRemoteCatalog(): Promise<LanguagePackMeta[]> {
   try {
@@ -517,45 +556,30 @@ export async function fetchPackItemsFromRemote(
 ): Promise<{ items: RemotePackItem[]; error?: string }> {
   try {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 8000);
+    const timer = setTimeout(() => controller.abort(), 6000);
     const res = await fetch(`${pack.remoteUrl}?t=${Date.now()}`, {
       signal: controller.signal,
     });
     clearTimeout(timer);
 
-    if (!res.ok) {
-      return {
-        items: [],
-        error: `Không tìm thấy tệp dữ liệu trên máy chủ (HTTP ${res.status}).`,
-      };
+    if (res.ok) {
+      const json = await res.json();
+      const rawList = Array.isArray(json) ? json : json?.words;
+      if (Array.isArray(rawList) && rawList.length > 0) {
+        return { items: sanitizePackItems(rawList) };
+      }
     }
+  } catch {}
 
-    const json = await res.json();
-    const rawList = Array.isArray(json) ? json : json?.words;
-    if (!Array.isArray(rawList) || rawList.length === 0) {
-      return {
-        items: [],
-        error: "Tệp JSON trên máy chủ đang trống hoặc sai cấu trúc mảng.",
-      };
-    }
-
-    const cleaned: RemotePackItem[] = rawList
-      .filter((x: any) => x && x.word && x.meaning)
-      .map((x: any) => ({
-        word: String(x.word).trim(),
-        phonetic: String(x.phonetic || "").trim(),
-        meaning: String(x.meaning).trim(),
-        detail: String(x.detail || `(tv.) ${x.meaning}`).trim(),
-        category: String(x.category || "Cơ bản").trim(),
-      }));
-
-    return { items: cleaned };
-  } catch {
-    return {
-      items: [],
-      error: "Không thể kết nối máy chủ tải từ vựng. Kiểm tra lại mạng Internet.",
-    };
+  const localFallback = LOCAL_PACK_FILES[pack.id];
+  if (Array.isArray(localFallback) && localFallback.length > 0) {
+    return { items: sanitizePackItems(localFallback) };
   }
+
+  return {
+    items: [],
+    error: `Chưa có dữ liệu cho gói ${pack.titleVi}. Hãy kiểm tra tệp packs/${pack.levelId}.json.`,
+  };
 }
 
 export const UI_TEXT = {
@@ -587,7 +611,7 @@ export const UI_TEXT = {
     soundDesc: "Phát âm hiệu ứng khi lật thẻ và chơi Mini-Game",
     activeCurriculumLabel: "Giáo trình đang áp dụng",
     reRunOnboardingBtn: "Phân lại giáo trình (Khảo sát đầu vào)",
-    openPackStoreBtn: "Tải giáo trình từ máy chủ vào SQLite",
+    openPackStoreBtn: "Tải giáo trình vào SQLite",
     closeBtn: "Đóng",
     widgetRefreshTitle: "Thời gian làm mới từ trong Widget",
     widgetRefreshDesc: "Tự động đổi sang từ mới ngoài màn hình khóa sau mỗi chu kỳ:",
@@ -603,9 +627,9 @@ export const UI_TEXT = {
     reminderSaveBtn: "Áp dụng lịch nhắc",
     obBadge: "THIẾT LẬP LỘ TRÌNH CÁ NHÂN HÓA",
     obStep1Title: "1. Bạn muốn học ngôn ngữ nào?",
-    obStep1Sub: "App không chứa từ cứng; dữ liệu sẽ tải trực tiếp vào SQLite.",
+    obStep1Sub: "Chọn ngôn ngữ để nạp dữ liệu từ vựng trực tiếp vào SQLite.",
     obStep2Title: "2. Trình độ hiện tại & Trình độ hướng tới",
-    obStep2Sub: "Chọn cấp độ để app tải đúng bộ từ vựng từ máy chủ.",
+    obStep2Sub: "Chọn cấp độ để app tải đúng bộ từ vựng tương ứng.",
     obStep3Title: "3. Mục đích học & Tốc độ mỗi ngày",
     obStep3Sub: "Giúp tối ưu từ vựng hiển thị ngoài màn hình khóa iPhone.",
     obDailyLabel: "Số từ mục tiêu mỗi ngày:",
@@ -640,7 +664,7 @@ export const UI_TEXT = {
     soundDesc: "Play sound cues when flipping cards and playing Mini-Games",
     activeCurriculumLabel: "Active Study Curriculum",
     reRunOnboardingBtn: "Re-assign Curriculum (Setup Wizard)",
-    openPackStoreBtn: "Download Remote Packs to SQLite",
+    openPackStoreBtn: "Load Packs into SQLite",
     closeBtn: "Done",
     widgetRefreshTitle: "Widget Word Refresh Interval",
     widgetRefreshDesc: "Rotate to the next word on your Lock Screen every:",
@@ -656,9 +680,9 @@ export const UI_TEXT = {
     reminderSaveBtn: "Apply Schedule",
     obBadge: "PERSONALIZED CURRICULUM SETUP",
     obStep1Title: "1. Which language do you want to learn?",
-    obStep1Sub: "Zero hardcoded words; courses download directly into SQLite.",
+    obStep1Sub: "Select a language to load vocabulary directly into SQLite.",
     obStep2Title: "2. Current & Target Proficiency Level",
-    obStep2Sub: "Select your tier so we download the matching remote pack.",
+    obStep2Sub: "Select your tier so we load the matching curriculum pack.",
     obStep3Title: "3. Learning Purpose & Daily Pace",
     obStep3Sub: "Optimizes which words rotate on your iPhone Lock Screen.",
     obDailyLabel: "Daily target words:",
