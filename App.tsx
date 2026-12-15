@@ -24,10 +24,9 @@ import * as Speech from "expo-speech";
 import { Ionicons } from "@expo/vector-icons";
 import {
   AppLangCode,
-  BUILTIN_STARTER_WORDS,
   CATEGORIES,
+  DEFAULT_PACK_CATALOG,
   LANGUAGES,
-  LANGUAGE_PACK_CATALOG,
   LangCode,
   LanguagePackMeta,
   STUDY_GOALS,
@@ -36,6 +35,7 @@ import {
   UserCurriculumProfile,
   VocabItem,
   fetchPackItemsFromRemote,
+  fetchRemoteCatalog,
   getGoalOptionByCode,
   getLanguageMeta,
   getLevelOptionById,
@@ -69,11 +69,11 @@ import {
 import { MiniGamesArena } from "./src/MiniGamesArena";
 
 const APP_GROUP = "group.com.baro.vocablock";
-const STORAGE_PREFS_KEY = "@vocablock_prefs_v6";
-const STORAGE_STATS_KEY = "@vocablock_stats_v6";
-const STORAGE_CURRICULUM_KEY = "@vocablock_curriculum_v1";
+const STORAGE_PREFS_KEY = "@vocablock_prefs_v7";
+const STORAGE_STATS_KEY = "@vocablock_stats_v7";
+const STORAGE_CURRICULUM_KEY = "@vocablock_curriculum_v2";
 
-const FREE_CUSTOM_WORD_LIMIT = 25;
+const FREE_CUSTOM_WORD_LIMIT = 50;
 
 type TabKey = "study" | "library" | "widget";
 type StudySubMode = "flashcard" | "games";
@@ -368,20 +368,19 @@ export default function App() {
   const [appLang, setAppLang] = useState<AppLangCode>("vi");
   const [activeLang, setActiveLang] = useState<LangCode>("en");
 
-  const [words, setWords] = useState<VocabItem[]>(BUILTIN_STARTER_WORDS);
+  const [words, setWords] = useState<VocabItem[]>([]);
   const [langCounts, setLangCounts] = useState<Record<LangCode, number>>({
-    en: BUILTIN_STARTER_WORDS.length,
+    en: 0,
     ja: 0,
     ko: 0,
     zh: 0,
   });
-  const [installedPacks, setInstalledPacks] = useState<string[]>([
-    "builtin_en",
-  ]);
+  const [packCatalog, setPackCatalog] =
+    useState<LanguagePackMeta[]>(DEFAULT_PACK_CATALOG);
+  const [installedPacks, setInstalledPacks] = useState<string[]>([]);
   const [customWordCount, setCustomWordCount] = useState(0);
   const [isLoaded, setIsLoaded] = useState(false);
 
-  // Cài đặt giao diện, Widget, Thời gian làm mới, Âm thanh & Thông báo nhắc học
   const [isDark, setIsDark] = useState(false);
   const [widgetMode, setWidgetMode] = useState<WidgetMode>("unlearned");
   const [widgetRefreshMinutes, setWidgetRefreshMinutes] =
@@ -421,6 +420,7 @@ export default function App() {
   const [downloadingPackId, setDownloadingPackId] = useState<string | null>(
     null
   );
+  const [isRefreshingCatalog, setIsRefreshingCatalog] = useState(false);
 
   // Thống kê chuỗi ngày học
   const [stats, setStats] = useState<DailyStats>({
@@ -431,15 +431,16 @@ export default function App() {
   });
   const [streakModalVisible, setStreakModalVisible] = useState(false);
 
-  // Tab 1: Thẻ lật 3D (không SRS) & 7 Mini-Games
+  // Tab 1: Thẻ lật 3D & 7 Mini-Games
   const [studySubMode, setStudySubMode] = useState<StudySubMode>("flashcard");
   const [studyFilter, setStudyFilter] = useState<StudyFilter>("unlearned");
   const [cardIndex, setCardIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
 
-  // Tab 2: Kho từ & Modal Thêm từ
+  // Tab 2: Kho từ & Modal Thêm từ theo trình độ
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("Tất cả");
+  const [selectedLevelFilter, setSelectedLevelFilter] = useState<string>("all");
   const [modalVisible, setModalVisible] = useState(false);
   const [addMode, setAddMode] = useState<"single" | "bulk">("single");
   const [newWord, setNewWord] = useState("");
@@ -447,6 +448,7 @@ export default function App() {
   const [newMeaning, setNewMeaning] = useState("");
   const [newDetail, setNewDetail] = useState("");
   const [newCategory, setNewCategory] = useState("Từ của tôi");
+  const [targetLevelId, setTargetLevelId] = useState<string>("en_a1_a2");
   const [bulkText, setBulkText] = useState("");
 
   const t = UI_TEXT[appLang];
@@ -454,7 +456,6 @@ export default function App() {
   const styles = useMemo(() => createStyles(theme, isDark), [theme, isDark]);
   const langMeta = useMemo(() => getLanguageMeta(activeLang), [activeLang]);
 
-  // Animation values
   const flipAnim = useRef(new Animated.Value(0)).current;
   const cardSlideX = useRef(new Animated.Value(0)).current;
   const cardOpacity = useRef(new Animated.Value(1)).current;
@@ -473,6 +474,16 @@ export default function App() {
     setLangCounts(counts);
     setInstalledPacks(packs);
     setCustomWordCount(customCnt);
+  }, []);
+
+  const syncCatalogFromServer = useCallback(async () => {
+    setIsRefreshingCatalog(true);
+    try {
+      const remoteList = await fetchRemoteCatalog();
+      setPackCatalog(remoteList);
+    } finally {
+      setIsRefreshingCatalog(false);
+    }
   }, []);
 
   useEffect(() => {
@@ -555,19 +566,28 @@ export default function App() {
         }
 
         setActiveLang(initialLang);
-        await refreshLanguageData(initialLang);
+        const defaultLv = getLevelsForLanguage(initialLang)[0];
+        if (defaultLv) setTargetLevelId(defaultLv.id);
+
+        await Promise.all([
+          refreshLanguageData(initialLang),
+          syncCatalogFromServer(),
+        ]);
       } catch (e) {
         console.log("Lỗi khởi tạo:", e);
       } finally {
         setIsLoaded(true);
       }
     })();
-  }, [refreshLanguageData]);
+  }, [refreshLanguageData, syncCatalogFromServer]);
 
   const handleSelectLanguage = async (nextLang: LangCode) => {
     if (nextLang === activeLang) return;
     playQuizSound("flip", soundEnabled);
     setActiveLang(nextLang);
+    setSelectedLevelFilter("all");
+    const firstLv = getLevelsForLanguage(nextLang)[0];
+    if (firstLv) setTargetLevelId(firstLv.id);
     setCardIndex(0);
     flipAnim.setValue(0);
     setIsFlipped(false);
@@ -581,17 +601,22 @@ export default function App() {
       const levelOpt = getLevelOptionById(obLevelId);
       const targetPackIds = levelOpt.recommendedPackIds;
       let totalInserted = 0;
+      let lastError = "";
 
       for (const pid of targetPackIds) {
-        const packMeta = LANGUAGE_PACK_CATALOG.find((p) => p.id === pid);
+        const packMeta = packCatalog.find((p) => p.id === pid);
         if (packMeta) {
-          const { items } = await fetchPackItemsFromRemote(packMeta);
-          const added = await installLanguagePack(
-            packMeta.id,
-            packMeta.lang,
-            items
-          );
-          totalInserted += added;
+          const { items, error } = await fetchPackItemsFromRemote(packMeta);
+          if (error) lastError = error;
+          if (items.length > 0) {
+            const added = await installLanguagePack(
+              packMeta.id,
+              packMeta.lang,
+              packMeta.levelId,
+              items
+            );
+            totalInserted += added;
+          }
         }
       }
 
@@ -618,26 +643,28 @@ export default function App() {
       });
 
       setActiveLang(obLang);
+      setTargetLevelId(obLevelId);
       setStudyFilter("unlearned");
       setCardIndex(0);
       flipAnim.setValue(0);
       setIsFlipped(false);
       await refreshLanguageData(obLang);
 
-      playQuizSound("celebrate", soundEnabled);
       setOnboardingVisible(false);
 
-      const selectedLangMeta = getLanguageMeta(obLang);
-      Alert.alert(
-        appLang === "vi"
-          ? "Đã phân giáo trình thành công"
-          : "Curriculum Assigned",
-        appLang === "vi"
-          ? `Lộ trình: ${selectedLangMeta.nameVi} (${levelOpt.code}) · Đã nạp ${totalInserted} từ vựng vào SQLite.`
-          : `Track: ${selectedLangMeta.nameEn} (${levelOpt.code}) · Loaded ${totalInserted} words into SQLite.`
-      );
-    } catch {
-      setOnboardingVisible(false);
+      if (totalInserted > 0) {
+        playQuizSound("celebrate", soundEnabled);
+        Alert.alert(
+          "Đã tải giáo trình vào SQLite",
+          `Đã nạp ${totalInserted} từ trình độ ${levelOpt.code} từ máy chủ.`
+        );
+      } else {
+        Alert.alert(
+          "Chưa có dữ liệu từ xa cho trình độ này",
+          lastError ||
+            "Bạn có thể đẩy file JSON lên thư mục packs/ trên GitHub hoặc bấm dấu + trong Kho từ để nhập hàng loạt vào SQLite."
+        );
+      }
     } finally {
       setIsApplyingCurriculum(false);
     }
@@ -647,26 +674,34 @@ export default function App() {
     if (downloadingPackId) return;
     setDownloadingPackId(pack.id);
     try {
-      const { items, source } = await fetchPackItemsFromRemote(pack);
-      const inserted = await installLanguagePack(pack.id, pack.lang, items);
+      const { items, error } = await fetchPackItemsFromRemote(pack);
+      if (items.length === 0) {
+        Alert.alert(
+          "Không tải được gói từ vựng",
+          error || "Tệp JSON trên máy chủ chưa có dữ liệu."
+        );
+        return;
+      }
+
+      const inserted = await installLanguagePack(
+        pack.id,
+        pack.lang,
+        pack.levelId,
+        items
+      );
       playQuizSound("celebrate", soundEnabled);
 
       setActiveLang(pack.lang);
+      setTargetLevelId(pack.levelId);
       setCardIndex(0);
       flipAnim.setValue(0);
       setIsFlipped(false);
       await refreshLanguageData(pack.lang);
 
       Alert.alert(
-        appLang === "vi" ? "Đã tải giáo trình" : "Pack Installed",
-        appLang === "vi"
-          ? `Đã nạp ${inserted} từ mới (${pack.titleVi}) vào SQLite${
-              source === "remote" ? " từ máy chủ từ xa" : ""
-            }.`
-          : `Added ${inserted} words (${pack.titleEn}) into SQLite.`
+        "Đã nạp vào SQLite",
+        `Đã thêm ${inserted} từ (${pack.titleVi}) vào cơ sở dữ liệu.`
       );
-    } catch {
-      Alert.alert("Lỗi", "Không thể tải gói từ vựng lúc này.");
     } finally {
       setDownloadingPackId(null);
     }
@@ -674,14 +709,12 @@ export default function App() {
 
   const handleRemovePack = (pack: LanguagePackMeta) => {
     Alert.alert(
-      appLang === "vi" ? "Gỡ gói giáo trình" : "Remove Pack",
-      appLang === "vi"
-        ? `Xóa toàn bộ từ thuộc gói "${pack.titleVi}" khỏi SQLite?`
-        : `Delete all words from "${pack.titleEn}"?`,
+      "Gỡ gói giáo trình",
+      `Xóa toàn bộ từ thuộc gói "${pack.titleVi}" khỏi SQLite?`,
       [
-        { text: appLang === "vi" ? "Hủy" : "Cancel", style: "cancel" },
+        { text: "Hủy", style: "cancel" },
         {
-          text: appLang === "vi" ? "Gỡ gói" : "Remove",
+          text: "Gỡ gói",
           style: "destructive",
           onPress: async () => {
             await removeLanguagePack(pack.id);
@@ -820,7 +853,6 @@ export default function App() {
     return finalList.slice(0, 24);
   }, [words, widgetMode]);
 
-  // Lưu cấu hình & đồng bộ Widget (bao gồm Chuỗi ngày học + Chu kỳ làm mới)
   const persistPrefsAndSyncWidget = useCallback(
     async (
       currentWords: VocabItem[],
@@ -890,14 +922,14 @@ export default function App() {
         if (showAlert) {
           Alert.alert(
             "Đã đồng bộ Widget",
-            `Đã đẩy ${payload.length} từ (${getLanguageMeta(currentLang).nameVi}) & chuỗi 🔥 ${currentStats.streak} ngày ra màn hình khóa.`
+            `Đã đẩy ${payload.length} từ & chuỗi 🔥 ${currentStats.streak} ngày ra màn hình khóa.`
           );
         }
       } catch {
         if (showAlert) {
           Alert.alert(
             "Đã lưu cấu hình Widget",
-            `Đã chuẩn bị ${payload.length} từ (${getLanguageMeta(currentLang).nameVi}) kèm chuỗi 🔥 ${currentStats.streak} ngày (làm mới mỗi ${refreshMins}p).`
+            `Đã chuẩn bị ${payload.length} từ kèm chuỗi 🔥 ${currentStats.streak} ngày (làm mới mỗi ${refreshMins}p).`
           );
         }
       }
@@ -964,7 +996,6 @@ export default function App() {
     }
   };
 
-  // Bộ thẻ 3D đơn giản (không còn cơ chế SRS)
   const studyDeck = useMemo(() => {
     if (studyFilter === "unlearned") {
       return words.filter((w) => !w.learned);
@@ -1005,7 +1036,6 @@ export default function App() {
     []
   );
 
-  // Đánh dấu thẻ 3D: Chưa thuộc (chuyển thẻ tiếp) hoặc Đã thuộc ✓
   const handleCardAction = (item: VocabItem, markMastered: boolean) => {
     recordStudyProgress(1);
     animateCardTransition(markMastered ? "right" : "left", () => {
@@ -1022,7 +1052,6 @@ export default function App() {
     });
   };
 
-  // ==================== THÊM TỪ ĐƠN LẺ & HÀNG LOẠT ====================
   const handleAddSingleWord = async () => {
     if (!isPro && customWordCount >= FREE_CUSTOM_WORD_LIMIT) {
       setModalVisible(false);
@@ -1043,6 +1072,7 @@ export default function App() {
     const item: VocabItem = {
       id: `custom_${Date.now()}`,
       lang: activeLang,
+      levelId: targetLevelId,
       packId: "custom",
       word: cleanWord,
       phonetic: newPhonetic.trim(),
@@ -1082,6 +1112,7 @@ export default function App() {
           return {
             id: `bulk_${Date.now()}_${idx}`,
             lang: activeLang,
+            levelId: targetLevelId,
             packId: "custom",
             word: w,
             phonetic: ph || "",
@@ -1100,6 +1131,7 @@ export default function App() {
         return {
           id: `bulk_${Date.now()}_${idx}`,
           lang: activeLang,
+          levelId: targetLevelId,
           packId: "custom",
           word: w,
           phonetic: "",
@@ -1113,7 +1145,7 @@ export default function App() {
         } as VocabItem;
       })
       .filter((x): x is VocabItem => x !== null);
-  }, [bulkText, newCategory, activeLang]);
+  }, [bulkText, newCategory, activeLang, targetLevelId]);
 
   const handleImportBulk = async () => {
     if (parsedBulkItems.length === 0) {
@@ -1136,9 +1168,10 @@ export default function App() {
     await refreshLanguageData(activeLang);
     setBulkText("");
     setModalVisible(false);
+    const lvMeta = getLevelOptionById(targetLevelId);
     Alert.alert(
       "Đã lưu vào SQLite",
-      `Đã nhập ${parsedBulkItems.length} từ vào cơ sở dữ liệu.`
+      `Đã nhập ${parsedBulkItems.length} từ vào trình độ ${lvMeta.code}.`
     );
   };
 
@@ -1164,12 +1197,18 @@ export default function App() {
         item.meaning.toLowerCase().includes(q) ||
         item.phonetic.toLowerCase().includes(q);
       if (!matchQuery) return false;
+      if (
+        selectedLevelFilter !== "all" &&
+        item.levelId !== selectedLevelFilter
+      ) {
+        return false;
+      }
       if (selectedCategory === "Tất cả") return true;
       if (selectedCategory === "Chưa thuộc") return !item.learned;
       if (selectedCategory === "Đã thuộc") return item.learned;
       return item.category === selectedCategory;
     });
-  }, [words, searchQuery, selectedCategory]);
+  }, [words, searchQuery, selectedCategory, selectedLevelFilter]);
 
   const frontRotateY = flipAnim.interpolate({
     inputRange: [0, 180],
@@ -1195,10 +1234,12 @@ export default function App() {
   );
 
   const activeLevelInfo = getLevelOptionById(curriculum.levelId);
-  const activeGoalInfo = getGoalOptionByCode(curriculum.goal);
   const currLangMeta = getLanguageMeta(curriculum.lang);
+  const currentLangLevels = useMemo(
+    () => getLevelsForLanguage(activeLang),
+    [activeLang]
+  );
 
-  // ==================== KHỐI THỜI GIAN LÀM MỚI WIDGET (5p / 15p / 30p / 60p) ====================
   const renderWidgetRefreshCard = () => (
     <View style={styles.featureCard}>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
@@ -1241,20 +1282,9 @@ export default function App() {
           );
         })}
       </View>
-
-      <Text style={styles.refreshFootnote}>
-        {appLang === "vi"
-          ? `24 từ trong hàng đợi sẽ luân phiên liên tục trong ${Math.round(
-              (24 * widgetRefreshMinutes) / 60
-            )} giờ ngoài màn hình khóa.`
-          : `24 queued words rotate continuously for ${Math.round(
-              (24 * widgetRefreshMinutes) / 60
-            )} hours on your Lock Screen.`}
-      </Text>
     </View>
   );
 
-  // ==================== KHỐI CÀI ĐẶT THÔNG BÁO NHẮC HỌC ====================
   const renderReminderSettingsCard = () => (
     <View style={styles.featureCard}>
       <View style={styles.reminderHeaderRow}>
@@ -1328,9 +1358,7 @@ export default function App() {
       <Text style={styles.inputLabel}>{t.reminderWindowLabel}</Text>
       <View style={styles.windowRow}>
         <View style={styles.timeStepperBox}>
-          <Text style={styles.timeStepperLabel}>
-            {appLang === "vi" ? "Từ" : "From"}
-          </Text>
+          <Text style={styles.timeStepperLabel}>Từ</Text>
           <View style={styles.timeStepperControls}>
             <TouchableOpacity
               style={styles.stepMiniBtn}
@@ -1376,9 +1404,7 @@ export default function App() {
         </View>
 
         <View style={styles.timeStepperBox}>
-          <Text style={styles.timeStepperLabel}>
-            {appLang === "vi" ? "Đến" : "To"}
-          </Text>
+          <Text style={styles.timeStepperLabel}>Đến</Text>
           <View style={styles.timeStepperControls}>
             <TouchableOpacity
               style={styles.stepMiniBtn}
@@ -1558,7 +1584,7 @@ export default function App() {
     </View>
   );
 
-  // ==================== TAB 1: HỌC TẬP (THẺ 3D ĐƠN GIẢN + 7 MINI-GAMES) ====================
+  // ==================== TAB 1: HỌC TẬP ====================
   const renderStudyTab = () => (
     <View style={styles.tabContent}>
       <TouchableOpacity
@@ -1573,14 +1599,12 @@ export default function App() {
           <Text style={styles.curriculumStripText} numberOfLines={1}>
             {t.curriculumBannerPrefix}: {currLangMeta.flag}{" "}
             {appLang === "vi" ? currLangMeta.nameVi : currLangMeta.nameEn} ·{" "}
-            {activeLevelInfo.code} ·{" "}
-            {appLang === "vi" ? activeGoalInfo.titleVi : activeGoalInfo.titleEn}
+            {activeLevelInfo.code}
           </Text>
         </View>
         <Text style={styles.curriculumStripAction}>{t.changeCurriculum}</Text>
       </TouchableOpacity>
 
-      {/* Chọn giữa Thẻ lật 3D và 7 Mini-Games */}
       <View style={styles.segmentedControl}>
         <TouchableOpacity
           style={[
@@ -1622,12 +1646,11 @@ export default function App() {
               studySubMode === "games" && styles.segmentTextActive,
             ]}
           >
-            {appLang === "vi" ? "Mini-Games (7)" : "Mini-Games (7)"}
+            Mini-Games (7)
           </Text>
         </TouchableOpacity>
       </View>
 
-      {/* Card Mục tiêu hôm nay */}
       <View style={styles.statsCard}>
         <View style={styles.statsTopRow}>
           <TouchableOpacity
@@ -1645,15 +1668,14 @@ export default function App() {
               <Text style={styles.statsValue}>
                 {todayReviewed}{" "}
                 <Text style={styles.statsTotal}>
-                  / {stats.dailyGoal} {t.wordsUnit} ·{" "}
-                  {appLang === "vi" ? "Chưa thuộc" : "Unlearned"}:{" "}
+                  / {stats.dailyGoal} {t.wordsUnit} · Chưa thuộc:{" "}
                   {unlearnedCount}
                 </Text>
               </Text>
             </View>
           </TouchableOpacity>
 
-          {studySubMode === "flashcard" && (
+          {studySubMode === "flashcard" && words.length > 0 && (
             <TouchableOpacity
               style={styles.filterPill}
               onPress={() => {
@@ -1696,25 +1718,35 @@ export default function App() {
             />
           </View>
           <Text style={styles.emptyTitle}>
-            {appLang === "vi"
-              ? `Chưa nạp giáo trình ${langMeta.nameVi}`
-              : `No ${langMeta.nameEn} pack loaded yet`}
+            SQLite chưa có từ vựng {langMeta.nameVi}
           </Text>
           <Text style={styles.emptySub}>
-            {appLang === "vi"
-              ? "Bấm nút bên dưới để tải gói giáo trình từ xa vào cơ sở dữ liệu SQLite."
-              : "Tap below to load the vocabulary curriculum into SQLite."}
+            Tải gói giáo trình từ máy chủ GitHub hoặc bấm Nhập hàng loạt để nạp
+            từ vựng vào SQLite.
           </Text>
-          <ScaleButton
-            style={styles.primaryBtn}
-            onPress={() => {
-              setPackFilterLang(activeLang);
-              setPackModalVisible(true);
-            }}
-          >
-            <Ionicons name="cloud-download" size={18} color="#FFFFFF" />
-            <Text style={styles.primaryBtnText}>{t.openPackStoreBtn}</Text>
-          </ScaleButton>
+          <View style={{ flexDirection: "row", gap: 10 }}>
+            <ScaleButton
+              style={styles.primaryBtn}
+              onPress={() => {
+                setPackFilterLang(activeLang);
+                setPackModalVisible(true);
+              }}
+            >
+              <Ionicons name="cloud-download" size={18} color="#FFFFFF" />
+              <Text style={styles.primaryBtnText}>Tải từ máy chủ</Text>
+            </ScaleButton>
+
+            <ScaleButton
+              style={[styles.primaryBtn, { backgroundColor: theme.green }]}
+              onPress={() => {
+                setAddMode("bulk");
+                setModalVisible(true);
+              }}
+            >
+              <Ionicons name="add-circle" size={18} color="#FFFFFF" />
+              <Text style={styles.primaryBtnText}>Nhập hàng loạt</Text>
+            </ScaleButton>
+          </View>
         </View>
       ) : studySubMode === "flashcard" ? (
         currentCard ? (
@@ -1728,7 +1760,6 @@ export default function App() {
                 },
               ]}
             >
-              {/* MẶT TRƯỚC THẺ */}
               <Animated.View
                 pointerEvents={isFlipped ? "none" : "auto"}
                 style={[
@@ -1743,7 +1774,9 @@ export default function App() {
                   <View style={styles.cardTopRow}>
                     <View style={styles.catBadgeSoft}>
                       <Text style={styles.catBadgeSoftText}>
-                        {currentCard.category}
+                        {currentCard.levelId
+                          ? getLevelOptionById(currentCard.levelId).code
+                          : currentCard.category}
                       </Text>
                     </View>
 
@@ -1778,9 +1811,7 @@ export default function App() {
                         color={theme.textBody}
                       />
                       <Text style={styles.flipHint}>
-                        {appLang === "vi"
-                          ? "Chạm thẻ để lật xem nghĩa & ví dụ"
-                          : "Tap card to flip & view meaning"}
+                        Chạm thẻ để lật xem nghĩa & ví dụ
                       </Text>
                     </View>
                   </View>
@@ -1791,7 +1822,6 @@ export default function App() {
                 </Pressable>
               </Animated.View>
 
-              {/* MẶT SAU THẺ */}
               <Animated.View
                 pointerEvents={isFlipped ? "auto" : "none"}
                 style={[
@@ -1863,19 +1893,14 @@ export default function App() {
               </Animated.View>
             </Animated.View>
 
-            {/* 2 nút điều hướng thẻ đơn giản */}
             <View style={styles.srsActionRow}>
               <View style={{ flex: 1 }}>
                 <ScaleButton
                   style={[styles.srsBtn, { backgroundColor: theme.amberText }]}
                   onPress={() => handleCardAction(currentCard, false)}
                 >
-                  <Text style={styles.srsBtnTitle}>
-                    {appLang === "vi" ? "Học tiếp →" : "Next Card →"}
-                  </Text>
-                  <Text style={styles.srsBtnSub}>
-                    {appLang === "vi" ? "Giữ lại để ôn sau" : "Keep in queue"}
-                  </Text>
+                  <Text style={styles.srsBtnTitle}>Học tiếp →</Text>
+                  <Text style={styles.srsBtnSub}>Giữ lại để ôn sau</Text>
                 </ScaleButton>
               </View>
 
@@ -1884,14 +1909,8 @@ export default function App() {
                   style={[styles.srsBtn, { backgroundColor: theme.green }]}
                   onPress={() => handleCardAction(currentCard, true)}
                 >
-                  <Text style={styles.srsBtnTitle}>
-                    {appLang === "vi" ? "Đã thuộc ✓" : "Mastered ✓"}
-                  </Text>
-                  <Text style={styles.srsBtnSub}>
-                    {appLang === "vi"
-                      ? "Đánh dấu hoàn thành"
-                      : "Mark as learned"}
-                  </Text>
+                  <Text style={styles.srsBtnTitle}>Đã thuộc ✓</Text>
+                  <Text style={styles.srsBtnSub}>Đánh dấu hoàn thành</Text>
                 </ScaleButton>
               </View>
             </View>
@@ -1902,14 +1921,11 @@ export default function App() {
               <Ionicons name="checkmark-done" size={34} color={theme.green} />
             </View>
             <Text style={styles.emptyTitle}>
-              {appLang === "vi"
-                ? "Bạn đã thuộc hết từ trong mục này!"
-                : "You mastered every word here!"}
+              Bạn đã thuộc hết từ trong mục này!
             </Text>
             <Text style={styles.emptySub}>
-              {appLang === "vi"
-                ? "Chuyển sang tab Mini-Games (7) để luyện phản xạ tốc độ hoặc tải thêm giáo trình mới."
-                : "Switch to Mini-Games (7) for speed drills or download new packs."}
+              Chuyển sang Mini-Games (7) để luyện phản xạ hoặc tải thêm giáo
+              trình mới.
             </Text>
             <ScaleButton
               style={styles.primaryBtn}
@@ -1920,7 +1936,6 @@ export default function App() {
           </View>
         )
       ) : (
-        /* SÂN CHƠI 7 MINI-GAMES TỐC ĐỘ */
         <MiniGamesArena
           words={words}
           activeLang={activeLang}
@@ -1934,7 +1949,7 @@ export default function App() {
     </View>
   );
 
-  // ==================== TAB 2: KHO TỪ ====================
+  // ==================== TAB 2: KHO TỪ THEO TRÌNH ĐỘ ====================
   const renderLibraryTab = () => (
     <View style={styles.tabContent}>
       <View style={styles.searchRow}>
@@ -1959,6 +1974,7 @@ export default function App() {
           onPress={() => {
             setPackFilterLang("all");
             setPackModalVisible(true);
+            syncCatalogFromServer();
           }}
         >
           <Ionicons name="cloud-download-outline" size={18} color="#FFFFFF" />
@@ -1968,7 +1984,7 @@ export default function App() {
         <ScaleButton
           style={styles.addBtn}
           onPress={() => {
-            setAddMode("single");
+            setAddMode("bulk");
             setModalVisible(true);
           }}
         >
@@ -1976,13 +1992,55 @@ export default function App() {
         </ScaleButton>
       </View>
 
-      <View style={{ height: 44 }}>
+      <View style={{ height: 42 }}>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+          <TouchableOpacity
+            style={[
+              styles.catChip,
+              selectedLevelFilter === "all" && styles.catChipActive,
+            ]}
+            onPress={() => setSelectedLevelFilter("all")}
+          >
+            <Text
+              style={[
+                styles.catChipText,
+                selectedLevelFilter === "all" && styles.catChipTextActive,
+              ]}
+            >
+              Mọi trình độ
+            </Text>
+          </TouchableOpacity>
+
+          {currentLangLevels.map((lv) => (
+            <TouchableOpacity
+              key={lv.id}
+              style={[
+                styles.catChip,
+                selectedLevelFilter === lv.id && styles.catChipActive,
+              ]}
+              onPress={() => setSelectedLevelFilter(lv.id)}
+            >
+              <Text
+                style={[
+                  styles.catChipText,
+                  selectedLevelFilter === lv.id && styles.catChipTextActive,
+                ]}
+              >
+                {lv.code}
+              </Text>
+            </TouchableOpacity>
+          ))}
+        </ScrollView>
+      </View>
+
+      <View style={{ height: 40 }}>
         <ScrollView horizontal showsHorizontalScrollIndicator={false}>
           {["Tất cả", "Chưa thuộc", "Đã thuộc", ...CATEGORIES].map((cat) => (
             <TouchableOpacity
               key={cat}
               style={[
                 styles.catChip,
+                { height: 32 },
                 selectedCategory === cat && styles.catChipActive,
               ]}
               onPress={() => setSelectedCategory(cat)}
@@ -1990,6 +2048,7 @@ export default function App() {
               <Text
                 style={[
                   styles.catChipText,
+                  { fontSize: 12 },
                   selectedCategory === cat && styles.catChipTextActive,
                 ]}
               >
@@ -2000,82 +2059,124 @@ export default function App() {
         </ScrollView>
       </View>
 
-      <FlatList
-        data={filteredLibrary}
-        keyExtractor={(item) => item.id}
-        showsVerticalScrollIndicator={false}
-        contentContainerStyle={{ paddingBottom: 24, paddingTop: 6 }}
-        renderItem={({ item }) => (
-          <TouchableOpacity
-            activeOpacity={0.88}
-            style={styles.wordCard}
-            onPress={() => speakWord(item.word)}
-            onLongPress={() => handleDeleteWord(item)}
+      {filteredLibrary.length === 0 ? (
+        <View style={styles.emptyBox}>
+          <Text style={styles.emptyTitle}>Chưa có từ nào ở mục này</Text>
+          <Text style={styles.emptySub}>
+            Bấm nút Giáo trình để tải từ máy chủ hoặc bấm dấu + để nhập hàng
+            loạt từ vựng vào trình độ này.
+          </Text>
+          <ScaleButton
+            style={styles.primaryBtn}
+            onPress={() => {
+              setAddMode("bulk");
+              setModalVisible(true);
+            }}
           >
-            <View style={styles.wordCardHeader}>
-              <View style={styles.wordTitleGroup}>
-                <Text style={styles.wordTitle}>{item.word}</Text>
-                <View style={styles.wordCatTag}>
-                  <Text style={styles.wordCatTagText}>{item.category}</Text>
+            <Ionicons name="add-circle" size={18} color="#FFFFFF" />
+            <Text style={styles.primaryBtnText}>Nhập hàng loạt ngay</Text>
+          </ScaleButton>
+        </View>
+      ) : (
+        <FlatList
+          data={filteredLibrary}
+          keyExtractor={(item) => item.id}
+          showsVerticalScrollIndicator={false}
+          contentContainerStyle={{ paddingBottom: 24, paddingTop: 6 }}
+          renderItem={({ item }) => (
+            <TouchableOpacity
+              activeOpacity={0.88}
+              style={styles.wordCard}
+              onPress={() => speakWord(item.word)}
+              onLongPress={() => handleDeleteWord(item)}
+            >
+              <View style={styles.wordCardHeader}>
+                <View style={styles.wordTitleGroup}>
+                  <Text style={styles.wordTitle}>{item.word}</Text>
+                  {item.levelId ? (
+                    <View style={styles.wordCatTag}>
+                      <Text style={styles.wordCatTagText}>
+                        {getLevelOptionById(item.levelId).code}
+                      </Text>
+                    </View>
+                  ) : null}
+                  <View style={styles.wordCatTag}>
+                    <Text style={styles.wordCatTagText}>{item.category}</Text>
+                  </View>
+                </View>
+
+                <View style={styles.wordActionsRight}>
+                  <TouchableOpacity
+                    style={[
+                      styles.statusBadge,
+                      item.learned && styles.statusBadgeDone,
+                    ]}
+                    onPress={() =>
+                      handleMarkWordLearned(item.id, !item.learned)
+                    }
+                  >
+                    <Text
+                      style={[
+                        styles.statusBadgeText,
+                        item.learned && { color: theme.green },
+                      ]}
+                    >
+                      {item.learned ? t.learnedBadge : t.learningBadge}
+                    </Text>
+                  </TouchableOpacity>
+
+                  <TouchableOpacity
+                    style={styles.deleteBtn}
+                    onPress={() => handleDeleteWord(item)}
+                  >
+                    <Ionicons
+                      name="trash-outline"
+                      size={17}
+                      color={theme.textMuted}
+                    />
+                  </TouchableOpacity>
                 </View>
               </View>
 
-              <View style={styles.wordActionsRight}>
-                <TouchableOpacity
-                  style={[
-                    styles.statusBadge,
-                    item.learned && styles.statusBadgeDone,
-                  ]}
-                  onPress={() => handleMarkWordLearned(item.id, !item.learned)}
-                >
-                  <Text
-                    style={[
-                      styles.statusBadgeText,
-                      item.learned && { color: theme.green },
-                    ]}
-                  >
-                    {item.learned ? t.learnedBadge : t.learningBadge}
-                  </Text>
-                </TouchableOpacity>
+              {item.phonetic ? (
+                <Text style={styles.wordPhonetic}>{item.phonetic}</Text>
+              ) : null}
 
-                <TouchableOpacity
-                  style={styles.deleteBtn}
-                  onPress={() => handleDeleteWord(item)}
-                >
-                  <Ionicons
-                    name="trash-outline"
-                    size={17}
-                    color={theme.textMuted}
-                  />
-                </TouchableOpacity>
+              <View style={styles.wordMeaningRow}>
+                <Text style={styles.wordMeaning}>{item.meaning}</Text>
               </View>
-            </View>
 
-            {item.phonetic ? (
-              <Text style={styles.wordPhonetic}>{item.phonetic}</Text>
-            ) : null}
-
-            <View style={styles.wordMeaningRow}>
-              <Text style={styles.wordMeaning}>{item.meaning}</Text>
-            </View>
-
-            <Text style={styles.wordDetail}>
-              {renderFormattedDetail(
-                item.detail,
-                styles.wordDetail,
-                styles.wordDetailBold
-              )}
-            </Text>
-          </TouchableOpacity>
-        )}
-      />
+              <Text style={styles.wordDetail}>
+                {renderFormattedDetail(
+                  item.detail,
+                  styles.wordDetail,
+                  styles.wordDetailBold
+                )}
+              </Text>
+            </TouchableOpacity>
+          )}
+        />
+      )}
     </View>
   );
 
-  // ==================== TAB 3: WIDGET (CÓ CHUỖI NGÀY HỌC) & NHẮC HỌC ====================
+  // ==================== TAB 3: WIDGET & NHẮC HỌC ====================
   const renderWidgetTab = () => {
-    const leftPreview = widgetQueue[0] || BUILTIN_STARTER_WORDS[0];
-    const rightPreview = widgetQueue[1] || BUILTIN_STARTER_WORDS[1];
+    const leftPreview = widgetQueue[0] || {
+      id: "empty_1",
+      lang: activeLang,
+      packId: "",
+      word: "VocabLock",
+      phonetic: "",
+      meaning: "Tải gói giáo trình để hiển thị từ",
+      detail: "(ex.) Mở tab Kho từ -> Giáo trình",
+      category: "Cơ bản",
+      learned: false,
+      createdAt: 0,
+      srsLevel: 0,
+      nextReviewAt: 0,
+    };
+    const rightPreview = widgetQueue[1] || leftPreview;
 
     return (
       <ScrollView
@@ -2088,7 +2189,6 @@ export default function App() {
           {appLang === "vi" ? langMeta.nameVi : langMeta.nameEn})
         </Text>
 
-        {/* Mô phỏng Màn hình khóa iPhone kèm Chuỗi ngày học */}
         <View style={styles.lockScreenMock}>
           <View style={styles.lockDecorBlob} />
           <View style={styles.lockDateRow}>
@@ -2097,7 +2197,6 @@ export default function App() {
           </View>
           <Text style={styles.mockClock}>23:45</Text>
 
-          {/* Thanh hiển thị Chuỗi ngày học trên Lock Screen Widget */}
           <View style={styles.lockStreakWidgetBar}>
             <View style={{ flexDirection: "row", alignItems: "center", gap: 5 }}>
               <Ionicons name="flame" size={14} color="#FBBF24" />
@@ -2288,35 +2387,6 @@ export default function App() {
 
         <Text style={styles.sectionTitle}>{t.reminderSectionTitle}</Text>
         {renderReminderSettingsCard()}
-
-        <TouchableOpacity
-          activeOpacity={0.9}
-          style={styles.proBannerCard}
-          onPress={() => setPaywallVisible(true)}
-        >
-          <View style={styles.proBannerLeft}>
-            <View style={styles.proCrownIcon}>
-              <Ionicons
-                name="diamond"
-                size={20}
-                color={isDark ? "#FBBF24" : "#D97706"}
-              />
-            </View>
-            <View style={{ flex: 1 }}>
-              <Text style={styles.proBannerTitle}>
-                {isPro
-                  ? "Đang kích hoạt VocabLock Pro"
-                  : "Nâng cấp VocabLock Pro"}
-              </Text>
-              <Text style={styles.proBannerSub}>
-                {isPro
-                  ? "Đã mở khóa thêm từ không giới hạn & ẩn nghĩa Widget."
-                  : `Bản miễn phí (${customWordCount}/${FREE_CUSTOM_WORD_LIMIT} từ tự thêm).`}
-              </Text>
-            </View>
-          </View>
-          <Ionicons name="chevron-forward" size={18} color={theme.textMuted} />
-        </TouchableOpacity>
       </ScrollView>
     );
   };
@@ -2325,18 +2395,12 @@ export default function App() {
     <SafeAreaView style={styles.outerShell}>
       <StatusBar barStyle={isDark ? "light-content" : "dark-content"} />
       <View style={styles.appFrame}>
-        {/* Top Header */}
         <View style={styles.topHeader}>
           <View style={styles.brandRow}>
             <View style={styles.logoMark}>
               <Ionicons name="book-outline" size={18} color="#FFFFFF" />
             </View>
             <Text style={styles.appTitle}>VocabLock</Text>
-            {isPro && (
-              <View style={styles.proPillAmber}>
-                <Text style={styles.proPillAmberText}>PRO</Text>
-              </View>
-            )}
           </View>
 
           <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
@@ -2353,7 +2417,6 @@ export default function App() {
             <TouchableOpacity
               style={styles.settingsHeaderBtn}
               onPress={() => setSettingsModalVisible(true)}
-              accessibilityLabel="Mở cài đặt"
             >
               <Ionicons
                 name="settings-outline"
@@ -2364,7 +2427,6 @@ export default function App() {
           </View>
         </View>
 
-        {/* Thanh chuyển nhanh 4 ngôn ngữ */}
         <View style={styles.langBar}>
           {LANGUAGES.map((lang) => {
             const active = activeLang === lang.code;
@@ -2405,7 +2467,6 @@ export default function App() {
           })}
         </View>
 
-        {/* Nội dung Tab */}
         <Animated.View
           style={{
             flex: 1,
@@ -2418,7 +2479,6 @@ export default function App() {
           {activeTab === "widget" && renderWidgetTab()}
         </Animated.View>
 
-        {/* Bottom Tab Bar */}
         <View style={styles.bottomBar}>
           {[
             {
@@ -2466,7 +2526,7 @@ export default function App() {
           })}
         </View>
 
-        {/* ==================== 1. MODAL CÀI ĐẶT ==================== */}
+        {/* ==================== MODAL CÀI ĐẶT ==================== */}
         <Modal
           visible={settingsModalVisible}
           animationType="slide"
@@ -2505,10 +2565,7 @@ export default function App() {
                       styles.segmentBtn,
                       appLang === "vi" && styles.segmentBtnActive,
                     ]}
-                    onPress={() => {
-                      playQuizSound("flip", soundEnabled);
-                      setAppLang("vi");
-                    }}
+                    onPress={() => setAppLang("vi")}
                   >
                     <Text
                       style={[
@@ -2525,10 +2582,7 @@ export default function App() {
                       styles.segmentBtn,
                       appLang === "en" && styles.segmentBtnActive,
                     ]}
-                    onPress={() => {
-                      playQuizSound("flip", soundEnabled);
-                      setAppLang("en");
-                    }}
+                    onPress={() => setAppLang("en")}
                   >
                     <Text
                       style={[
@@ -2570,13 +2624,6 @@ export default function App() {
                             {langCounts[lang.code] || 0} {t.wordsUnit}
                           </Text>
                         </View>
-                        {selected && (
-                          <Ionicons
-                            name="checkmark-circle"
-                            size={18}
-                            color={theme.primary}
-                          />
-                        )}
                       </TouchableOpacity>
                     );
                   })}
@@ -2591,10 +2638,7 @@ export default function App() {
                       styles.segmentBtn,
                       !isDark && styles.segmentBtnActive,
                     ]}
-                    onPress={() => {
-                      playQuizSound("flip", soundEnabled);
-                      setIsDark(false);
-                    }}
+                    onPress={() => setIsDark(false)}
                   >
                     <Ionicons
                       name="sunny"
@@ -2616,10 +2660,7 @@ export default function App() {
                       styles.segmentBtn,
                       isDark && styles.segmentBtnActive,
                     ]}
-                    onPress={() => {
-                      playQuizSound("flip", soundEnabled);
-                      setIsDark(true);
-                    }}
+                    onPress={() => setIsDark(true)}
                   >
                     <Ionicons
                       name="moon"
@@ -2689,38 +2730,31 @@ export default function App() {
                   <Text style={styles.modeDesc}>
                     {appLang === "vi"
                       ? activeLevelInfo.titleVi
-                      : activeLevelInfo.titleEn}{" "}
-                    (
-                    {appLang === "vi"
-                      ? activeGoalInfo.titleVi
-                      : activeGoalInfo.titleEn}
-                    )
+                      : activeLevelInfo.titleEn}
                   </Text>
 
-                  <View style={{ flexDirection: "row", gap: 8, marginTop: 12 }}>
-                    <TouchableOpacity
-                      style={[
-                        styles.downloadPackBtn,
-                        { backgroundColor: theme.primary },
-                      ]}
-                      onPress={() => {
-                        setSettingsModalVisible(false);
-                        setOnboardingVisible(true);
-                      }}
-                    >
-                      <Ionicons name="compass" size={16} color="#FFFFFF" />
-                      <Text style={styles.downloadPackText}>
-                        {t.reRunOnboardingBtn}
-                      </Text>
-                    </TouchableOpacity>
-                  </View>
+                  <TouchableOpacity
+                    style={[
+                      styles.downloadPackBtn,
+                      { backgroundColor: theme.primary, marginTop: 12 },
+                    ]}
+                    onPress={() => {
+                      setSettingsModalVisible(false);
+                      setOnboardingVisible(true);
+                    }}
+                  >
+                    <Ionicons name="compass" size={16} color="#FFFFFF" />
+                    <Text style={styles.downloadPackText}>
+                      {t.reRunOnboardingBtn}
+                    </Text>
+                  </TouchableOpacity>
                 </View>
               </ScrollView>
             </View>
           </KeyboardAvoidingView>
         </Modal>
 
-        {/* ==================== 2. PHẦN MỞ ĐẦU PHÂN GIÁO TRÌNH ==================== */}
+        {/* ==================== PHẦN MỞ ĐẦU PHÂN GIÁO TRÌNH ==================== */}
         <Modal
           visible={onboardingVisible}
           animationType="slide"
@@ -2763,7 +2797,6 @@ export default function App() {
                           selected && styles.obLangCardActive,
                         ]}
                         onPress={() => {
-                          playQuizSound("flip", soundEnabled);
                           setObLang(lang.code);
                           const firstLevel = getLevelsForLanguage(lang.code)[0];
                           if (firstLevel) setObLevelId(firstLevel.id);
@@ -2804,10 +2837,7 @@ export default function App() {
                         styles.obLevelCard,
                         selected && styles.obLevelCardActive,
                       ]}
-                      onPress={() => {
-                        playQuizSound("flip", soundEnabled);
-                        setObLevelId(lv.id);
-                      }}
+                      onPress={() => setObLevelId(lv.id)}
                     >
                       <View style={styles.obLevelHeader}>
                         <View
@@ -2859,10 +2889,7 @@ export default function App() {
                         styles.obGoalRow,
                         selected && styles.obLevelCardActive,
                       ]}
-                      onPress={() => {
-                        playQuizSound("flip", soundEnabled);
-                        setObGoal(g.code);
-                      }}
+                      onPress={() => setObGoal(g.code)}
                     >
                       <View
                         style={[
@@ -2887,14 +2914,6 @@ export default function App() {
                         <Text style={styles.modeDesc}>
                           {appLang === "vi" ? g.descVi : g.descEn}
                         </Text>
-                      </View>
-                      <View
-                        style={[
-                          styles.radioOuter,
-                          selected && styles.radioOuterActive,
-                        ]}
-                      >
-                        {selected && <View style={styles.radioInner} />}
                       </View>
                     </TouchableOpacity>
                   );
@@ -2958,7 +2977,7 @@ export default function App() {
           </SafeAreaView>
         </Modal>
 
-        {/* ==================== 3. MODAL KHO GÓI GIÁO TRÌNH ==================== */}
+        {/* ==================== MODAL KHO GIÁO TRÌNH TỪ XA ==================== */}
         <Modal visible={packModalVisible} animationType="slide" transparent>
           <View style={styles.modalOverlay}>
             <View style={[styles.modalBox, { maxHeight: "86%" }]}>
@@ -2966,19 +2985,32 @@ export default function App() {
               <View style={styles.packModalHeader}>
                 <View>
                   <Text style={styles.dialogTitle}>
-                    Kho giáo trình (SQLite)
+                    Kho giáo trình từ xa (SQLite)
                   </Text>
                   <Text style={styles.modeDesc}>
-                    Tải gói từ vựng theo trình độ & mục tiêu vào SQLite
+                    Tải dữ liệu từ GitHub packs/ trực tiếp vào SQLite
                   </Text>
                 </View>
-                <TouchableOpacity onPress={() => setPackModalVisible(false)}>
-                  <Ionicons
-                    name="close-circle"
-                    size={26}
-                    color={theme.textMuted}
-                  />
-                </TouchableOpacity>
+                <View style={{ flexDirection: "row", gap: 10 }}>
+                  <TouchableOpacity onPress={syncCatalogFromServer}>
+                    {isRefreshingCatalog ? (
+                      <ActivityIndicator size="small" color={theme.primary} />
+                    ) : (
+                      <Ionicons
+                        name="refresh-circle"
+                        size={26}
+                        color={theme.primary}
+                      />
+                    )}
+                  </TouchableOpacity>
+                  <TouchableOpacity onPress={() => setPackModalVisible(false)}>
+                    <Ionicons
+                      name="close-circle"
+                      size={26}
+                      color={theme.textMuted}
+                    />
+                  </TouchableOpacity>
+                </View>
               </View>
 
               <View style={{ height: 42, marginTop: 10 }}>
@@ -3016,118 +3048,110 @@ export default function App() {
                 showsVerticalScrollIndicator={false}
                 style={{ marginTop: 8 }}
               >
-                {LANGUAGE_PACK_CATALOG.filter(
-                  (p) => packFilterLang === "all" || p.lang === packFilterLang
-                ).map((pack) => {
-                  const meta = getLanguageMeta(pack.lang);
-                  const isInstalled = installedPacks.includes(pack.id);
-                  const isDownloading = downloadingPackId === pack.id;
+                {packCatalog
+                  .filter(
+                    (p) => packFilterLang === "all" || p.lang === packFilterLang
+                  )
+                  .map((pack) => {
+                    const meta = getLanguageMeta(pack.lang);
+                    const isInstalled = installedPacks.includes(pack.id);
+                    const isDownloading = downloadingPackId === pack.id;
 
-                  return (
-                    <View key={pack.id} style={styles.packCard}>
-                      <View style={styles.packCardTop}>
-                        <Text style={styles.packFlag}>{meta.flag}</Text>
-                        <View style={{ flex: 1 }}>
-                          <Text style={styles.modeTitle}>
-                            {appLang === "vi" ? pack.titleVi : pack.titleEn}
-                          </Text>
-                          <Text style={styles.modeDesc}>
-                            {appLang === "vi"
-                              ? pack.subtitleVi
-                              : pack.subtitleEn}
-                          </Text>
-                          <View style={styles.packMetaRow}>
-                            <View style={styles.wordCatTag}>
-                              <Text style={styles.wordCatTagText}>
-                                {pack.levelTag}
+                    return (
+                      <View key={pack.id} style={styles.packCard}>
+                        <View style={styles.packCardTop}>
+                          <Text style={styles.packFlag}>{meta.flag}</Text>
+                          <View style={{ flex: 1 }}>
+                            <Text style={styles.modeTitle}>
+                              {appLang === "vi" ? pack.titleVi : pack.titleEn}
+                            </Text>
+                            <Text style={styles.modeDesc}>
+                              {appLang === "vi"
+                                ? pack.subtitleVi
+                                : pack.subtitleEn}
+                            </Text>
+                            <View style={styles.packMetaRow}>
+                              <View style={styles.wordCatTag}>
+                                <Text style={styles.wordCatTagText}>
+                                  {pack.levelTag}
+                                </Text>
+                              </View>
+                              <Text style={styles.packSizeText}>
+                                {pack.wordCount
+                                  ? `${pack.wordCount} từ`
+                                  : pack.sizeLabel}
                               </Text>
                             </View>
-                            <Text style={styles.packSizeText}>
-                              {pack.sizeLabel}
-                            </Text>
                           </View>
                         </View>
-                      </View>
 
-                      <View style={styles.packBtnRow}>
-                        {isInstalled ? (
-                          <>
-                            <View style={styles.installedBadge}>
-                              <Ionicons
-                                name="checkmark-circle"
-                                size={16}
-                                color={theme.green}
-                              />
-                              <Text style={styles.installedText}>
-                                Đã lưu trong SQLite
-                              </Text>
-                            </View>
-
-                            <TouchableOpacity
-                              style={styles.removePackBtn}
-                              onPress={() => handleRemovePack(pack)}
-                            >
-                              <Text style={styles.removePackText}>Gỡ gói</Text>
-                            </TouchableOpacity>
-                          </>
-                        ) : (
-                          <TouchableOpacity
-                            style={styles.downloadPackBtn}
-                            disabled={isDownloading}
-                            onPress={() => handleInstallRemotePack(pack)}
-                          >
-                            {isDownloading ? (
-                              <ActivityIndicator size="small" color="#FFFFFF" />
-                            ) : (
-                              <>
+                        <View style={styles.packBtnRow}>
+                          {isInstalled ? (
+                            <>
+                              <View style={styles.installedBadge}>
                                 <Ionicons
-                                  name="cloud-download-outline"
+                                  name="checkmark-circle"
                                   size={16}
+                                  color={theme.green}
+                                />
+                                <Text style={styles.installedText}>
+                                  Đã lưu trong SQLite
+                                </Text>
+                              </View>
+
+                              <TouchableOpacity
+                                style={styles.removePackBtn}
+                                onPress={() => handleRemovePack(pack)}
+                              >
+                                <Text style={styles.removePackText}>
+                                  Gỡ gói
+                                </Text>
+                              </TouchableOpacity>
+                            </>
+                          ) : (
+                            <TouchableOpacity
+                              style={styles.downloadPackBtn}
+                              disabled={isDownloading}
+                              onPress={() => handleInstallRemotePack(pack)}
+                            >
+                              {isDownloading ? (
+                                <ActivityIndicator
+                                  size="small"
                                   color="#FFFFFF"
                                 />
-                                <Text style={styles.downloadPackText}>
-                                  Tải giáo trình vào SQLite
-                                </Text>
-                              </>
-                            )}
-                          </TouchableOpacity>
-                        )}
+                              ) : (
+                                <>
+                                  <Ionicons
+                                    name="cloud-download-outline"
+                                    size={16}
+                                    color="#FFFFFF"
+                                  />
+                                  <Text style={styles.downloadPackText}>
+                                    Tải từ máy chủ vào SQLite
+                                  </Text>
+                                </>
+                              )}
+                            </TouchableOpacity>
+                          )}
+                        </View>
                       </View>
-                    </View>
-                  );
-                })}
+                    );
+                  })}
               </ScrollView>
             </View>
           </View>
         </Modal>
 
-        {/* ==================== 4. MODAL THÊM TỪ ==================== */}
+        {/* ==================== MODAL THÊM TỪ THEO TRÌNH ĐỘ ==================== */}
         <Modal visible={modalVisible} animationType="slide" transparent>
           <KeyboardAvoidingView
             behavior={Platform.OS === "ios" ? "padding" : "height"}
             style={styles.modalOverlay}
           >
-            <View style={styles.modalBox}>
+            <View style={[styles.modalBox, { maxHeight: "90%" }]}>
               <View style={styles.modalHandle} />
 
               <View style={styles.segmentedControl}>
-                <TouchableOpacity
-                  style={[
-                    styles.segmentBtn,
-                    addMode === "single" && styles.segmentBtnActive,
-                  ]}
-                  onPress={() => setAddMode("single")}
-                >
-                  <Text
-                    style={[
-                      styles.segmentText,
-                      addMode === "single" && styles.segmentTextActive,
-                    ]}
-                  >
-                    Thêm từng từ ({langMeta.flag})
-                  </Text>
-                </TouchableOpacity>
-
                 <TouchableOpacity
                   style={[
                     styles.segmentBtn,
@@ -3141,9 +3165,51 @@ export default function App() {
                       addMode === "bulk" && styles.segmentTextActive,
                     ]}
                   >
-                    Nhập hàng loạt
+                    Nhập hàng loạt ({langMeta.flag})
                   </Text>
                 </TouchableOpacity>
+
+                <TouchableOpacity
+                  style={[
+                    styles.segmentBtn,
+                    addMode === "single" && styles.segmentBtnActive,
+                  ]}
+                  onPress={() => setAddMode("single")}
+                >
+                  <Text
+                    style={[
+                      styles.segmentText,
+                      addMode === "single" && styles.segmentTextActive,
+                    ]}
+                  >
+                    Thêm từng từ
+                  </Text>
+                </TouchableOpacity>
+              </View>
+
+              <Text style={styles.inputLabel}>
+                Lưu vào Trình độ ({langMeta.nameVi}) *
+              </Text>
+              <View style={styles.modalCatRow}>
+                {currentLangLevels.map((lv) => (
+                  <TouchableOpacity
+                    key={lv.id}
+                    style={[
+                      styles.catChip,
+                      targetLevelId === lv.id && styles.catChipActive,
+                    ]}
+                    onPress={() => setTargetLevelId(lv.id)}
+                  >
+                    <Text
+                      style={[
+                        styles.catChipText,
+                        targetLevelId === lv.id && styles.catChipTextActive,
+                      ]}
+                    >
+                      {lv.code}
+                    </Text>
+                  </TouchableOpacity>
+                ))}
               </View>
 
               {addMode === "single" ? (
@@ -3185,7 +3251,7 @@ export default function App() {
                   <TextInput
                     style={[
                       styles.modalInput,
-                      { height: 64, textAlignVertical: "top" },
+                      { height: 60, textAlignVertical: "top" },
                     ]}
                     placeholder="Nhập câu ví dụ minh họa..."
                     placeholderTextColor={theme.textMuted}
@@ -3220,9 +3286,9 @@ export default function App() {
                   <TextInput
                     style={[
                       styles.modalInput,
-                      { height: 125, textAlignVertical: "top" },
+                      { height: 120, textAlignVertical: "top" },
                     ]}
-                    placeholder="Mỗi từ 1 dòng ngăn cách bởi dấu |"
+                    placeholder="Dán danh sách hàng trăm từ (mỗi từ 1 dòng)..."
                     placeholderTextColor={theme.textMuted}
                     multiline
                     value={bulkText}
@@ -3235,7 +3301,7 @@ export default function App() {
                 </>
               )}
 
-              <Text style={styles.inputLabel}>Chủ đề lưu trữ</Text>
+              <Text style={styles.inputLabel}>Chủ đề</Text>
               <View style={styles.modalCatRow}>
                 {CATEGORIES.map((cat) => (
                   <TouchableOpacity
@@ -3274,7 +3340,7 @@ export default function App() {
                   <Text style={styles.btnSaveText}>
                     {addMode === "single"
                       ? "Lưu vào SQLite"
-                      : `Nhập ${parsedBulkItems.length} từ`}
+                      : `Nạp ${parsedBulkItems.length} từ`}
                   </Text>
                 </TouchableOpacity>
               </View>
@@ -3282,7 +3348,7 @@ export default function App() {
           </KeyboardAvoidingView>
         </Modal>
 
-        {/* ==================== 5. MODAL CHUỖI NGÀY HỌC ==================== */}
+        {/* ==================== MODAL CHUỖI NGÀY HỌC ==================== */}
         <Modal visible={streakModalVisible} animationType="fade" transparent>
           <View style={styles.centerOverlay}>
             <View style={styles.dialogBox}>
@@ -3378,7 +3444,7 @@ export default function App() {
           </View>
         </Modal>
 
-        {/* ==================== 6. MODAL PAYWALL PRO ==================== */}
+        {/* ==================== MODAL PAYWALL PRO ==================== */}
         <Modal visible={paywallVisible} animationType="slide" transparent>
           <View style={styles.centerOverlay}>
             <View style={styles.dialogBox}>
@@ -3393,24 +3459,8 @@ export default function App() {
                 Mở khóa VocabLock Pro
               </Text>
               <Text style={[styles.dialogSub, { textAlign: "center" }]}>
-                Học không giới hạn đa ngôn ngữ ngay trên màn hình khóa
+                Nạp không giới hạn từ vựng vào SQLite & ẩn nghĩa Widget
               </Text>
-
-              {[
-                "Thêm & nhập hàng loạt từ vựng không giới hạn",
-                "Bật chế độ Ẩn nghĩa tiếng Việt trên Widget",
-                "Tải toàn bộ giáo trình Anh, Nhật, Hàn, Trung",
-                "Mở khóa toàn bộ 7 Mini-Games phản xạ tốc độ",
-              ].map((benefit, idx) => (
-                <View key={idx} style={styles.benefitRow}>
-                  <Ionicons
-                    name="checkmark-circle"
-                    size={18}
-                    color={theme.green}
-                  />
-                  <Text style={styles.benefitText}>{benefit}</Text>
-                </View>
-              ))}
 
               <View style={styles.planRow}>
                 <TouchableOpacity
@@ -3680,7 +3730,6 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
     },
     trackSegmentFilled: { backgroundColor: theme.primary },
 
-    // Flashcard 3D
     flashcardWrapper: {
       flex: 1,
       justifyContent: "space-between",
@@ -3819,11 +3868,6 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
       paddingVertical: 12,
       borderRadius: 18,
       alignItems: "center",
-      shadowColor: "#000000",
-      shadowOffset: { width: 0, height: 3 },
-      shadowOpacity: 0.14,
-      shadowRadius: 6,
-      elevation: 2,
     },
     srsBtnTitle: { color: "#FFFFFF", fontSize: 15, fontWeight: "800" },
     srsBtnSub: {
@@ -3836,7 +3880,7 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
       flex: 1,
       justifyContent: "center",
       alignItems: "center",
-      paddingHorizontal: 24,
+      paddingHorizontal: 16,
     },
     emptyIconCircle: {
       width: 68,
@@ -3849,7 +3893,7 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
     },
     emptyTitle: {
       color: theme.textDark,
-      fontSize: 19,
+      fontSize: 18.5,
       fontWeight: "800",
       textAlign: "center",
     },
@@ -3862,7 +3906,6 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
       lineHeight: 20,
     },
 
-    // Tab 2: Kho từ
     searchRow: { flexDirection: "row", gap: 8, marginBottom: 10 },
     searchBox: {
       flex: 1,
@@ -3929,10 +3972,11 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
     wordTitleGroup: {
       flexDirection: "row",
       alignItems: "center",
-      gap: 8,
+      gap: 6,
       flex: 1,
+      flexWrap: "wrap",
     },
-    wordTitle: { color: theme.textDark, fontSize: 18.5, fontWeight: "800" },
+    wordTitle: { color: theme.textDark, fontSize: 18, fontWeight: "800" },
     wordPhonetic: {
       color: theme.textMuted,
       fontSize: 12.5,
@@ -3941,13 +3985,13 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
     },
     wordCatTag: {
       backgroundColor: theme.primarySoft,
-      paddingHorizontal: 9,
+      paddingHorizontal: 8,
       paddingVertical: 3,
       borderRadius: 8,
     },
     wordCatTagText: {
       color: theme.primaryTagText,
-      fontSize: 11,
+      fontSize: 10.5,
       fontWeight: "700",
     },
     wordActionsRight: { flexDirection: "row", alignItems: "center", gap: 8 },
@@ -3983,7 +4027,6 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
     },
     wordDetailBold: { color: theme.textDark, fontWeight: "800" },
 
-    // Tab 3: Widget Preview & Chuỗi trên Lock Screen
     sectionTitle: {
       color: theme.textDark,
       fontSize: 15.5,
@@ -4049,11 +4092,6 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
       backgroundColor: "#FFFFFF",
       borderRadius: 18,
       padding: 12,
-      shadowColor: "#000",
-      shadowOffset: { width: 0, height: 3 },
-      shadowOpacity: 0.14,
-      shadowRadius: 6,
-      elevation: 2,
     },
     mockWTopRow: {
       flexDirection: "row",
@@ -4368,38 +4406,6 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
       backgroundColor: "#FFFFFF",
     },
 
-    proBannerCard: {
-      flexDirection: "row",
-      alignItems: "center",
-      justifyContent: "space-between",
-      backgroundColor: theme.proBannerBg,
-      padding: 15,
-      borderRadius: 20,
-      marginTop: 4,
-      borderWidth: 1,
-      borderColor: theme.proBannerBorder,
-    },
-    proBannerLeft: {
-      flexDirection: "row",
-      alignItems: "center",
-      gap: 12,
-      flex: 1,
-    },
-    proCrownIcon: {
-      width: 40,
-      height: 40,
-      borderRadius: 12,
-      backgroundColor: theme.amberSoft,
-      alignItems: "center",
-      justifyContent: "center",
-    },
-    proBannerTitle: {
-      color: theme.proBannerTitle,
-      fontSize: 15,
-      fontWeight: "800",
-    },
-    proBannerSub: { color: theme.proBannerSub, fontSize: 12, marginTop: 2 },
-
     primaryBtn: {
       flexDirection: "row",
       justifyContent: "center",
@@ -4407,10 +4413,10 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
       gap: 8,
       backgroundColor: theme.primary,
       paddingVertical: 14,
-      paddingHorizontal: 20,
+      paddingHorizontal: 18,
       borderRadius: 16,
     },
-    primaryBtnText: { color: "#FFFFFF", fontSize: 14.5, fontWeight: "700" },
+    primaryBtnText: { color: "#FFFFFF", fontSize: 14, fontWeight: "700" },
 
     bottomBar: {
       flexDirection: "row",
@@ -4783,13 +4789,6 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
       alignSelf: "center",
       marginBottom: 12,
     },
-    benefitRow: {
-      flexDirection: "row",
-      alignItems: "center",
-      gap: 10,
-      marginBottom: 10,
-    },
-    benefitText: { color: theme.textBody, fontSize: 13.5, flex: 1 },
     planRow: { flexDirection: "row", gap: 10, marginVertical: 14 },
     planCard: {
       flex: 1,
