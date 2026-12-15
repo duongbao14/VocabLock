@@ -173,5 +173,705 @@
     "meaning": "hỗ trợ, ủng hộ",
     "detail": "(ex.) Our team offers 24/7 customer **support**.",
     "category": "Công việc"
+  },
+  {
+    "word": "accomplish",
+    "phonetic": "/əˈkɑːmplɪʃ/",
+    "meaning": "hoàn thành, đạt được",
+    "detail": "(ex.) You can **accomplish** any goal with daily focus.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "advice",
+    "phonetic": "/ədˈvaɪs/",
+    "meaning": "lời khuyên",
+    "detail": "(ex.) Thank you for giving me useful **advice**.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "agree",
+    "phonetic": "/əˈɡriː/",
+    "meaning": "đồng ý",
+    "detail": "(ex.) I completely **agree** with your suggestion.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "announce",
+    "phonetic": "/əˈnaʊns/",
+    "meaning": "thông báo",
+    "detail": "(ex.) They will **announce** the winner tomorrow morning.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "arrange",
+    "phonetic": "/əˈreɪndʒ/",
+    "meaning": "sắp xếp, thu xếp",
+    "detail": "(ex.) Let me **arrange** a meeting for next Monday.",
+    "category": "Công việc"
+  },
+  {
+    "word": "attend",
+    "phonetic": "/əˈtend/",
+    "meaning": "tham dự, có mặt",
+    "detail": "(ex.) Over fifty people will **attend** the workshop.",
+    "category": "Công việc"
+  },
+  {
+    "word": "benefit",
+    "phonetic": "/ˈbenɪfɪt/",
+    "meaning": "lợi ích",
+    "detail": "(ex.) Regular exercise brings many health **benefit**s.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "cancel",
+    "phonetic": "/ˈkænsl/",
+    "meaning": "hủy bỏ",
+    "detail": "(ex.) We had to **cancel** the trip due to heavy rain.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "celebrate",
+    "phonetic": "/ˈselɪbreɪt/",
+    "meaning": "ăn mừng, kỷ niệm",
+    "detail": "(ex.) Let's **celebrate** finishing this big project!",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "compare",
+    "phonetic": "/kəmˈper/",
+    "meaning": "so sánh",
+    "detail": "(ex.) Always **compare** prices before buying a new phone.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "complain",
+    "phonetic": "/kəmˈpleɪn/",
+    "meaning": "phàn nàn, khiếu nại",
+    "detail": "(ex.) Customers rarely **complain** when support is fast.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "connect",
+    "phonetic": "/kəˈnekt/",
+    "meaning": "kết nối",
+    "detail": "(ex.) Make sure your device can **connect** to Wi-Fi.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "consider",
+    "phonetic": "/kənˈsɪdər/",
+    "meaning": "cân nhắc, xem xét",
+    "detail": "(ex.) Please **consider** all options carefully first.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "continue",
+    "phonetic": "/kənˈtɪnjuː/",
+    "meaning": "tiếp tục",
+    "detail": "(ex.) We will **continue** our lesson after a short break.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "create",
+    "phonetic": "/kriˈeɪt/",
+    "meaning": "tạo ra, sáng tạo",
+    "detail": "(ex.) You can **create** custom word lists in seconds.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "curious",
+    "phonetic": "/ˈkjʊriəs/",
+    "meaning": "tò mò, ham học hỏi",
+    "detail": "(ex.) Stay **curious** and keep learning new languages.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "damage",
+    "phonetic": "/ˈdæmɪdʒ/",
+    "meaning": "làm hư hại, thiệt hại",
+    "detail": "(ex.) Water can seriously **damage** electronic devices.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "delay",
+    "phonetic": "/dɪˈleɪ/",
+    "meaning": "trì hoãn, chậm trễ",
+    "detail": "(ex.) Bad weather caused a two-hour flight **delay**.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "depend",
+    "phonetic": "/dɪˈpend/",
+    "meaning": "phụ thuộc vào",
+    "detail": "(ex.) Success will **depend** on how hard we work.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "develop",
+    "phonetic": "/dɪˈveləp/",
+    "meaning": "phát triển",
+    "detail": "(ex.) Our team is working to **develop** a faster app.",
+    "category": "Công việc"
+  },
+  {
+    "word": "discover",
+    "phonetic": "/dɪˈskʌvər/",
+    "meaning": "khám phá, phát hiện",
+    "detail": "(ex.) You will **discover** useful words every day.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "discuss",
+    "phonetic": "/dɪˈskʌs/",
+    "meaning": "thảo luận, bàn bạc",
+    "detail": "(ex.) Let's **discuss** the plan over coffee.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "encourage",
+    "phonetic": "/ɪnˈkɜːrɪdʒ/",
+    "meaning": "khuyến khích, động viên",
+    "detail": "(ex.) Good teachers always **encourage** their students.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "meaning": "môi trường",
+    "detail": "(ex.) A quiet **environment** helps you focus better.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "equipment",
+    "phonetic": "/ɪˈkwɪpmənt/",
+    "meaning": "thiết bị, dụng cụ",
+    "detail": "(ex.) We bought new recording **equipment** for the studio.",
+    "category": "Công việc"
+  },
+  {
+    "word": "essential",
+    "phonetic": "/ɪˈsenʃl/",
+    "meaning": "thiết yếu, cần thiết",
+    "detail": "(ex.) Water and sleep are **essential** for good health.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "establish",
+    "phonetic": "/ɪˈstæblɪʃ/",
+    "meaning": "thành lập, thiết lập",
+    "detail": "(ex.) They plan to **establish** a new branch next year.",
+    "category": "Công việc"
+  },
+  {
+    "word": "exchange",
+    "phonetic": "/ɪksˈtʃeɪndʒ/",
+    "meaning": "trao đổi, đổi tiền",
+    "detail": "(ex.) Where can I **exchange** dollars for local currency?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "familiar",
+    "phonetic": "/fəˈmɪliər/",
+    "meaning": "quen thuộc",
+    "detail": "(ex.) This neighborhood looks very **familiar** to me.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "flexible",
+    "phonetic": "/ˈfleksəbl/",
+    "meaning": "linh hoạt",
+    "detail": "(ex.) Our team offers **flexible** working hours.",
+    "category": "Công việc"
+  },
+  {
+    "word": "frequent",
+    "phonetic": "/ˈfriːkwənt/",
+    "meaning": "thường xuyên",
+    "detail": "(ex.) **Frequent** short reviews beat one long study session.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "generous",
+    "phonetic": "/ˈdʒenərəs/",
+    "meaning": "hào phóng, rộng lượng",
+    "detail": "(ex.) Thank you for your **generous** support.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "hesitate",
+    "phonetic": "/ˈhezɪteɪt/",
+    "meaning": "do dự, ngần ngại",
+    "detail": "(ex.) Please do not **hesitate** to message me anytime.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "identify",
+    "phonetic": "/aɪˈdentɪfaɪ/",
+    "meaning": "nhận diện, xác định",
+    "detail": "(ex.) Can you **identify** the main cause of the bug?",
+    "category": "Công việc"
+  },
+  {
+    "word": "include",
+    "phonetic": "/ɪnˈkluːd/",
+    "meaning": "bao gồm",
+    "detail": "(ex.) Does the price **include** shipping and tax?",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "independent",
+    "phonetic": "/ˌɪndɪˈpendənt/",
+    "meaning": "độc lập, tự chủ",
+    "detail": "(ex.) She became financially **independent** at twenty.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "influence",
+    "phonetic": "/ˈɪnfluəns/",
+    "meaning": "ảnh hưởng, tác động",
+    "detail": "(ex.) Daily habits strongly **influence** long-term success.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "instructions",
+    "phonetic": "/ɪnˈstrʌkʃnz/",
+    "meaning": "hướng dẫn sử dụng",
+    "detail": "(ex.) Read the **instructions** carefully before installing.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "interrupt",
+    "phonetic": "/ˌɪntəˈrʌpt/",
+    "meaning": "làm gián đoạn, ngắt lời",
+    "detail": "(ex.) Sorry to **interrupt**, but you have an urgent call.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "journey",
+    "phonetic": "/ˈdʒɜːrni/",
+    "meaning": "hành trình, chuyến đi",
+    "detail": "(ex.) Learning a language is a rewarding **journey**.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "knowledge",
+    "phonetic": "/ˈnɑːlɪdʒ/",
+    "meaning": "kiến thức, hiểu biết",
+    "detail": "(ex.) Reading books expands your **knowledge** every day.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "local",
+    "phonetic": "/ˈloʊkl/",
+    "meaning": "địa phương, bản địa",
+    "detail": "(ex.) We love trying **local** food whenever we travel.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "manage",
+    "phonetic": "/ˈmænɪdʒ/",
+    "meaning": "quản lý, xoay xở",
+    "detail": "(ex.) Good habits help you **manage** time effectively.",
+    "category": "Công việc"
+  },
+  {
+    "word": "mention",
+    "phonetic": "/ˈmenʃn/",
+    "meaning": "đề cập, nhắc tới",
+    "detail": "(ex.) Did he **mention** what time the meeting starts?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "mistake",
+    "phonetic": "/mɪˈsteɪk/",
+    "meaning": "lỗi sai, nhầm lẫn",
+    "detail": "(ex.) Making a **mistake** is a normal part of learning.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "necessary",
+    "phonetic": "/ˈnesəseri/",
+    "meaning": "cần thiết",
+    "detail": "(ex.) An internet connection is **necessary** to sync packs.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "notice",
+    "phonetic": "/ˈnoʊtɪs/",
+    "meaning": "nhận thấy, thông báo",
+    "detail": "(ex.) Did you **notice** the new streak badge on the widget?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "organize",
+    "phonetic": "/ˈɔːrɡənaɪz/",
+    "meaning": "sắp xếp, tổ chức",
+    "detail": "(ex.) Folders help **organize** vocabulary by skill level.",
+    "category": "Công việc"
+  },
+  {
+    "word": "patient",
+    "phonetic": "/ˈpeɪʃnt/",
+    "meaning": "kiên nhẫn",
+    "detail": "(ex.) Stay **patient** and review ten cards every morning.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "perhaps",
+    "phonetic": "/pərˈhæps/",
+    "meaning": "có lẽ, biết đâu",
+    "detail": "(ex.) **Perhaps** we can test the new mini-game tonight.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "polite",
+    "phonetic": "/pəˈlaɪt/",
+    "meaning": "lịch sự, lễ phép",
+    "detail": "(ex.) Using **polite** expressions leaves a great impression.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "popular",
+    "phonetic": "/ˈpɑːpjələr/",
+    "meaning": "phổ biến, được ưa chuộng",
+    "detail": "(ex.) Flashcard apps are very **popular** among students.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "prefer",
+    "phonetic": "/prɪˈfɜːr/",
+    "meaning": "thích hơn, ưu tiên",
+    "detail": "(ex.) Do you **prefer** dark mode or light mode at night?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "prevent",
+    "phonetic": "/prɪˈvent/",
+    "meaning": "ngăn ngừa, phòng tránh",
+    "detail": "(ex.) Daily reminders **prevent** you from breaking streaks.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "protect",
+    "phonetic": "/prəˈtekt/",
+    "meaning": "bảo vệ",
+    "detail": "(ex.) Strong passwords **protect** your personal account.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "realize",
+    "phonetic": "/ˈriːəlaɪz/",
+    "meaning": "nhận ra",
+    "detail": "(ex.) You will soon **realize** how many words you know.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "recently",
+    "phonetic": "/ˈriːsntli/",
+    "meaning": "gần đây",
+    "detail": "(ex.) Have you **recently** updated your study schedule?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "reduce",
+    "phonetic": "/rɪˈduːs/",
+    "meaning": "giảm bớt, cắt giảm",
+    "detail": "(ex.) Short quizzes **reduce** boredom while memorizing.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "repair",
+    "phonetic": "/rɪˈper/",
+    "meaning": "sửa chữa",
+    "detail": "(ex.) Technicians can **repair** the screen within an hour.",
+    "category": "Công việc"
+  },
+  {
+    "word": "remind",
+    "phonetic": "/rɪˈmaɪnd/",
+    "meaning": "nhắc nhở",
+    "detail": "(ex.) Set an alert to **remind** yourself before bedtime.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "require",
+    "phonetic": "/rɪˈkwaɪər/",
+    "meaning": "yêu cầu, đòi hỏi",
+    "detail": "(ex.) Some packs **require** a fast internet connection.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "respond",
+    "phonetic": "/rɪˈspɑːnd/",
+    "meaning": "phản hồi, trả lời",
+    "detail": "(ex.) Please **respond** to the client message quickly.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "result",
+    "phonetic": "/rɪˈzʌlt/",
+    "meaning": "kết quả",
+    "detail": "(ex.) Hard work always produces a positive **result**.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "return",
+    "phonetic": "/rɪˈtɜːrn/",
+    "meaning": "quay lại, hoàn trả",
+    "detail": "(ex.) We will **return** to the main menu after the game.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "review",
+    "phonetic": "/rɪˈvjuː/",
+    "meaning": "ôn tập, đánh giá",
+    "detail": "(ex.) Take five minutes to **review** your cards today.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "reward",
+    "phonetic": "/rɪˈwɔːrd/",
+    "meaning": "phần thưởng",
+    "detail": "(ex.) Combo bonuses **reward** fast and accurate answers.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "satisfy",
+    "phonetic": "/ˈsætɪsfaɪ/",
+    "meaning": "làm hài lòng",
+    "detail": "(ex.) Fast service helps **satisfy** every customer.",
+    "category": "Công việc"
+  },
+  {
+    "word": "search",
+    "phonetic": "/sɜːrtʃ/",
+    "meaning": "tìm kiếm",
+    "detail": "(ex.) Use the top bar to **search** any word instantly.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "separate",
+    "phonetic": "/ˈsepəreɪt/",
+    "meaning": "tách biệt, riêng rẽ",
+    "detail": "(ex.) Keep personal and business accounts **separate**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "share",
+    "phonetic": "/ʃer/",
+    "meaning": "chia sẻ",
+    "detail": "(ex.) You can **share** your study streak with friends.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "similar",
+    "phonetic": "/ˈsɪmələr/",
+    "meaning": "tương tự, giống nhau",
+    "detail": "(ex.) These two words have a very **similar** meaning.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "solve",
+    "phonetic": "/sɑːlv/",
+    "meaning": "giải quyết",
+    "detail": "(ex.) Let's **solve** this bug before pushing the update.",
+    "category": "Công việc"
+  },
+  {
+    "word": "suggest",
+    "phonetic": "/səˈdʒest/",
+    "meaning": "gợi ý, đề nghị",
+    "detail": "(ex.) I **suggest** setting three daily study reminders.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "summary",
+    "phonetic": "/ˈsʌməri/",
+    "meaning": "bản tóm tắt",
+    "detail": "(ex.) Read the short **summary** at the end of the lesson.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "transfer",
+    "phonetic": "/trænsˈfɜːr/",
+    "meaning": "chuyển khoản, chuyển giao",
+    "detail": "(ex.) The bank **transfer** arrived in ten seconds.",
+    "category": "Công việc"
+  },
+  {
+    "word": "update",
+    "phonetic": "/ˌʌpˈdeɪt/",
+    "meaning": "cập nhật",
+    "detail": "(ex.) Tap refresh to **update** the vocabulary catalog.",
+    "category": "Công việc"
+  },
+  {
+    "word": "urgent",
+    "phonetic": "/ˈɜːrdʒənt/",
+    "meaning": "khẩn cấp, gấp",
+    "detail": "(ex.) Please handle **urgent** support tickets first.",
+    "category": "Công việc"
+  },
+  {
+    "word": "useful",
+    "phonetic": "/ˈjuːsfl/",
+    "meaning": "hữu ích",
+    "detail": "(ex.) Lock screen widgets are super **useful** for recall.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "various",
+    "phonetic": "/ˈveriəs/",
+    "meaning": "đa dạng, nhiều loại",
+    "detail": "(ex.) The app offers **various** speed mini-games.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "volunteer",
+    "phonetic": "/ˌvɑːlənˈtɪr/",
+    "meaning": "tình nguyện, tình nguyện viên",
+    "detail": "(ex.) Many students **volunteer** at community events.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "achieve",
+    "phonetic": "/əˈtʃiːv/",
+    "meaning": "đạt được, giành được",
+    "detail": "(ex.) You can **achieve** fluency by practicing ten minutes daily.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "admit",
+    "phonetic": "/ədˈmɪt/",
+    "meaning": "thừa nhận",
+    "detail": "(ex.) I have to **admit** that speed games make learning fun.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "allow",
+    "phonetic": "/əˈlaʊ/",
+    "meaning": "cho phép",
+    "detail": "(ex.) Custom settings **allow** you to pick your own alert times.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "apologize",
+    "phonetic": "/əˈpɑːlədʒaɪz/",
+    "meaning": "xin lỗi",
+    "detail": "(ex.) We **apologize** for the brief server maintenance tonight.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "avoid",
+    "phonetic": "/əˈvɔɪd/",
+    "meaning": "tránh, né tránh",
+    "detail": "(ex.) Review cards every morning to **avoid** forgetting words.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "belong",
+    "phonetic": "/bɪˈlɔːŋ/",
+    "meaning": "thuộc về",
+    "detail": "(ex.) These twenty words **belong** to the elementary level pack.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "bother",
+    "phonetic": "/ˈbɑːðər/",
+    "meaning": "làm phiền",
+    "detail": "(ex.) Sorry to **bother** you, could you check this invoice?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "breathe",
+    "phonetic": "/briːð/",
+    "meaning": "thở, hít thở",
+    "detail": "(ex.) Take a deep **breathe** before starting the survival quiz.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "calculate",
+    "phonetic": "/ˈkælkjuleɪt/",
+    "meaning": "tính toán",
+    "detail": "(ex.) The app will automatically **calculate** your daily streak.",
+    "category": "Công việc"
+  },
+  {
+    "word": "charge",
+    "phonetic": "/tʃɑːrdʒ/",
+    "meaning": "tính phí, sạc pin",
+    "detail": "(ex.) We do not **charge** extra fees for remote pack updates.",
+    "category": "Công việc"
+  },
+  {
+    "word": "collect",
+    "phonetic": "/kəˈlekt/",
+    "meaning": "thu thập, sưu tầm",
+    "detail": "(ex.) Play mini-games to **collect** higher combo multipliers.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "comfort",
+    "phonetic": "/ˈkʌmfərt/",
+    "meaning": "sự thoải mái, an ủi",
+    "detail": "(ex.) Dark mode adds visual **comfort** when studying at night.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "communicate",
+    "phonetic": "/kəˈmjuːnɪkeɪt/",
+    "meaning": "giao tiếp, truyền đạt",
+    "detail": "(ex.) Learning phrases helps you **communicate** with locals.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "compete",
+    "phonetic": "/kəmˈpiːt/",
+    "meaning": "cạnh tranh, thi đấu",
+    "detail": "(ex.) **Compete** against the 30-second timer to beat your record.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "concentrate",
+    "phonetic": "/ˈkɑːnsntreɪt/",
+    "meaning": "tập trung",
+    "detail": "(ex.) Turn off distractions so you can **concentrate** on study.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "confident",
+    "phonetic": "/ˈkɑːnfɪdənt/",
+    "meaning": "tự tin",
+    "detail": "(ex.) Daily speaking drills make you feel more **confident**.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "confuse",
+    "phonetic": "/kənˈfjuːz/",
+    "meaning": "gây nhầm lẫn",
+    "detail": "(ex.) Do not **confuse** similar-sounding words during the quiz.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "congratulate",
+    "phonetic": "/kənˈɡrætʃuleɪt/",
+    "meaning": "chúc mừng",
+    "detail": "(ex.) Let me **congratulate** you on reaching a 30-day streak!",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "consist",
+    "phonetic": "/kənˈsɪst/",
+    "meaning": "bao gồm, cấu thành từ",
+    "detail": "(ex.) Each level pack **consist**s of over one hundred useful words.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "contact",
+    "phonetic": "/ˈkɑːntækt/",
+    "meaning": "liên hệ, liên lạc",
+    "detail": "(ex.) Feel free to **contact** support if sync fails.",
+    "category": "Công việc"
   }
 ]

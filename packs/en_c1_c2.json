@@ -173,5 +173,705 @@
     "meaning": "có mặt ở khắp nơi",
     "detail": "(ex.) QR codes have become **ubiquitous** in retail stores.",
     "category": "Học thuật"
+  },
+  {
+    "word": "alleviate",
+    "phonetic": "/əˈliːvieɪt/",
+    "meaning": "làm giảm bớt, xoa dịu",
+    "detail": "(ex.) Automation helps **alleviate** manual workload for staff.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "anomaly",
+    "phonetic": "/əˈnɑːməli/",
+    "meaning": "sự bất thường, dị biệt",
+    "detail": "(ex.) The monitoring bot flagged an unusual traffic **anomaly**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "arbitrary",
+    "phonetic": "/ˈɑːrbɪtreri/",
+    "meaning": "tùy tiện, độc đoán",
+    "detail": "(ex.) Decisions should rely on data rather than **arbitrary** guesses.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "bolster",
+    "phonetic": "/ˈboʊlstər/",
+    "meaning": "củng cố, tăng cường",
+    "detail": "(ex.) Strong cash reserves **bolster** investor confidence.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "circumvent",
+    "phonetic": "/ˌsɜːrkəmˈvent/",
+    "meaning": "lách qua, né tránh",
+    "detail": "(ex.) New controls prevent users from trying to **circumvent** locks.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "clandestine",
+    "phonetic": "/klænˈdestɪn/",
+    "meaning": "bí mật, ngầm",
+    "detail": "(ex.) Investigators uncovered a **clandestine** data leak.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "corroborate",
+    "phonetic": "/kəˈrɑːbəreɪt/",
+    "meaning": "xác nhận, củng cố bằng chứng",
+    "detail": "(ex.) Bank statements **corroborate** the borrower's income.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "culminate",
+    "phonetic": "/ˈkʌlmɪneɪt/",
+    "meaning": "lên đến đỉnh điểm, kết thúc bằng",
+    "detail": "(ex.) Months of coding will **culminate** in tomorrow's launch.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "deplete",
+    "phonetic": "/dɪˈpliːt/",
+    "meaning": "làm cạn kiệt",
+    "detail": "(ex.) Unchecked expenses can quickly **deplete** working capital.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "detrimental",
+    "phonetic": "/ˌdetrɪˈmentl/",
+    "meaning": "có hại, bất lợi",
+    "detail": "(ex.) High latency is **detrimental** to user retention.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "dichotomy",
+    "phonetic": "/daɪˈkɑːtəmi/",
+    "meaning": "sự phân đôi, đối lập",
+    "detail": "(ex.) There is a clear **dichotomy** between speed and security.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "disseminate",
+    "phonetic": "/dɪˈsemɪneɪt/",
+    "meaning": "phổ biến, truyền bá",
+    "detail": "(ex.) Push notifications **disseminate** alerts in milliseconds.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "elusive",
+    "phonetic": "/ɪˈluːsɪv/",
+    "meaning": "khó nắm bắt, hay lẩn tránh",
+    "detail": "(ex.) Consistent profit remains **elusive** for careless traders.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "encompass",
+    "phonetic": "/ɪnˈkʌmpəs/",
+    "meaning": "bao gồm, bao quát",
+    "detail": "(ex.) The platform will **encompass** lending, CRM, and MDM tools.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "eradicate",
+    "phonetic": "/ɪˈrædɪkeɪt/",
+    "meaning": "xóa bỏ tận gốc",
+    "detail": "(ex.) Strict validation rules help **eradicate** input errors.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "exemplify",
+    "phonetic": "/ɪɡˈzemplɪfaɪ/",
+    "meaning": "minh họa điển hình",
+    "detail": "(ex.) These case studies **exemplify** sustainable growth.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "imminent",
+    "phonetic": "/ˈɪmɪnənt/",
+    "meaning": "sắp xảy ra",
+    "detail": "(ex.) An official release of version 2.0 is **imminent**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "lucid",
+    "phonetic": "/ˈluːsɪd/",
+    "meaning": "minh bạch, sáng suốt",
+    "detail": "(ex.) She gave a **lucid** explanation of the new tax rules.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "obsolete",
+    "phonetic": "/ˌɑːbsəˈliːt/",
+    "meaning": "lỗi thời",
+    "detail": "(ex.) Legacy authentication methods are rapidly becoming **obsolete**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "pervasive",
+    "phonetic": "/pərˈveɪsɪv/",
+    "meaning": "lan tỏa khắp nơi",
+    "detail": "(ex.) Mobile banking has become **pervasive** across Vietnam.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "acumen",
+    "phonetic": "/ˈækjəmən/",
+    "meaning": "sự nhạy bén (kinh doanh)",
+    "detail": "(ex.) Strong financial **acumen** separates top founders.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "ambivalence",
+    "phonetic": "/æmˈbɪvələns/",
+    "meaning": "tâm lý mâu thuẫn, lưỡng lự",
+    "detail": "(ex.) Investors showed **ambivalence** toward volatile assets.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "burgeoning",
+    "phonetic": "/ˈbɜːrdʒənɪŋ/",
+    "meaning": "đang phát triển nhanh chóng",
+    "detail": "(ex.) Fintech is a **burgeoning** industry across Southeast Asia.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "cognizance",
+    "phonetic": "/ˈkɑːɡnɪzəns/",
+    "meaning": "sự nhận thức rõ",
+    "detail": "(ex.) Leaders must take **cognizance** of shifting regulations.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "delineate",
+    "phonetic": "/dɪˈlɪnieɪt/",
+    "meaning": "vạch rõ, mô tả chi tiết",
+    "detail": "(ex.) The agreement clearly **delineate**s each party's duties.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "disparate",
+    "phonetic": "/ˈdɪspərət/",
+    "meaning": "khác biệt hoàn toàn",
+    "detail": "(ex.) The dashboard unifies **disparate** banking data streams.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "ephemeral",
+    "phonetic": "/ɪˈfemərəl/",
+    "meaning": "ngắn ngủi, chóng tàn",
+    "detail": "(ex.) Viral market trends are often **ephemeral**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "equivocal",
+    "phonetic": "/ɪˈkwɪvəkl/",
+    "meaning": "mập mờ, nước đôi",
+    "detail": "(ex.) Avoid **equivocal** answers during compliance audits.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "extrapolate",
+    "phonetic": "/ɪkˈstræpəleɪt/",
+    "meaning": "ngoại suy, dự đoán từ dữ liệu",
+    "detail": "(ex.) Analysts **extrapolate** annual growth from Q1 numbers.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "formidable",
+    "phonetic": "/ˈfɔːrmɪdəbl/",
+    "meaning": "đáng gờm, xuất sắc",
+    "detail": "(ex.) Building a custom MDM server is a **formidable** feat.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "garner",
+    "phonetic": "/ˈɡɑːrnər/",
+    "meaning": "thu thập, giành được",
+    "detail": "(ex.) The new app design began to **garner** praise from users.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "idiosyncratic",
+    "phonetic": "/ˌɪdiəsɪŋˈkrætɪk/",
+    "meaning": "mang nét đặc thù riêng",
+    "detail": "(ex.) Every language has **idiosyncratic** grammar patterns.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "imperative",
+    "phonetic": "/ɪmˈperətɪv/",
+    "meaning": "cấp bách, bắt buộc",
+    "detail": "(ex.) Backing up encrypted databases is **imperative**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "inadvertent",
+    "phonetic": "/ˌɪnədˈvɜːrtnt/",
+    "meaning": "vô ý, không cố ý",
+    "detail": "(ex.) Automated checks prevent **inadvertent** data deletion.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "juxtaposed",
+    "phonetic": "/ˌdʒʌkstəˈpoʊzd/",
+    "meaning": "đặt cạnh nhau để đối chiếu",
+    "detail": "(ex.) Dark cards look sharp **juxtaposed** with neon accents.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "magnanimous",
+    "phonetic": "/mæɡˈnænɪməs/",
+    "meaning": "cao thượng, rộng lượng",
+    "detail": "(ex.) He was **magnanimous** in sharing credit with his team.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "meticulous",
+    "phonetic": "/məˈtɪkjələs/",
+    "meaning": "tỉ mỉ, kỹ lưỡng",
+    "detail": "(ex.) **Meticulous** logging makes debugging effortless.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "ostensible",
+    "phonetic": "/ɑːˈstensəbl/",
+    "meaning": "bề ngoài, có vẻ như",
+    "detail": "(ex.) The **ostensible** delay was caused by DNS propagation.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "pragmatic",
+    "phonetic": "/præɡˈmætɪk/",
+    "meaning": "thực tế, thực dụng",
+    "detail": "(ex.) Remote JSON packs are a **pragmatic** solution for updates.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "quintessential",
+    "phonetic": "/ˌkwɪntɪˈsenʃl/",
+    "meaning": "tinh túy, điển hình nhất",
+    "detail": "(ex.) Consistency is the **quintessential** trait of mastery.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "aberration",
+    "phonetic": "/ˌæbəˈreɪʃn/",
+    "meaning": "sự sai lệch, hiện tượng bất thường",
+    "detail": "(ex.) A single bad quiz score is merely an **aberration**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "acquiesce",
+    "phonetic": "/ˌækwiˈes/",
+    "meaning": "ngầm đồng ý, chấp thuận",
+    "detail": "(ex.) Management refused to **acquiesce** to unfavorable terms.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "ameliorate",
+    "phonetic": "/əˈmiːliəreɪt/",
+    "meaning": "cải thiện, làm tốt hơn",
+    "detail": "(ex.) Targeted drills **ameliorate** weak listening reflexes.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "antithesis",
+    "phonetic": "/ænˈtɪθəsɪs/",
+    "meaning": "sự đối lập hoàn toàn",
+    "detail": "(ex.) Passive cramming is the **antithesis** of active recall.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "commensurate",
+    "phonetic": "/kəˈmenʃərət/",
+    "meaning": "tương xứng với",
+    "detail": "(ex.) Rewards should be **commensurate** with risk and effort.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "conducive",
+    "phonetic": "/kənˈduːsɪv/",
+    "meaning": "có lợi cho, tạo điều kiện cho",
+    "detail": "(ex.) Bite-sized widgets are **conducive** to daily habit building.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "contentious",
+    "phonetic": "/kənˈtenʃəs/",
+    "meaning": "gây tranh cãi",
+    "detail": "(ex.) Interest rate caps remain a **contentious** policy topic.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "dearth",
+    "phonetic": "/dɜːrθ/",
+    "meaning": "sự khan hiếm, thiếu hụt",
+    "detail": "(ex.) There is no **dearth** of free learning tools online.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "didactic",
+    "phonetic": "/daɪˈdæktɪk/",
+    "meaning": "mang tính giáo huấn, sư phạm",
+    "detail": "(ex.) Interactive games outperform dry **didactic** lectures.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "eclectic",
+    "phonetic": "/ɪˈklektɪk/",
+    "meaning": "đa dạng, chọn lọc từ nhiều nguồn",
+    "detail": "(ex.) The app blends an **eclectic** mix of seven speed games.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "engender",
+    "phonetic": "/ɪnˈdʒendər/",
+    "meaning": "gây ra, tạo ra",
+    "detail": "(ex.) Transparent reports **engender** trust among partners.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "fastidious",
+    "phonetic": "/fæˈstɪdiəs/",
+    "meaning": "kỹ tính, cầu toàn",
+    "detail": "(ex.) **Fastidious** code reviews prevent production crashes.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "hegemony",
+    "phonetic": "/hɪˈdʒeməni/",
+    "meaning": "quyền bá chủ, sự thống trị",
+    "detail": "(ex.) Mobile ecosystems compete fiercely for market **hegemony**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "immutable",
+    "phonetic": "/ɪˈmjuːtəbl/",
+    "meaning": "bất biến, không thể thay đổi",
+    "detail": "(ex.) Audit logs are stored as **immutable** database records.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "innocuous",
+    "phonetic": "/ɪˈnɑːkjuəs/",
+    "meaning": "vô hại",
+    "detail": "(ex.) Even an **innocuous** typo can break a JSON configuration.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "obviate",
+    "phonetic": "/ˈɑːbvieɪt/",
+    "meaning": "loại bỏ sự cần thiết của",
+    "detail": "(ex.) Remote packs **obviate** rebuilding the app for new words.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "ostentation",
+    "phonetic": "/ˌɑːstenˈteɪʃn/",
+    "meaning": "sự phô trương",
+    "detail": "(ex.) Clean UI design favors clarity over **ostentation**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "panacea",
+    "phonetic": "/ˌpænəˈsiːə/",
+    "meaning": "thuốc chữa bách bệnh, giải pháp vạn năng",
+    "detail": "(ex.) No single app is a **panacea** without daily practice.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "recalcitrant",
+    "phonetic": "/rɪˈkælsɪtrənt/",
+    "meaning": "ngoan cố, khó bảo",
+    "detail": "(ex.) Strict locks deter **recalcitrant** borrowers from default.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "veracity",
+    "phonetic": "/vəˈræsəti/",
+    "meaning": "tính xác thực, chân thật",
+    "detail": "(ex.) Automated checks verify the **veracity** of bank transfers.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "altruism",
+    "phonetic": "/ˈæltruɪzəm/",
+    "meaning": "lòng vị tha",
+    "detail": "(ex.) True **altruism** drives open-source software communities.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "anachronism",
+    "phonetic": "/əˈnækrənɪzəm/",
+    "meaning": "sự lỗi thời, sai niên đại",
+    "detail": "(ex.) Paper ledgers feel like an **anachronism** in fintech.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "assiduous",
+    "phonetic": "/əˈsɪdʒuəs/",
+    "meaning": "cần mẫn, siêng năng",
+    "detail": "(ex.) **Assiduous** daily practice leads to native fluency.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "auspicious",
+    "phonetic": "/ɔːˈspɪʃəs/",
+    "meaning": "thuận lợi, đầy hứa hẹn",
+    "detail": "(ex.) A smooth launch marked an **auspicious** start to Q1.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "capricious",
+    "phonetic": "/kəˈprɪʃəs/",
+    "meaning": "thất thường, khó lường",
+    "detail": "(ex.) Crypto markets are notoriously **capricious** overnight.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "cogent",
+    "phonetic": "/ˈkoʊdʒənt/`",
+    "meaning": "vững chắc, đầy sức thuyết phục",
+    "detail": "(ex.) She made a **cogent** argument for migrating to SQLite.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "conundrum",
+    "phonetic": "/kəˈnʌndrəm/",
+    "meaning": "bài toán hóc búa",
+    "detail": "(ex.) Balancing UX simplicity and power is a classic **conundrum**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "deleterious",
+    "phonetic": "/ˌdeləˈtɪriəs/",
+    "meaning": "có hại, độc hại",
+    "detail": "(ex.) Skipping sleep has a **deleterious** effect on memory.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "ebullient",
+    "phonetic": "/ɪˈbʊliənt/",
+    "meaning": "sôi nổi, tràn đầy nhiệt huyết",
+    "detail": "(ex.) The team felt **ebullient** after passing the iOS build.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "esoteric",
+    "phonetic": "/ˌesəˈterɪk/",
+    "meaning": "uyên thâm, chuyên ngành sâu",
+    "detail": "(ex.) MDM protocols can seem **esoteric** to newcomers.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "exorbitant",
+    "phonetic": "/ɪɡˈzɔːrbɪtənt/",
+    "meaning": "quá cao, cắt cổ",
+    "detail": "(ex.) Transparent pricing avoids **exorbitant** hidden fees.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "fallacious",
+    "phonetic": "/fəˈleɪʃəs/",
+    "meaning": "sai lầm, ngụy biện",
+    "detail": "(ex.) Relying on **fallacious** assumptions leads to bad trades.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "harbinger",
+    "phonetic": "/ˈhɑːrbɪndʒər/",
+    "meaning": "điềm báo trước, người tiên phong",
+    "detail": "(ex.) Early adoption was a **harbinger** of industry change.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "inexorable",
+    "phonetic": "/ɪnˈeksərəbl/",
+    "meaning": "không thể ngăn cản, tất yếu",
+    "detail": "(ex.) The shift toward mobile automation is **inexorable**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "nascent",
+    "phonetic": "/ˈneɪsnt/",
+    "meaning": "mới chớm nở, đang hình thành",
+    "detail": "(ex.) We invested early in a **nascent** fintech niche.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "ostracize",
+    "phonetic": "/ˈɑːstrəsaɪz/",
+    "meaning": "tẩy chay, cô lập",
+    "detail": "(ex.) Markets quickly **ostracize** dishonest operators.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "perfidious",
+    "phonetic": "/pərˈfɪdiəs/",
+    "meaning": "bội tín, phản trắc",
+    "detail": "(ex.) Strict contracts guard against **perfidious** partners.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "precarious",
+    "phonetic": "/prɪˈkeriəs/",
+    "meaning": "bấp bênh, không chắc chắn",
+    "detail": "(ex.) High leverage creates a **precarious** trading position.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "salient",
+    "phonetic": "/ˈseɪliənt/",
+    "meaning": "nổi bật, đáng chú ý nhất",
+    "detail": "(ex.) Highlight the most **salient** metrics on the home screen.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "vicarious",
+    "phonetic": "/vaɪˈkeriəs/",
+    "meaning": "gián tiếp, cảm nhận thay",
+    "detail": "(ex.) Case studies offer **vicarious** business experience.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "abstruse",
+    "phonetic": "/əbˈstruːs/",
+    "meaning": "khó hiểu, thâm thúy",
+    "detail": "(ex.) Good tutorials simplify **abstruse** technical documentation.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "acrimonious",
+    "phonetic": "/ˌækrɪˈmoʊniəs/",
+    "meaning": "gay gắt, chua cay",
+    "detail": "(ex.) Clear contracts prevent **acrimonious** disputes later.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "aesthetic",
+    "phonetic": "/esˈθetɪk/",
+    "meaning": "tính thẩm mỹ",
+    "detail": "(ex.) Dark mode with neon accents creates a sleek **aesthetic**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "amalgamation",
+    "phonetic": "/əˌmælɡəˈmeɪʃn/",
+    "meaning": "sự hợp nhất, sáp nhập",
+    "detail": "(ex.) The platform is an **amalgamation** of CRM and automation.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "apocryphal",
+    "phonetic": "/əˈpɑːkrɪfl/",
+    "meaning": "hư cấu, không xác thực",
+    "detail": "(ex.) Ignore **apocryphal** market rumors and verify on-chain data.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "arduous",
+    "phonetic": "/ˈɑːrdʒuəs/",
+    "meaning": "gian nan, đòi hỏi nhiều nỗ lực",
+    "detail": "(ex.) Mastering four languages is an **arduous** yet rewarding goal.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "astute",
+    "phonetic": "/əˈstuːt/",
+    "meaning": "sắc sảo, tinh tường",
+    "detail": "(ex.) **Astute** traders manage position sizing before entering.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "axiomatic",
+    "phonetic": "/ˌæksiəˈmætɪk/",
+    "meaning": "hiển nhiên như tiên đề",
+    "detail": "(ex.) It is **axiomatic** that daily recall strengthens memory.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "benevolent",
+    "phonetic": "/bəˈnevələnt/",
+    "meaning": "nhân từ, rộng lượng",
+    "detail": "(ex.) **Benevolent** mentors share practical lessons freely.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "candor",
+    "phonetic": "/ˈkændər/",
+    "meaning": "sự thẳng thắn, chân thật",
+    "detail": "(ex.) Effective feedback balances empathy with complete **candor**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "caustic",
+    "phonetic": "/ˈkɔːstɪk/",
+    "meaning": "châm biếm sâu cay, ăn mòn",
+    "detail": "(ex.) **Caustic** remarks rarely motivate junior team members.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "circumspect",
+    "phonetic": "/ˈsɜːrkəmspekt/",
+    "meaning": "thận trọng, kín kẽ",
+    "detail": "(ex.) Remain **circumspect** when granting admin permissions.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "coalesce",
+    "phonetic": "/ˌkoʊəˈles/",
+    "meaning": "hợp lại, kết tụ thành một",
+    "detail": "(ex.) Separate scripts **coalesce** into a unified build pipeline.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "compendious",
+    "phonetic": "/kəmˈpendiəs/",
+    "meaning": "súc tích, bao quát",
+    "detail": "(ex.) Flashcards offer a **compendious** summary of key idioms.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "concomitant",
+    "phonetic": "/kənˈkɑːmɪtənt/",
+    "meaning": "đi kèm, đồng thời xảy ra",
+    "detail": "(ex.) Rapid scaling brings **concomitant** server load challenges.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "copious",
+    "phonetic": "/ˈkoʊpiəs/",
+    "meaning": "phong phú, dồi dào",
+    "detail": "(ex.) The catalog now provides **copious** examples per level.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "deference",
+    "phonetic": "/ˈdefərəns/",
+    "meaning": "sự tôn trọng, kính nể",
+    "detail": "(ex.) Honorifics express **deference** in formal Japanese speech.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "denigrate",
+    "phonetic": "/ˈdenɪɡreɪt/",
+    "meaning": "gièm pha, hạ thấp",
+    "detail": "(ex.) Professional leaders never **denigrate** competing teams.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "diffident",
+    "phonetic": "/ˈdɪfɪdənt/",
+    "meaning": "rụt rè, thiếu tự tin",
+    "detail": "(ex.) Audio drills help **diffident** learners speak out loud.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "discerning",
+    "phonetic": "/dɪˈsɜːrnɪŋ/",
+    "meaning": "sáng suốt, tinh đời",
+    "detail": "(ex.) **Discerning** users appreciate fast, ad-free interfaces.",
+    "category": "Học thuật"
   }
 ]

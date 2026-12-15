@@ -23,3 +23,103 @@
 電話 | でんわ · denwa | điện thoại | (ex.) 後で**電話**をかけます。(Lát nữa tôi sẽ gọi điện.) | Giao tiếp
 休み | やすみ · yasumi | ngày nghỉ, nghỉ ngơi | (ex.) 日曜日は**休み**です。(Chủ nhật là ngày nghỉ.) | Cơ bản
 天気 | てんき · tenki | thời tiết | (ex.) いい**天気**ですね。(Thời tiết đẹp nhỉ.) | Giao tiếp
+読む | よむ · yomu | đọc | (ex.) 毎朝新聞を**読む**。(Mỗi sáng tôi đều đọc báo.) | Cơ bản
+書く | かく · kaku | viết | (ex.) ノートに新しい言葉を**書く**。(Viết từ mới vào vở.) | Cơ bản
+寝る | ねる · neru | ngủ | (ex.) 夜は十一時に**寝る**。(Buổi tối ngủ lúc 11 giờ.) | Cơ bản
+起きる | おきる · okiru | thức dậy | (ex.) 毎朝六時に**起きる**。(Mỗi sáng thức dậy lúc 6 giờ.) | Cơ bản
+働く | はたらく · hataraku | làm việc | (ex.) 東京の会社で**働く**。(Làm việc tại một công ty ở Tokyo.) | Công việc
+遊ぶ | あそぶ · asobu | vui chơi | (ex.) 休みの日に友達と**遊ぶ**。(Ngày nghỉ đi chơi với bạn bè.) | Giao tiếp
+作る | つくる · tsukuru | làm, chế tạo, nấu | (ex.) 晩ごはんを**作る**。(Nấu bữa tối.) | Cơ bản
+使う | つかう · tsukau | sử dụng, dùng | (ex.) パソコンを**使う**。(Sử dụng máy tính.) | Cơ bản
+教える | おしえる · oshieru | dạy, chỉ bảo | (ex.) 日本語を**教える**。(Dạy tiếng Nhật.) | Học thuật
+習う | ならう · narau | học hỏi (từ ai đó) | (ex.) 先生に漢字を**習う**。(Học chữ Hán từ thầy giáo.) | Học thuật
+忘れる | わすれる · wasureru | quên | (ex.) パスワードを**忘れる**。(Quên mật khẩu.) | Cơ bản
+覚える | おぼえる · oboeru | nhớ, ghi nhớ | (ex.) 毎日二十個の単語を**覚える**。(Mỗi ngày nhớ 20 từ vựng.) | Học thuật
+高い | たかい · takai | cao, đắt | (ex.) このスマホはとても**高い**。(Chiếc điện thoại này rất đắt.) | Cơ bản
+安い | やすい · yasui | rẻ | (ex.) スーパーの野菜は**安い**。(Rau ở siêu thị thì rẻ.) | Cơ bản
+大きい | おおきい · ōkii | to, lớn | (ex.) **大きい**声で話す。(Nói bằng giọng lớn.) | Cơ bản
+小さい | ちいさい · chiisai | nhỏ, bé | (ex.) **小さい**ミスに気をつける。(Cẩn thận với những lỗi nhỏ.) | Cơ bản
+多い | おおい · ōi | nhiều | (ex.) 今日は仕事が**多い**です。(Hôm nay có nhiều việc.) | Cơ bản
+少ない | すくない · sukunai | ít | (ex.) まだ時間が**少ない**。(Thời gian còn ít.) | Cơ bản
+早い | はやい · hayai | sớm, nhanh | (ex.) 朝**早い**電車に乗る。(Đi chuyến tàu sớm buổi sáng.) | Cơ bản
+遅い | おそい · osoi | muộn, chậm | (ex.) 昨日は夜**遅い**時間に帰った。(Hôm qua tôi về nhà lúc đêm muộn.) | Cơ bản
+走る | はしる · hashiru | chạy | (ex.) 毎朝公園を**走る**。(Mỗi sáng tôi chạy bộ trong công viên.) | Cơ bản
+歩く | あるく · aruku | đi bộ | (ex.) 駅から家まで**歩く**。(Đi bộ từ nhà ga về nhà.) | Cơ bản
+泳ぐ | およぐ · oyogu | bơi lội | (ex.) 夏に海で**泳ぐ**。(Mùa hè bơi ở biển.) | Cơ bản
+乗る | のる · noru | lên (xe, tàu) | (ex.) バスに**乗る**。(Lên xe buýt.) | Cơ bản
+降りる | おりる · oriru | xuống (xe, tàu) | (ex.) 次の駅で**降りる**。(Xuống ở ga tiếp theo.) | Cơ bản
+入る | はいる · hairu | vào | (ex.) 部屋に**入る**。(Bước vào phòng.) | Cơ bản
+出る | でる · deru | ra, rời khỏi | (ex.) 朝七時に家を**出る**。(Rời khỏi nhà lúc 7 giờ sáng.) | Cơ bản
+開ける | あける · akeru | mở | (ex.) ドアを**開ける**。(Mở cửa ra.) | Cơ bản
+閉める | しめる · shimeru | đóng | (ex.) 窓を**閉める**。(Đóng cửa sổ lại.) | Cơ bản
+持つ | もつ · motsu | cầm, mang theo | (ex.) 傘を**持つ**。(Mang theo ô.) | Cơ bản
+待つ | まつ · matsu | chờ đợi | (ex.) 駅の改札で**待つ**。(Chờ ở cửa soát vé nhà ga.) | Giao tiếp
+帰る | かえる · kaeru | về, trở về | (ex.) 仕事が終わってから家に**帰る**。(Sau khi xong việc thì về nhà.) | Cơ bản
+貸す | かす · kasu | cho mượn | (ex.) 友達に本を**貸す**。(Cho bạn mượn sách.) | Giao tiếp
+借りる | かりる · kariru | mượn, vay | (ex.) 図書館で本を**借りる**。(Mượn sách ở thư viện.) | Giao tiếp
+送る | おくる · okuru | gửi, tiễn | (ex.) メールを**送る**。(Gửi email.) | Giao tiếp
+届ける | とどける · todokeru | giao tới, chuyển tới | (ex.) 荷物を家に**届ける**。(Giao hành lý tới tận nhà.) | Công việc
+近い | ちかい · chikai | gần | (ex.) 会社は駅から**近い**です。(Công ty ở gần nhà ga.) | Cơ bản
+遠い | とおい · tōi | xa | (ex.) 空港までちょっと**遠い**です。(Tới sân bay hơi xa một chút.) | Cơ bản
+暑い | あつい · atsui | nóng (thời tiết) | (ex.) 今日はとても**暑い**ですね。(Hôm nay trời nóng quá nhỉ.) | Giao tiếp
+寒い | さむい · samui | lạnh (thời tiết) | (ex.) 冬はとても**寒い**です。(Mùa đông trời rất lạnh.) | Giao tiếp
+立つ | たつ · tatsu | đứng | (ex.) 駅のホームで電車を待って**立つ**。(Đứng chờ tàu trên sân ga.) | Cơ bản
+座る | すわる · suwaru | ngồi | (ex.) 空いている席に**座る**。(Ngồi vào chiếc ghế còn trống.) | Cơ bản
+止まる | とまる · tomaru | dừng lại | (ex.) 赤信号で車が**止まる**。(Xe dừng lại ở đèn đỏ.) | Cơ bản
+曲がる | まがる · magaru | rẽ, quẹo | (ex.) 次の角を右へ**曲がる**。(Rẽ phải ở góc đường tiếp theo.) | Giao tiếp
+渡る | わたる · wataru | băng qua (đường, cầu) | (ex.) 横断歩道を**渡る**。(Băng qua vạch sang đường.) | Cơ bản
+登る | のぼる · noboru | leo, trèo (núi, cầu thang) | (ex.) 休みに富士山に**登る**。(Ngày nghỉ leo núi Phú Sĩ.) | Cơ bản
+洗う | あらう · arau | rửa, giặt | (ex.) 食事の前に手を**洗う**。(Rửa tay trước khi ăn.) | Cơ bản
+掃除する | そうじする · sōji suru | dọn dẹp, quét dọn | (ex.) 毎週日曜日に部屋を**掃除する**。(Mỗi chủ nhật dọn dẹp phòng.) | Cơ bản
+洗濯する | せんたくする · sentaku suru | giặt giũ | (ex.) 天気がいい日に服を**洗濯する**。(Giặt quần áo vào ngày thời tiết đẹp.) | Cơ bản
+料理する | りょうりする · ryōri suru | nấu ăn | (ex.) 晩ごはんを自分で**料理する**。(Tự mình nấu bữa tối.) | Cơ bản
+練習する | れんしゅうする · renshū suru | luyện tập | (ex.) 毎日発音を**練習する**。(Luyện tập phát âm mỗi ngày.) | Học thuật
+質問する | しつもんする · shitsumon suru | đặt câu hỏi | (ex.) 分からない時は先生に**質問する**。(Khi không hiểu thì hỏi thầy giáo.) | Học thuật
+答える | こたえる · kotaeru | trả lời | (ex.) クイズに素早く**答える**。(Trả lời nhanh câu đố.) | Học thuật
+始まる | はじまる · hajimaru | bắt đầu (tự động từ) | (ex.) 授業は九時に**始まる**。(Tiết học bắt đầu lúc 9 giờ.) | Cơ bản
+終わる | おわる · owaru | kết thúc | (ex.) 仕事が六時に**終わる**。(Công việc kết thúc lúc 6 giờ.) | Cơ bản
+楽しい | たのしい · tanoshii | vui vẻ, thú vị | (ex.) ゲームで学ぶのはとても**楽しい**。(Học qua trò chơi thật sự rất vui.) | Giao tiếp
+忙しい | いそがしい · isogashii | bận rộn | (ex.) 月曜日はいつも**忙しい**です。(Thứ hai lúc nào cũng bận rộn.) | Giao tiếp
+静か | しずか · shizuka | yên tĩnh | (ex.) 図書館の中はとても**静か**です。(Bên trong thư viện rất yên tĩnh.) | Cơ bản
+賑やか | にぎやか · nigiyaka | náo nhiệt, nhộn nhịp | (ex.) 駅前の通りはいつも**賑やか**だ。(Con phố trước nhà ga lúc nào cũng nhộn nhịp.) | Giao tiếp
+元気 | げんき · genki | khỏe mạnh, tràn đầy năng lượng | (ex.) 毎日**元気**に働いています。(Mỗi ngày đều làm việc tràn đầy năng lượng.) | Giao tiếp
+会う | あう · au | gặp gỡ | (ex.) 明日駅の前で友達に**会う**。(Ngày mai gặp bạn ở trước nhà ga.) | Giao tiếp
+売る | うる · uru | bán | (ex.) 古いスマホをネットで**売る**。(Bán điện thoại cũ trên mạng.) | Cơ bản
+知る | しる · shiru | biết | (ex.) 日本の文化をもっと**知る**。(Biết thêm nhiều về văn hóa Nhật Bản.) | Cơ bản
+住む | すむ · sumu | sinh sống, cư trú | (ex.) 家族とハノイに**住む**。(Sinh sống cùng gia đình ở Hà Nội.) | Cơ bản
+切る | きる · kiru | cắt | (ex.) ナイフでりんごを**切る**。(Cắt táo bằng dao.) | Cơ bản
+貼る | はる · haru | dán | (ex.) ノートにメモを**貼る**。(Dán giấy ghi chú vào vở.) | Cơ bản
+押す | おす · osu | ấn, đẩy | (ex.) スタートボタンを**押す**。(Ấn nút bắt đầu.) | Cơ bản
+引く | ひく · hiku | kéo | (ex.) ドアを手前に**引く**。(Kéo cánh cửa về phía mình.) | Cơ bản
+消す | けす · kesu | tắt (đèn, điện), xóa | (ex.) 寝る前に部屋の電気を**消す**。(Tắt đèn phòng trước khi ngủ.) | Cơ bản
+つける | tsukeru | bật (đèn, điều hòa) | (ex.) 部屋に入ってエアコンを**つける**。(Vào phòng và bật điều hòa.) | Cơ bản
+急ぐ | いそぐ · isogu | vội vàng, gấp rút | (ex.) 時間がないから**急ぐ**。(Vì không có thời gian nên phải vội.) | Giao tiếp
+休む | やすむ · yasumu | nghỉ ngơi, nghỉ làm | (ex.) 疲れた時は少し**休む**。(Lúc mệt thì nghỉ ngơi một chút.) | Cơ bản
+呼ぶ | よぶ · yobu | gọi | (ex.) タクシーを**呼ぶ**。(Gọi xe taxi.) | Giao tiếp
+見せる | みせる · miseru | cho xem, trình ra | (ex.) 画面を友達に**見せる**。(Cho bạn xem màn hình.) | Giao tiếp
+着る | きる · kiru | mặc (áo) | (ex.) 寒いのでコートを**着る**。(Vì lạnh nên mặc áo khoác.) | Cơ bản
+脱ぐ | ぬぐ · nugu | cởi (quần áo, giày) | (ex.) 玄関で靴を**脱ぐ**。(Cởi giày ở lối vào cửa.) | Cơ bản
+重い | おもい · omoi | nặng | (ex.) この荷物はとても**重い**です。(Hành lý này rất nặng.) | Cơ bản
+軽い | かるい · karui | nhẹ | (ex.) 新しいノートパソコンは**軽い**。(Chiếc laptop mới rất nhẹ.) | Cơ bản
+広い | ひろい · hiroi | rộng rãi | (ex.) 公園はとても**広い**です。(Công viên rất rộng rãi.) | Cơ bản
+狭い | せまい · semai | chật, hẹp | (ex.) この道は少し**狭い**。(Con đường này hơi hẹp một chút.) | Cơ bản
+歌う | うたう · utau | hát | (ex.) カラオケで日本の歌を**歌う**。(Hát bài hát tiếng Nhật ở quán karaoke.) | Giao tiếp
+踊る | おどる · odoru | nhảy, khiêu vũ | (ex.) お祭りでみんなと一緒に**踊る**。(Nhảy múa cùng mọi người ở lễ hội.) | Giao tiếp
+弾く | ひく · hiku | chơi (nhạc cụ dây/phím) | (ex.) 休みの日にギターを**弾く**。(Ngày nghỉ chơi đàn guitar.) | Cơ bản
+描く | かく · kaku | vẽ | (ex.) ノートに可愛い絵を**描く**。(Vẽ bức tranh dễ thương vào vở.) | Cơ bản
+撮る | とる · toru | chụp (ảnh), quay (phim) | (ex.) スマホで綺麗な写真を**撮る**。(Chụp ảnh đẹp bằng điện thoại.) | Giao tiếp
+探す | さがす · sagasu | tìm kiếm | (ex.) 辞書で新しい言葉を**探す**。(Tìm từ mới trong từ điển.) | Cơ bản
+見つける | みつける · mitsukeru | tìm thấy | (ex.) 駅の前でいいカフェを**見つける**。(Tìm thấy quán cà phê đẹp trước nhà ga.) | Cơ bản
+失くす | なくす · nakusu | làm mất | (ex.) 部屋の鍵を**失くす**。(Làm mất chìa khóa phòng.) | Cơ bản
+壊す | こわす · kowasu | làm hỏng, phá vỡ | (ex.) うっかりグラスを落として**壊す**。(Vô ý làm rơi vỡ chiếc cốc.) | Cơ bản
+直す | なおす · naosu | sửa chữa, chỉnh sửa | (ex.) 間違いをすぐに**直す**。(Sửa ngay lỗi sai.) | Cơ bản
+並べる | ならべる · naraberu | xếp hàng, bày biện | (ex.) テーブルの上にお皿を**並べる**。(Bày đĩa lên trên bàn.) | Cơ bản
+片付ける | かたづける · katazukeru | dọn dẹp, sắp xếp gọn | (ex.) 勉強したあと机を**片付ける**。(Dọn dẹp bàn gọn gàng sau khi học.) | Cơ bản
+運ぶ | はこぶ · hakobu | vận chuyển, mang vác | (ex.) 重い荷物を部屋まで**運ぶ**。(Mang hành lý nặng tới tận phòng.) | Cơ bản
+届く | とどく · todoku | được giao tới, đến nơi | (ex.) 注文した本が今日**届く**。(Cuốn sách đã đặt được giao tới hôm nay.) | Cơ bản
+変わる | かわる · kawaru | thay đổi | (ex.) 季節が春から夏へ**変わる**。(Mùa thay đổi từ xuân sang hạ.) | Cơ bản
+暖める | あたためる · atatameru | làm ấm, hâm nóng | (ex.) 電子レンジでお弁当を**暖める**。(Hâm nóng hộp cơm bằng lò vi sóng.) | Cơ bản
+冷やす | ひやす · hiyasu | làm lạnh, ướp lạnh | (ex.) 冷蔵庫で飲み物を**冷やす**。(Làm lạnh đồ uống trong tủ lạnh.) | Cơ bản
+明るい | あかるい · akarui | sáng sủa, vui vẻ | (ex.) この部屋は窓が大きくて**明るい**。(Căn phòng này cửa sổ lớn nên rất sáng.) | Cơ bản
+暗い | くらい · kurai | tối tăm | (ex.) 夜道は**暗い**ので気をつける。(Đường ban đêm tối nên hãy cẩn thận.) | Cơ bản
+甘い | あまい · amai | ngọt | (ex.) このケーキはとても**甘い**です。(Chiếc bánh ngọt này rất ngọt.) | Giao tiếp

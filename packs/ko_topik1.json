@@ -173,5 +173,705 @@
     "meaning": "tập thể dục, chơi thể thao",
     "detail": "(ex.) 매일 저녁에 **운동하다**。(Mỗi tối đều tập thể dục.)",
     "category": "Cơ bản"
+  },
+  {
+    "word": "읽다",
+    "phonetic": "ikda",
+    "meaning": "đọc",
+    "detail": "(ex.) 매일 아침 신문을 **읽다**。(Mỗi sáng đọc báo.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "쓰다",
+    "phonetic": "sseuda",
+    "meaning": "viết / sử dụng",
+    "detail": "(ex.) 공책에 새 단어를 **쓰다**。(Viết từ mới vào vở.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "듣다",
+    "phonetic": "deutda",
+    "meaning": "nghe",
+    "detail": "(ex.) 한국 노래를 자주 **듣다**。(Thường xuyên nghe nhạc Hàn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "말하다",
+    "phonetic": "malhada",
+    "meaning": "nói chuyện",
+    "detail": "(ex.) 천천히 **말하다**。(Nói chậm rãi.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "보다",
+    "phonetic": "boda",
+    "meaning": "xem, nhìn",
+    "detail": "(ex.) 주말에 영화를 **보다**。(Cuối tuần xem phim.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "자다",
+    "phonetic": "jada",
+    "meaning": "ngủ",
+    "detail": "(ex.) 밤 열한 시에 **자다**。(Ngủ lúc 11 giờ đêm.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "일어나다",
+    "phonetic": "ireonada",
+    "meaning": "thức dậy",
+    "detail": "(ex.) 아침 일찍 **일어나다**。(Thức dậy sớm buổi sáng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "일하다",
+    "phonetic": "ilhada",
+    "meaning": "làm việc",
+    "detail": "(ex.) 서울에서 **일하다**。(Làm việc ở Seoul.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "쉬다",
+    "phonetic": "swida",
+    "meaning": "nghỉ ngơi",
+    "detail": "(ex.) 집에서 편하게 **쉬다**。(Nghỉ ngơi thoải mái ở nhà.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "만나다",
+    "phonetic": "mannada",
+    "meaning": "gặp gỡ",
+    "detail": "(ex.) 카페에서 친구를 **만나다**。(Gặp bạn ở quán cà phê.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "주다",
+    "phonetic": "juda",
+    "meaning": "cho, tặng",
+    "detail": "(ex.) 친구에게 선물을 **주다**。(Tặng quà cho bạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "받다",
+    "phonetic": "batda",
+    "meaning": "nhận",
+    "detail": "(ex.) 문자를 바로 **받다**。(Nhận tin nhắn ngay lập tức.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "열다",
+    "phonetic": "yeolda",
+    "meaning": "mở",
+    "detail": "(ex.) 창문을 활짝 **열다**。(Mở rộng cửa sổ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "닫다",
+    "phonetic": "datda",
+    "meaning": "đóng",
+    "detail": "(ex.) 가게 문을 **닫다**。(Đóng cửa tiệm.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "크다",
+    "phonetic": "keuda",
+    "meaning": "to, lớn",
+    "detail": "(ex.) 화면이 아주 **크다**。(Màn hình rất lớn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "작다",
+    "phonetic": "jakda",
+    "meaning": "nhỏ, bé",
+    "detail": "(ex.) 글씨가 너무 **작다**。(Chữ nhỏ quá.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "많다",
+    "phonetic": "manta",
+    "meaning": "nhiều",
+    "detail": "(ex.) 오늘 할 일이 **많다**。(Hôm nay có nhiều việc phải làm.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "적다",
+    "phonetic": "jeokda",
+    "meaning": "ít",
+    "detail": "(ex.) 사람이 별로 **적다**。(Không có nhiều người lắm.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "비싸다",
+    "phonetic": "bissada",
+    "meaning": "đắt",
+    "detail": "(ex.) 이 가방은 너무 **비싸다**。(Chiếc túi này đắt quá.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "싸다",
+    "phonetic": "ssada",
+    "meaning": "rẻ",
+    "detail": "(ex.) 가격이 정말 **싸다**。(Giá cả thật sự rẻ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "걷다",
+    "phonetic": "geotda",
+    "meaning": "đi bộ",
+    "detail": "(ex.) 공원에서 천천히 **걷다**。(Đi bộ chậm rãi trong công viên.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "달리다",
+    "phonetic": "dallida",
+    "meaning": "chạy",
+    "detail": "(ex.) 아침마다 운동장을 **달리다**。(Mỗi sáng chạy bộ ở sân vận động.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "타다",
+    "phonetic": "tada",
+    "meaning": "lên (xe, tàu)",
+    "detail": "(ex.) 지하철을 **타다**。(Đi tàu điện ngầm.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "내리다",
+    "phonetic": "naerida",
+    "meaning": "xuống (xe, tàu)",
+    "detail": "(ex.) 다음 역에서 **내리다**。(Xuống ở ga tiếp theo.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "들어가다",
+    "phonetic": "deureogada",
+    "meaning": "đi vào",
+    "detail": "(ex.) 교실에 **들어가다**。(Bước vào phòng học.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "나가다",
+    "phonetic": "nagada",
+    "meaning": "đi ra ngoài",
+    "detail": "(ex.) 잠깐 밖에 **나가다**。(Ra ngoài một lát.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "보내다",
+    "phonetic": "bonaeda",
+    "meaning": "gửi",
+    "detail": "(ex.) 친구에게 메시지를 **보내다**。(Gửi tin nhắn cho bạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "찾다",
+    "phonetic": "chatda",
+    "meaning": "tìm kiếm",
+    "detail": "(ex.) 잃어버린 지갑을 **찾다**。(Tìm chiếc ví bị đánh mất.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "잃어버리다",
+    "phonetic": "ireobeorida",
+    "meaning": "đánh mất",
+    "detail": "(ex.) 우산을 **잃어버리다**。(Làm mất chiếc ô.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "잊어버리다",
+    "phonetic": "ijeobeorida",
+    "meaning": "quên mất",
+    "detail": "(ex.) 약속 시간을 **잊어버리다**。(Quên mất giờ hẹn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "기억하다",
+    "phonetic": "gieokhada",
+    "meaning": "ghi nhớ",
+    "detail": "(ex.) 새 단어를 오래 **기억하다**。(Ghi nhớ từ mới thật lâu.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "가르치다",
+    "phonetic": "gareuchida",
+    "meaning": "dạy, chỉ bảo",
+    "detail": "(ex.) 한국어를 친절하게 **가르치다**。(Dạy tiếng Hàn tận tình.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "묻다",
+    "phonetic": "mutda",
+    "meaning": "hỏi",
+    "detail": "(ex.) 모르는 것을 선생님께 **묻다**。(Hỏi thầy giáo điều chưa biết.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "대답하다",
+    "phonetic": "daedaphada",
+    "meaning": "trả lời",
+    "detail": "(ex.) 질문에 정확하게 **대답하다**。(Trả lời câu hỏi chính xác.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "돕다",
+    "phonetic": "dopda",
+    "meaning": "giúp đỡ",
+    "detail": "(ex.) 어려운 친구를 **돕다**。(Giúp đỡ bạn bè gặp khó khăn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "빠르다",
+    "phonetic": "ppareuda",
+    "meaning": "nhanh",
+    "detail": "(ex.) 인터넷 속도가 아주 **빠르다**。(Tốc độ Internet rất nhanh.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "느리다",
+    "phonetic": "neurida",
+    "meaning": "chậm",
+    "detail": "(ex.) 컴퓨터가 조금 **느리다**。(Máy tính hơi chậm một chút.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "가깝다",
+    "phonetic": "gakkapda",
+    "meaning": "gần",
+    "detail": "(ex.) 집에서 학교까지 **가깝다**。(Từ nhà đến trường rất gần.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "멀다",
+    "phonetic": "meolda",
+    "meaning": "xa",
+    "detail": "(ex.) 공항이 여기서 꽤 **멀다**。(Sân bay khá xa chỗ này.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "깨끗하다",
+    "phonetic": "kkaekkeuthada",
+    "meaning": "sạch sẽ",
+    "detail": "(ex.) 방이 아주 **깨끗하다**。(Căn phòng rất sạch sẽ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "서다",
+    "phonetic": "seoda",
+    "meaning": "đứng",
+    "detail": "(ex.) 버스 정류장에서 줄을 **서다**。(Đứng xếp hàng ở trạm xe buýt.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "앉다",
+    "phonetic": "anda",
+    "meaning": "ngồi",
+    "detail": "(ex.) 빈 의자에 편하게 **앉다**。(Ngồi thoải mái vào chiếc ghế trống.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "멈추다",
+    "phonetic": "meomchuda",
+    "meaning": "dừng lại",
+    "detail": "(ex.) 빨간불에 차가 **멈추다**。(Xe dừng lại trước đèn đỏ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "건너다",
+    "phonetic": "geonneoda",
+    "meaning": "băng qua (đường)",
+    "detail": "(ex.) 횡단보도를 조심해서 **건너다**。(Cẩn thận băng qua vạch sang đường.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "씻다",
+    "phonetic": "ssitda",
+    "meaning": "rửa, giặt",
+    "detail": "(ex.) 밥 먹기 전에 손을 깨끗이 **씻다**。(Rửa sạch tay trước khi ăn cơm.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "청소하다",
+    "phonetic": "cheongsohada",
+    "meaning": "dọn dẹp, lau dọn",
+    "detail": "(ex.) 주말마다 방을 **청소하다**。(Mỗi cuối tuần dọn dẹp phòng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "빨래하다",
+    "phonetic": "ppallaehada",
+    "meaning": "giặt quần áo",
+    "detail": "(ex.) 날씨 좋은 날에 **빨래하다**。(Giặt quần áo vào ngày thời tiết đẹp.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "요리하다",
+    "phonetic": "yorihada",
+    "meaning": "nấu ăn",
+    "detail": "(ex.) 저녁에 집에서 직접 **요리하다**。(Buổi tối tự nấu ăn ở nhà.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "연습하다",
+    "phonetic": "yeonseuphada",
+    "meaning": "luyện tập",
+    "detail": "(ex.) 매일 발음을 소리 내어 **연습하다**。(Mỗi ngày luyện phát âm thành tiếng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "질문하다",
+    "phonetic": "jilmunhada",
+    "meaning": "đặt câu hỏi",
+    "detail": "(ex.) 모르는 부분은 바로 **질문하다**。(Phần nào chưa biết thì đặt câu hỏi ngay.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "끝나다",
+    "phonetic": "kkeunnada",
+    "meaning": "kết thúc, xong",
+    "detail": "(ex.) 오후 여섯 시에 수업이 **끝나다**。(Lớp học kết thúc lúc 6 giờ chiều.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "즐겁다",
+    "phonetic": "jeulgeopda",
+    "meaning": "vui vẻ, hào hứng",
+    "detail": "(ex.) 게임으로 공부하니 정말 **즐겁다**。(Học bằng trò chơi thật sự rất vui.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "바쁘다",
+    "phonetic": "bappeuda",
+    "meaning": "bận rộn",
+    "detail": "(ex.) 요즘 회사 일이 아주 **바쁘다**。(Dạo này việc công ty rất bận.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "조용하다",
+    "phonetic": "joyonghada",
+    "meaning": "yên tĩnh",
+    "detail": "(ex.) 도서관 안은 항상 **조용하다**。(Bên trong thư viện luôn yên tĩnh.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "시끄럽다",
+    "phonetic": "sikkeureopda",
+    "meaning": "ồn ào",
+    "detail": "(ex.) 시장 근처는 조금 **시끄럽다**。(Gần chợ hơi ồn ào một chút.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "친절하다",
+    "phonetic": "chinjeolhada",
+    "meaning": "thân thiện, niềm nở",
+    "detail": "(ex.) 직원이 아주 **친절하다**。(Nhân viên vô cùng niềm nở.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "편리하다",
+    "phonetic": "pyeollihada",
+    "meaning": "tiện lợi",
+    "detail": "(ex.) 모바일 앱이 정말 **편리하다**。(Ứng dụng di động thật sự tiện lợi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "어렵다",
+    "phonetic": "eoryeopda",
+    "meaning": "khó",
+    "detail": "(ex.) 처음에는 문법이 조금 **어렵다**。(Ban đầu ngữ pháp hơi khó một chút.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "쉽다",
+    "phonetic": "swipda",
+    "meaning": "dễ",
+    "detail": "(ex.) 설명이 간단해서 이해하기 **쉽다**。(Giải thích đơn giản nên rất dễ hiểu.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "맛있다",
+    "phonetic": "masitda",
+    "meaning": "ngon",
+    "detail": "(ex.) 이 식당 음식이 정말 **맛있다**。(Món ăn của nhà hàng này thật sự ngon.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "팔다",
+    "phonetic": "palda",
+    "meaning": "bán",
+    "detail": "(ex.) 중고 휴대폰을 안전하게 **팔다**。(Bán điện thoại cũ một cách an toàn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "알다",
+    "phonetic": "alda",
+    "meaning": "biết",
+    "detail": "(ex.) 이 단어의 뜻을 잘 **알다**。(Biết rõ nghĩa của từ vựng này.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "모르다",
+    "phonetic": "moreuda",
+    "meaning": "không biết",
+    "detail": "(ex.) 모르는 단어는 바로 검색해요。(Từ nào không biết thì tra cứu ngay.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "살다",
+    "phonetic": "salda",
+    "meaning": "sống, cư trú",
+    "detail": "(ex.) 가족과 함께 하노이에 **살다**。(Sống cùng gia đình tại Hà Nội.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "자르다",
+    "phonetic": "jareuda",
+    "meaning": "cắt",
+    "detail": "(ex.) 가위로 종이를 반듯하게 **자르다**。(Cắt giấy ngay ngắn bằng kéo.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "붙이다",
+    "phonetic": "buchida",
+    "meaning": "dán, gắn vào",
+    "detail": "(ex.) 벽에 메모지를 **붙이다**。(Dán giấy ghi chú lên tường.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "누르다",
+    "phonetic": "nureuda",
+    "meaning": "ấn, bấm nút",
+    "detail": "(ex.) 시작 버튼을 가볍게 **누르다**。(Ấn nhẹ nút bắt đầu.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "당기다",
+    "phonetic": "danggida",
+    "meaning": "kéo",
+    "detail": "(ex.) 문을 몸쪽으로 **당기다**。(Kéo cửa về phía người.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "끄다",
+    "phonetic": "kkeuda",
+    "meaning": "tắt (đèn, điện thoại)",
+    "detail": "(ex.) 자기 전에 불을 **끄다**。(Tắt đèn trước khi đi ngủ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "켜다",
+    "phonetic": "kyeoda",
+    "meaning": "bật (đèn, điện thoại)",
+    "detail": "(ex.) 아침에 컴퓨터를 **켜다**。(Buổi sáng bật máy tính lên.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "서두르다",
+    "phonetic": "seodureuda",
+    "meaning": "vội vàng, khẩn trương",
+    "detail": "(ex.) 늦지 않게 조금 **서두르다**。(Khẩn trương một chút để không bị muộn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "부르다",
+    "phonetic": "bureuda",
+    "meaning": "gọi, hát",
+    "detail": "(ex.) 택시를 빨리 **부르다**。(Gọi nhanh một chiếc taxi.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "보여주다",
+    "phonetic": "boyeojuda",
+    "meaning": "cho xem, hiển thị",
+    "detail": "(ex.) 친구에게 새 앱을 **보여주다**。(Cho bạn xem ứng dụng mới.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "입다",
+    "phonetic": "ipda",
+    "meaning": "mặc (quần áo)",
+    "detail": "(ex.) 날씨가 추워서 외투를 **입다**。(Trời lạnh nên mặc áo khoác.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "벗다",
+    "phonetic": "beotda",
+    "meaning": "cởi (quần áo, giày)",
+    "detail": "(ex.) 현관에서 신발을 **벗다**。(Cởi giày ở cửa ra vào.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "무겁다",
+    "phonetic": "mugeopda",
+    "meaning": "nặng",
+    "detail": "(ex.) 이 가방은 생각보다 **무겁다**。(Chiếc túi này nặng hơn tôi nghĩ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "가볍다",
+    "phonetic": "gabyeopda",
+    "meaning": "nhẹ",
+    "detail": "(ex.) 새 노트북이 아주 **가볍다**。(Chiếc laptop mới rất nhẹ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "넓다",
+    "phonetic": "neolda",
+    "meaning": "rộng",
+    "detail": "(ex.) 거실이 아주 **넓다**。(Phòng khách rất rộng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "좁다",
+    "phonetic": "jopda",
+    "meaning": "hẹp, chật",
+    "detail": "(ex.) 골목길이 조금 **좁다**。(Con ngõ hơi hẹp một chút.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "아프다",
+    "phonetic": "apeuda",
+    "meaning": "đau, ốm",
+    "detail": "(ex.) 어제부터 머리가 조금 **아프다**。(Từ hôm qua đầu hơi đau một chút.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "노래하다",
+    "phonetic": "noraehada",
+    "meaning": "hát",
+    "detail": "(ex.) 친구들과 노래방에서 신나게 **노래하다**。(Hát vui vẻ cùng bạn bè ở quán karaoke.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "춤추다",
+    "phonetic": "chumchuda",
+    "meaning": "nhảy, khiêu vũ",
+    "detail": "(ex.) 음악에 맞춰 즐겁게 **춤추다**。(Nhảy múa vui vẻ theo điệu nhạc.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "그리다",
+    "phonetic": "geurida",
+    "meaning": "vẽ",
+    "detail": "(ex.) 태블릿으로 예쁜 그림을 **그리다**。(Vẽ bức tranh đẹp bằng máy tính bảng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "찍다",
+    "phonetic": "jjikda",
+    "meaning": "chụp (ảnh), quay",
+    "detail": "(ex.) 여행지에서 멋진 사진을 **찍다**。(Chụp những bức ảnh đẹp ở điểm du lịch.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "고치다",
+    "phonetic": "gochida",
+    "meaning": "sửa chữa, chỉnh sửa",
+    "detail": "(ex.) 잘못된 문장을 바로 **고치다**。(Chỉnh sửa ngay câu bị sai.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "부수다",
+    "phonetic": "busuda",
+    "meaning": "làm vỡ, phá hỏng",
+    "detail": "(ex.) 실수로 컵을 떨어뜨려 **부수다**。(Vô ý làm rơi vỡ chiếc cốc.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "옮기다",
+    "phonetic": "omgida",
+    "meaning": "di chuyển, chuyển dời",
+    "detail": "(ex.) 무거운 상자를 거실로 **옮기다**。(Chuyển chiếc hộp nặng ra phòng khách.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "바꾸다",
+    "phonetic": "bakkuda",
+    "meaning": "thay đổi, đổi",
+    "detail": "(ex.) 앱 언어를 한국어로 **바꾸다**。(Đổi ngôn ngữ ứng dụng sang tiếng Hàn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "밝다",
+    "phonetic": "bakda",
+    "meaning": "sáng sủa, tươi sáng",
+    "detail": "(ex.) 낮에는 햇빛이 들어와 방이 **밝다**。(Ban ngày ánh nắng chiếu vào nên phòng rất sáng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "어둡다",
+    "phonetic": "eodupda",
+    "meaning": "tối tăm",
+    "detail": "(ex.) 밤이 되어 밖이 많이 **어둡다**。(Trời tối rồi nên bên ngoài rất tối.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "달다",
+    "phonetic": "dalda",
+    "meaning": "ngọt",
+    "detail": "(ex.) 이 수박은 정말 **달다**。(Quả dưa hấu này thật sự rất ngọt.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "맵다",
+    "phonetic": "maepda",
+    "meaning": "cay",
+    "detail": "(ex.) 한국 떡볶이는 조금 **맵다**。(Bánh gạo cay Hàn Quốc hơi cay một chút.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "짜다",
+    "phonetic": "jjada",
+    "meaning": "mặn",
+    "detail": "(ex.) 국이 조금 **짜다**서 물을 넣었어요。(Canh hơi mặn nên tôi đã cho thêm nước.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "덥다",
+    "phonetic": "deopda",
+    "meaning": "nóng (thời tiết)",
+    "detail": "(ex.) 여름에는 날씨가 무척 **덥다**。(Vào mùa hè thời tiết vô cùng nóng.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "춥다",
+    "phonetic": "chupda",
+    "meaning": "lạnh (thời tiết)",
+    "detail": "(ex.) 겨울 아침에는 바람이 차고 **춥다**。(Buổi sáng mùa đông gió lạnh và buốt.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "따뜻하다",
+    "phonetic": "ttatteuthada",
+    "meaning": "ấm áp",
+    "detail": "(ex.) 봄이 오니 날씨가 **따뜻하다**。(Mùa xuân tới nên thời tiết ấm áp.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "시원하다",
+    "phonetic": "siwonhada",
+    "meaning": "mát mẻ",
+    "detail": "(ex.) 에어컨을 켜니 방이 **시원하다**。(Bật điều hòa lên nên căn phòng mát mẻ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "피곤하다",
+    "phonetic": "pigonhada",
+    "meaning": "mệt mỏi",
+    "detail": "(ex.) 늦게까지 일해서 조금 **피곤하다**。(Làm việc tới muộn nên hơi mệt mỏi.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "배고프다",
+    "phonetic": "baegopeuda",
+    "meaning": "đói bụng",
+    "detail": "(ex.) 점심시간이 지나서 너무 **배고프다**。(Qua giờ trưa rồi nên đói bụng quá.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "목마르다",
+    "phonetic": "mongmareuda",
+    "meaning": "khát nước",
+    "detail": "(ex.) 운동을 열심히 해서 **목마르다**。(Tập thể dục hăng say nên khát nước.)",
+    "category": "Giao tiếp"
   }
 ]

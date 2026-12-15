@@ -23,3 +23,103 @@
 배우다 | baeuda | học hỏi | (ex.) 새로운 기술을 **배우다**。(Học kỹ năng mới.) | Học thuật
 좋아하다 | joahada | thích | (ex.) 한국 음식을 아주 **좋아하다**。(Rất thích món ăn Hàn Quốc.) | Giao tiếp
 운동하다 | undonghada | tập thể dục, chơi thể thao | (ex.) 매일 저녁에 **운동하다**。(Mỗi tối đều tập thể dục.) | Cơ bản
+읽다 | ikda | đọc | (ex.) 매일 아침 신문을 **읽다**。(Mỗi sáng đọc báo.) | Cơ bản
+쓰다 | sseuda | viết / sử dụng | (ex.) 공책에 새 단어를 **쓰다**。(Viết từ mới vào vở.) | Cơ bản
+듣다 | deutda | nghe | (ex.) 한국 노래를 자주 **듣다**。(Thường xuyên nghe nhạc Hàn.) | Cơ bản
+말하다 | malhada | nói chuyện | (ex.) 천천히 **말하다**。(Nói chậm rãi.) | Giao tiếp
+보다 | boda | xem, nhìn | (ex.) 주말에 영화를 **보다**。(Cuối tuần xem phim.) | Cơ bản
+자다 | jada | ngủ | (ex.) 밤 열한 시에 **자다**。(Ngủ lúc 11 giờ đêm.) | Cơ bản
+일어나다 | ireonada | thức dậy | (ex.) 아침 일찍 **일어나다**。(Thức dậy sớm buổi sáng.) | Cơ bản
+일하다 | ilhada | làm việc | (ex.) 서울에서 **일하다**。(Làm việc ở Seoul.) | Công việc
+쉬다 | swida | nghỉ ngơi | (ex.) 집에서 편하게 **쉬다**。(Nghỉ ngơi thoải mái ở nhà.) | Cơ bản
+만나다 | mannada | gặp gỡ | (ex.) 카페에서 친구를 **만나다**。(Gặp bạn ở quán cà phê.) | Giao tiếp
+주다 | juda | cho, tặng | (ex.) 친구에게 선물을 **주다**。(Tặng quà cho bạn.) | Giao tiếp
+받다 | batda | nhận | (ex.) 문자를 바로 **받다**。(Nhận tin nhắn ngay lập tức.) | Giao tiếp
+열다 | yeolda | mở | (ex.) 창문을 활짝 **열다**。(Mở rộng cửa sổ.) | Cơ bản
+닫다 | datda | đóng | (ex.) 가게 문을 **닫다**。(Đóng cửa tiệm.) | Cơ bản
+크다 | keuda | to, lớn | (ex.) 화면이 아주 **크다**。(Màn hình rất lớn.) | Cơ bản
+작다 | jakda | nhỏ, bé | (ex.) 글씨가 너무 **작다**。(Chữ nhỏ quá.) | Cơ bản
+많다 | manta | nhiều | (ex.) 오늘 할 일이 **많다**。(Hôm nay có nhiều việc phải làm.) | Cơ bản
+적다 | jeokda | ít | (ex.) 사람이 별로 **적다**。(Không có nhiều người lắm.) | Cơ bản
+비싸다 | bissada | đắt | (ex.) 이 가방은 너무 **비싸다**。(Chiếc túi này đắt quá.) | Giao tiếp
+싸다 | ssada | rẻ | (ex.) 가격이 정말 **싸다**。(Giá cả thật sự rẻ.) | Giao tiếp
+걷다 | geotda | đi bộ | (ex.) 공원에서 천천히 **걷다**。(Đi bộ chậm rãi trong công viên.) | Cơ bản
+달리다 | dallida | chạy | (ex.) 아침마다 운동장을 **달리다**。(Mỗi sáng chạy bộ ở sân vận động.) | Cơ bản
+타다 | tada | lên (xe, tàu) | (ex.) 지하철을 **타다**。(Đi tàu điện ngầm.) | Cơ bản
+내리다 | naerida | xuống (xe, tàu) | (ex.) 다음 역에서 **내리다**。(Xuống ở ga tiếp theo.) | Cơ bản
+들어가다 | deureogada | đi vào | (ex.) 교실에 **들어가다**。(Bước vào phòng học.) | Cơ bản
+나가다 | nagada | đi ra ngoài | (ex.) 잠깐 밖에 **나가다**。(Ra ngoài một lát.) | Cơ bản
+보내다 | bonaeda | gửi | (ex.) 친구에게 메시지를 **보내다**。(Gửi tin nhắn cho bạn.) | Giao tiếp
+찾다 | chatda | tìm kiếm | (ex.) 잃어버린 지갑을 **찾다**。(Tìm chiếc ví bị đánh mất.) | Cơ bản
+잃어버리다 | ireobeorida | đánh mất | (ex.) 우산을 **잃어버리다**。(Làm mất chiếc ô.) | Cơ bản
+잊어버리다 | ijeobeorida | quên mất | (ex.) 약속 시간을 **잊어버리다**。(Quên mất giờ hẹn.) | Cơ bản
+기억하다 | gieokhada | ghi nhớ | (ex.) 새 단어를 오래 **기억하다**。(Ghi nhớ từ mới thật lâu.) | Học thuật
+가르치다 | gareuchida | dạy, chỉ bảo | (ex.) 한국어를 친절하게 **가르치다**。(Dạy tiếng Hàn tận tình.) | Học thuật
+묻다 | mutda | hỏi | (ex.) 모르는 것을 선생님께 **묻다**。(Hỏi thầy giáo điều chưa biết.) | Giao tiếp
+대답하다 | daedaphada | trả lời | (ex.) 질문에 정확하게 **대답하다**。(Trả lời câu hỏi chính xác.) | Giao tiếp
+돕다 | dopda | giúp đỡ | (ex.) 어려운 친구를 **돕다**。(Giúp đỡ bạn bè gặp khó khăn.) | Giao tiếp
+빠르다 | ppareuda | nhanh | (ex.) 인터넷 속도가 아주 **빠르다**。(Tốc độ Internet rất nhanh.) | Cơ bản
+느리다 | neurida | chậm | (ex.) 컴퓨터가 조금 **느리다**。(Máy tính hơi chậm một chút.) | Cơ bản
+가깝다 | gakkapda | gần | (ex.) 집에서 학교까지 **가깝다**。(Từ nhà đến trường rất gần.) | Cơ bản
+멀다 | meolda | xa | (ex.) 공항이 여기서 꽤 **멀다**。(Sân bay khá xa chỗ này.) | Cơ bản
+깨끗하다 | kkaekkeuthada | sạch sẽ | (ex.) 방이 아주 **깨끗하다**。(Căn phòng rất sạch sẽ.) | Cơ bản
+서다 | seoda | đứng | (ex.) 버스 정류장에서 줄을 **서다**。(Đứng xếp hàng ở trạm xe buýt.) | Cơ bản
+앉다 | anda | ngồi | (ex.) 빈 의자에 편하게 **앉다**。(Ngồi thoải mái vào chiếc ghế trống.) | Cơ bản
+멈추다 | meomchuda | dừng lại | (ex.) 빨간불에 차가 **멈추다**。(Xe dừng lại trước đèn đỏ.) | Cơ bản
+건너다 | geonneoda | băng qua (đường) | (ex.) 횡단보도를 조심해서 **건너다**。(Cẩn thận băng qua vạch sang đường.) | Cơ bản
+씻다 | ssitda | rửa, giặt | (ex.) 밥 먹기 전에 손을 깨끗이 **씻다**。(Rửa sạch tay trước khi ăn cơm.) | Cơ bản
+청소하다 | cheongsohada | dọn dẹp, lau dọn | (ex.) 주말마다 방을 **청소하다**。(Mỗi cuối tuần dọn dẹp phòng.) | Cơ bản
+빨래하다 | ppallaehada | giặt quần áo | (ex.) 날씨 좋은 날에 **빨래하다**。(Giặt quần áo vào ngày thời tiết đẹp.) | Cơ bản
+요리하다 | yorihada | nấu ăn | (ex.) 저녁에 집에서 직접 **요리하다**。(Buổi tối tự nấu ăn ở nhà.) | Cơ bản
+연습하다 | yeonseuphada | luyện tập | (ex.) 매일 발음을 소리 내어 **연습하다**。(Mỗi ngày luyện phát âm thành tiếng.) | Học thuật
+질문하다 | jilmunhada | đặt câu hỏi | (ex.) 모르는 부분은 바로 **질문하다**。(Phần nào chưa biết thì đặt câu hỏi ngay.) | Học thuật
+끝나다 | kkeunnada | kết thúc, xong | (ex.) 오후 여섯 시에 수업이 **끝나다**。(Lớp học kết thúc lúc 6 giờ chiều.) | Cơ bản
+즐겁다 | jeulgeopda | vui vẻ, hào hứng | (ex.) 게임으로 공부하니 정말 **즐겁다**。(Học bằng trò chơi thật sự rất vui.) | Giao tiếp
+바쁘다 | bappeuda | bận rộn | (ex.) 요즘 회사 일이 아주 **바쁘다**。(Dạo này việc công ty rất bận.) | Giao tiếp
+조용하다 | joyonghada | yên tĩnh | (ex.) 도서관 안은 항상 **조용하다**。(Bên trong thư viện luôn yên tĩnh.) | Cơ bản
+시끄럽다 | sikkeureopda | ồn ào | (ex.) 시장 근처는 조금 **시끄럽다**。(Gần chợ hơi ồn ào một chút.) | Cơ bản
+친절하다 | chinjeolhada | thân thiện, niềm nở | (ex.) 직원이 아주 **친절하다**。(Nhân viên vô cùng niềm nở.) | Giao tiếp
+편리하다 | pyeollihada | tiện lợi | (ex.) 모바일 앱이 정말 **편리하다**。(Ứng dụng di động thật sự tiện lợi.) | Cơ bản
+어렵다 | eoryeopda | khó | (ex.) 처음에는 문법이 조금 **어렵다**。(Ban đầu ngữ pháp hơi khó một chút.) | Học thuật
+쉽다 | swipda | dễ | (ex.) 설명이 간단해서 이해하기 **쉽다**。(Giải thích đơn giản nên rất dễ hiểu.) | Học thuật
+맛있다 | masitda | ngon | (ex.) 이 식당 음식이 정말 **맛있다**。(Món ăn của nhà hàng này thật sự ngon.) | Giao tiếp
+팔다 | palda | bán | (ex.) 중고 휴대폰을 안전하게 **팔다**。(Bán điện thoại cũ một cách an toàn.) | Cơ bản
+알다 | alda | biết | (ex.) 이 단어의 뜻을 잘 **알다**。(Biết rõ nghĩa của từ vựng này.) | Cơ bản
+모르다 | moreuda | không biết | (ex.) 모르는 단어는 바로 검색해요。(Từ nào không biết thì tra cứu ngay.) | Cơ bản
+살다 | salda | sống, cư trú | (ex.) 가족과 함께 하노이에 **살다**。(Sống cùng gia đình tại Hà Nội.) | Cơ bản
+자르다 | jareuda | cắt | (ex.) 가위로 종이를 반듯하게 **자르다**。(Cắt giấy ngay ngắn bằng kéo.) | Cơ bản
+붙이다 | buchida | dán, gắn vào | (ex.) 벽에 메모지를 **붙이다**。(Dán giấy ghi chú lên tường.) | Cơ bản
+누르다 | nureuda | ấn, bấm nút | (ex.) 시작 버튼을 가볍게 **누르다**。(Ấn nhẹ nút bắt đầu.) | Cơ bản
+당기다 | danggida | kéo | (ex.) 문을 몸쪽으로 **당기다**。(Kéo cửa về phía người.) | Cơ bản
+끄다 | kkeuda | tắt (đèn, điện thoại) | (ex.) 자기 전에 불을 **끄다**。(Tắt đèn trước khi đi ngủ.) | Cơ bản
+켜다 | kyeoda | bật (đèn, điện thoại) | (ex.) 아침에 컴퓨터를 **켜다**。(Buổi sáng bật máy tính lên.) | Cơ bản
+서두르다 | seodureuda | vội vàng, khẩn trương | (ex.) 늦지 않게 조금 **서두르다**。(Khẩn trương một chút để không bị muộn.) | Giao tiếp
+부르다 | bureuda | gọi, hát | (ex.) 택시를 빨리 **부르다**。(Gọi nhanh một chiếc taxi.) | Giao tiếp
+보여주다 | boyeojuda | cho xem, hiển thị | (ex.) 친구에게 새 앱을 **보여주다**。(Cho bạn xem ứng dụng mới.) | Giao tiếp
+입다 | ipda | mặc (quần áo) | (ex.) 날씨가 추워서 외투를 **입다**。(Trời lạnh nên mặc áo khoác.) | Cơ bản
+벗다 | beotda | cởi (quần áo, giày) | (ex.) 현관에서 신발을 **벗다**。(Cởi giày ở cửa ra vào.) | Cơ bản
+무겁다 | mugeopda | nặng | (ex.) 이 가방은 생각보다 **무겁다**。(Chiếc túi này nặng hơn tôi nghĩ.) | Cơ bản
+가볍다 | gabyeopda | nhẹ | (ex.) 새 노트북이 아주 **가볍다**。(Chiếc laptop mới rất nhẹ.) | Cơ bản
+넓다 | neolda | rộng | (ex.) 거실이 아주 **넓다**。(Phòng khách rất rộng.) | Cơ bản
+좁다 | jopda | hẹp, chật | (ex.) 골목길이 조금 **좁다**。(Con ngõ hơi hẹp một chút.) | Cơ bản
+아프다 | apeuda | đau, ốm | (ex.) 어제부터 머리가 조금 **아프다**。(Từ hôm qua đầu hơi đau một chút.) | Giao tiếp
+노래하다 | noraehada | hát | (ex.) 친구들과 노래방에서 신나게 **노래하다**。(Hát vui vẻ cùng bạn bè ở quán karaoke.) | Giao tiếp
+춤추다 | chumchuda | nhảy, khiêu vũ | (ex.) 음악에 맞춰 즐겁게 **춤추다**。(Nhảy múa vui vẻ theo điệu nhạc.) | Giao tiếp
+그리다 | geurida | vẽ | (ex.) 태블릿으로 예쁜 그림을 **그리다**。(Vẽ bức tranh đẹp bằng máy tính bảng.) | Cơ bản
+찍다 | jjikda | chụp (ảnh), quay | (ex.) 여행지에서 멋진 사진을 **찍다**。(Chụp những bức ảnh đẹp ở điểm du lịch.) | Giao tiếp
+고치다 | gochida | sửa chữa, chỉnh sửa | (ex.) 잘못된 문장을 바로 **고치다**。(Chỉnh sửa ngay câu bị sai.) | Cơ bản
+부수다 | busuda | làm vỡ, phá hỏng | (ex.) 실수로 컵을 떨어뜨려 **부수다**。(Vô ý làm rơi vỡ chiếc cốc.) | Cơ bản
+옮기다 | omgida | di chuyển, chuyển dời | (ex.) 무거운 상자를 거실로 **옮기다**。(Chuyển chiếc hộp nặng ra phòng khách.) | Cơ bản
+바꾸다 | bakkuda | thay đổi, đổi | (ex.) 앱 언어를 한국어로 **바꾸다**。(Đổi ngôn ngữ ứng dụng sang tiếng Hàn.) | Cơ bản
+밝다 | bakda | sáng sủa, tươi sáng | (ex.) 낮에는 햇빛이 들어와 방이 **밝다**。(Ban ngày ánh nắng chiếu vào nên phòng rất sáng.) | Cơ bản
+어둡다 | eodupda | tối tăm | (ex.) 밤이 되어 밖이 많이 **어둡다**。(Trời tối rồi nên bên ngoài rất tối.) | Cơ bản
+달다 | dalda | ngọt | (ex.) 이 수박은 정말 **달다**。(Quả dưa hấu này thật sự rất ngọt.) | Giao tiếp
+맵다 | maepda | cay | (ex.) 한국 떡볶이는 조금 **맵다**。(Bánh gạo cay Hàn Quốc hơi cay một chút.) | Giao tiếp
+짜다 | jjada | mặn | (ex.) 국이 조금 **짜다**서 물을 넣었어요。(Canh hơi mặn nên tôi đã cho thêm nước.) | Giao tiếp
+덥다 | deopda | nóng (thời tiết) | (ex.) 여름에는 날씨가 무척 **덥다**。(Vào mùa hè thời tiết vô cùng nóng.) | Giao tiếp
+춥다 | chupda | lạnh (thời tiết) | (ex.) 겨울 아침에는 바람이 차고 **춥다**。(Buổi sáng mùa đông gió lạnh và buốt.) | Giao tiếp
+따뜻하다 | ttatteuthada | ấm áp | (ex.) 봄이 오니 날씨가 **따뜻하다**。(Mùa xuân tới nên thời tiết ấm áp.) | Giao tiếp
+시원하다 | siwonhada | mát mẻ | (ex.) 에어컨을 켜니 방이 **시원하다**。(Bật điều hòa lên nên căn phòng mát mẻ.) | Giao tiếp
+피곤하다 | pigonhada | mệt mỏi | (ex.) 늦게까지 일해서 조금 **피곤하다**。(Làm việc tới muộn nên hơi mệt mỏi.) | Giao tiếp
+배고프다 | baegopeuda | đói bụng | (ex.) 점심시간이 지나서 너무 **배고프다**。(Qua giờ trưa rồi nên đói bụng quá.) | Giao tiếp
+목마르다 | mongmareuda | khát nước | (ex.) 운동을 열심히 해서 **목마르다**。(Tập thể dục hăng say nên khát nước.) | Giao tiếp

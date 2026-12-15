@@ -23,3 +23,103 @@
 便宜 | piányi | rẻ | (ex.) 这家店的东西很**便宜**。(Đồ của cửa hàng này rất rẻ.) | Giao tiếp
 漂亮 | piàoliang | đẹp, xinh đẹp | (ex.) 这个界面设计很**漂亮**。(Thiết kế giao diện này rất đẹp.) | Giao tiếp
 快乐 | kuàilè | vui vẻ, hạnh phúc | (ex.) 祝你每天都**快乐**！(Chúc bạn mỗi ngày đều vui vẻ!) | Giao tiếp
+吃饭 | chīfàn | ăn cơm | (ex.) 中午十二点一起去**吃饭**。(12 giờ trưa cùng nhau đi ăn cơm.) | Cơ bản
+喝水 | hēshuǐ | uống nước | (ex.) 每天要多**喝水**。(Mỗi ngày cần uống nhiều nước.) | Cơ bản
+睡觉 | shuìjiào | đi ngủ | (ex.) 晚上十一点准时**睡觉**。(11 giờ tối đi ngủ đúng giờ.) | Cơ bản
+起床 | qǐchuáng | thức dậy | (ex.) 早上六点半**起床**。(6 rưỡi sáng thức dậy.) | Cơ bản
+看书 | kànshū | đọc sách | (ex.) 他喜欢在图书馆**看书**。(Anh ấy thích đọc sách ở thư viện.) | Học thuật
+说话 | shuōhuà | nói chuyện | (ex.) 请大家小声**说话**。(Xin mọi người nói chuyện nhỏ tiếng.) | Giao tiếp
+写字 | xiězì | viết chữ | (ex.) 练习用毛笔**写字**。(Luyện tập viết chữ bằng bút lông.) | Học thuật
+认识 | rènshi | quen biết | (ex.) 很高兴**认识**你！(Rất vui được quen biết bạn!) | Giao tiếp
+知道 | zhīdào | biết | (ex.) 我**知道**怎么操作这个软件。(Tôi biết cách thao tác phần mềm này.) | Cơ bản
+觉得 | juéde | cảm thấy, cho rằng | (ex.) 你**觉得**这个方案怎么样？(Bạn thấy phương án này thế nào?) | Giao tiếp
+希望 | xīwàng | hy vọng | (ex.) **希望**一切顺利！(Hy vọng mọi việc thuận lợi!) | Giao tiếp
+需要 | xūyào | cần, cần thiết | (ex.) 我们**需要**更多的数据支持。(Chúng tôi cần thêm dữ liệu hỗ trợ.) | Cơ bản
+高兴 | gāoxìng | vui vẻ, mừng rỡ | (ex.) 听到这个消息我非常**高兴**。(Nghe tin này tôi vô cùng vui mừng.) | Giao tiếp
+忙 | máng | bận rộn | (ex.) 最近工作很**忙**。(Dạo này công việc rất bận.) | Cơ bản
+累 | lèi | mệt mỏi | (ex.) 忙了一天有点**累**了。(Bận cả ngày hơi mệt rồi.) | Cơ bản
+好吃 | hǎochī | ngon miệng | (ex.) 这家店的菜真**好吃**。(Món ăn của quán này thật ngon.) | Giao tiếp
+好看 | hǎokàn | đẹp mắt, hay | (ex.) 这个深色主题非常**好看**。(Giao diện tối này rất đẹp mắt.) | Giao tiếp
+没关系 | méi guānxi | không sao đâu | (ex.) **没关系**，下次注意就好。(Không sao đâu, lần sau chú ý là được.) | Giao tiếp
+大家 | dàjiā | mọi người | (ex.) **大家**早上好！(Chào buổi sáng mọi người!) | Giao tiếp
+一起 | yìqǐ | cùng nhau | (ex.) 我们**一起**努力吧！(Chúng ta cùng nhau cố gắng nhé!) | Giao tiếp
+走路 | zǒulù | đi bộ | (ex.) 我每天早上**走路**去上班。(Mỗi sáng tôi đi bộ đi làm.) | Cơ bản
+跑步 | pǎobù | chạy bộ | (ex.) 他喜欢在公园里**跑步**。(Anh ấy thích chạy bộ trong công viên.) | Cơ bản
+坐车 | zuòchē | đi xe, ngồi xe | (ex.) 从这里**坐车**到机场要半小时。(Từ đây đi xe tới sân bay mất nửa tiếng.) | Cơ bản
+买东西 | mǎi dōngxi | mua đồ, mua sắm | (ex.) 周末去超市**买东西**。(Cuối tuần đi siêu thị mua đồ.) | Giao tiếp
+喝茶 | hēchá | uống trà | (ex.) 请坐下来一起**喝茶**吧。(Mời ngồi xuống cùng uống trà nhé.) | Giao tiếp
+听音乐 | tīng yīnyuè | nghe nhạc | (ex.) 休息的时候我喜欢**听音乐**。(Lúc nghỉ ngơi tôi thích nghe nhạc.) | Cơ bản
+看电影 | kàn diànyǐng | xem phim | (ex.) 晚上我们去看**电影**吧。(Tối nay chúng ta đi xem phim nhé.) | Giao tiếp
+打电话 | dǎ diànhuà | gọi điện thoại | (ex.) 有急事请给我**打电话**。(Có việc gấp xin hãy gọi điện cho tôi.) | Giao tiếp
+发短信 | fā duǎnxìn | gửi tin nhắn | (ex.) 系统已经给你**发短信**了。(Hệ thống đã gửi tin nhắn cho bạn rồi.) | Giao tiếp
+忘记 | wàngjì | quên | (ex.) 别**忘记**每天复习十个单词。(Đừng quên ôn tập 10 từ vựng mỗi ngày.) | Cơ bản
+记得 | jìde | nhớ | (ex.) 我还**记得**我们第一次见面的地方。(Tôi vẫn nhớ nơi lần đầu chúng ta gặp nhau.) | Cơ bản
+告诉 | gàosu | nói cho biết, báo cho | (ex.) 请**告诉**我你的决定。(Xin hãy cho tôi biết quyết định của bạn.) | Giao tiếp
+回答 | huídá | trả lời | (ex.) 请认真**回答**这个问题。(Xin hãy trả lời nghiêm túc câu hỏi này.) | Giao tiếp
+介绍 | jièshào | giới thiệu | (ex.) 我来给大家**介绍**一下新功能。(Tôi xin giới thiệu với mọi người tính năng mới.) | Giao tiếp
+欢迎 | huānyíng | hoan nghênh, chào đón | (ex.) **欢迎**使用我们的学习软件！(Chào mừng sử dụng phần mềm học tập của chúng tôi!) | Giao tiếp
+快 | kuài | nhanh | (ex.) 这个软件运行速度非常**快**。(Phần mềm này chạy tốc độ rất nhanh.) | Cơ bản
+慢 | màn | chậm | (ex.) 请说**慢**一点，我听不太懂。(Xin hãy nói chậm một chút, tôi nghe chưa rõ.) | Giao tiếp
+近 | jìn | gần | (ex.) 地铁站离我家很**近**。(Ga tàu điện ngầm rất gần nhà tôi.) | Cơ bản
+远 | yuǎn | xa | (ex.) 机场离市中心有点**远**。(Sân bay hơi xa trung tâm thành phố một chút.) | Cơ bản
+干净 | gānjìng | sạch sẽ | (ex.) 界面设计非常**干净**整洁。(Thiết kế giao diện vô cùng sạch sẽ gọn gàng.) | Cơ bản
+站 | zhàn | đứng / trạm, bến | (ex.) 请在公交车**站**等我一下。(Xin hãy đợi tôi một lát ở trạm xe buýt.) | Cơ bản
+坐 | zuò | ngồi | (ex.) 请**坐**，喝杯水休息一下。(Mời ngồi, uống cốc nước nghỉ ngơi một chút.) | Cơ bản
+停 | tíng | dừng lại | (ex.) 车在门口**停**了下来。(Xe dừng lại ngay trước cửa.) | Cơ bản
+过马路 | guò mǎlù | qua đường | (ex.) **过马路**的时候要注意看车。(Lúc qua đường cần chú ý nhìn xe.) | Cơ bản
+洗手 | xǐshǒu | rửa tay | (ex.) 吃饭以前要记得**洗手**。(Trước khi ăn cơm phải nhớ rửa tay.) | Cơ bản
+打扫 | dǎsǎo | quét dọn, dọn dẹp | (ex.) 周末我们在家一起**打扫**房间。(Cuối tuần chúng tôi ở nhà cùng dọn dẹp phòng.) | Cơ bản
+洗衣服 | xǐ yīfu | giặt quần áo | (ex.) 今天阳光很好，适合**洗衣服**。(Hôm nay nắng rất đẹp, thích hợp giặt quần áo.) | Cơ bản
+做饭 | zuòfàn | nấu cơm, nấu ăn | (ex.) 妈妈每天晚上都会按时**做饭**。(Mỗi tối mẹ đều nấu cơm đúng giờ.) | Cơ bản
+练习 | liànxí | luyện tập | (ex.) 每天坚持**练习**听力和口语。(Mỗi ngày kiên trì luyện tập nghe và nói.) | Học thuật
+提问 | tíwèn | đặt câu hỏi | (ex.) 课堂上欢迎大家随时**提问**。(Trong lớp học hoan nghênh mọi người đặt câu hỏi bất cứ lúc nào.) | Học thuật
+结束 | jiéshù | kết thúc | (ex.) 会议将在下午五点准时**结束**。(Cuộc họp sẽ kết thúc đúng 5 giờ chiều.) | Cơ bản
+开心 | kāixīn | vui vẻ | (ex.) 看到学习进步心里特别**开心**。(Thấy việc học tiến bộ trong lòng đặc biệt vui vẻ.) | Giao tiếp
+安静 | ānjìng | yên tĩnh | (ex.) 晚上这里非常**安静**，适合看书。(Buổi tối ở đây rất yên tĩnh, thích hợp đọc sách.) | Cơ bản
+热闹 | rènao | náo nhiệt, đông vui | (ex.) 节日的街道上非常**热闹**。(Trên đường phố ngày lễ vô cùng náo nhiệt.) | Giao tiếp
+热情 | rèqíng | nhiệt tình | (ex.) 当地人对游客非常**热情**。(Người dân địa phương rất nhiệt tình với du khách.) | Giao tiếp
+容易 | róngyì | dễ dàng | (ex.) 用卡片记忆单词非常**容易**。(Ghi nhớ từ vựng bằng thẻ rất dễ dàng.) | Học thuật
+难 | nán | khó | (ex.) 只要肯学，再**难**也能学会。(Chỉ cần chịu học thì khó mấy cũng học được.) | Học thuật
+晴天 | qíngtiān | trời nắng đẹp | (ex.) 明天是个适合出门的**晴天**。(Ngày mai là một ngày nắng đẹp thích hợp ra ngoài.) | Cơ bản
+下雨 | xiàyǔ | trời mưa | (ex.) 外面**下雨**了，记得带雨伞。(Bên ngoài trời mưa rồi, nhớ mang theo ô.) | Cơ bản
+身体 | shēntǐ | sức khỏe, cơ thể | (ex.) 工作再忙也要注意保护**身体**。(Công việc bận mấy cũng phải chú ý giữ gìn sức khỏe.) | Giao tiếp
+见面 | jiànmiàn | gặp mặt | (ex.) 我们明天下午在咖啡店**见面**吧。(Chiều mai chúng ta gặp mặt ở quán cà phê nhé.) | Giao tiếp
+卖 | mài | bán | (ex.) 这家店专门**卖**最新款的手机。(Cửa hàng này chuyên bán điện thoại mẫu mới nhất.) | Cơ bản
+住 | zhù | ở, sinh sống | (ex.) 我和家人一起**住**在河内。(Tôi sống cùng gia đình ở Hà Nội.) | Cơ bản
+切 | qiē | cắt, thái | (ex.) 用刀把苹果**切**成小块。(Dùng dao cắt táo thành từng miếng nhỏ.) | Cơ bản
+贴 | tiē | dán | (ex.) 把学习计划**贴**在书桌前面。(Dán kế hoạch học tập ở trước bàn học.) | Cơ bản
+按 | àn | ấn, bấm | (ex.) **按**一下这个按钮就能开始游戏。(Bấm một cái vào nút này là có thể bắt đầu trò chơi.) | Cơ bản
+拉 | lā | kéo | (ex.) 向下**拉**动屏幕刷新数据。(Kéo màn hình xuống dưới để làm mới dữ liệu.) | Cơ bản
+关灯 | guāndēng | tắt đèn | (ex.) 睡觉之前记得把房间**关灯**。(Trước khi đi ngủ nhớ tắt đèn phòng.) | Cơ bản
+开灯 | kāidēng | bật đèn | (ex.) 屋里太暗了，请帮忙**开灯**。(Trong phòng tối quá, xin hãy bật đèn giúp.) | Cơ bản
+着急 | zháojí | vội vàng, lo lắng | (ex.) 别**着急**，慢慢来一定能学会。(Đừng vội, cứ từ từ nhất định sẽ học được.) | Giao tiếp
+休息 | xiūxi | nghỉ ngơi | (ex.) 学习半小时后起来**休息**五分钟。(Sau khi học nửa tiếng thì đứng dậy nghỉ ngơi 5 phút.) | Cơ bản
+叫 | jiào | gọi, tên là | (ex.) 这个学习软件**叫** VocabLock。(Phần mềm học tập này tên là VocabLock.) | Giao tiếp
+展示 | zhǎnshì | hiển thị, trưng bày | (ex.) 锁屏组件会自动**展示**新单词。(Widget màn hình khóa sẽ tự động hiển thị từ mới.) | Cơ bản
+穿 | chuān | mặc (quần áo), đi (giày) | (ex.) 今天有点冷，多**穿**一件衣服。(Hôm nay hơi lạnh, mặc thêm một chiếc áo nhé.) | Cơ bản
+脱 | tuō | cởi (quần áo, giày) | (ex.) 进门前请先**脱**鞋。(Trước khi vào cửa xin hãy cởi giày.) | Cơ bản
+重 | zhòng | nặng | (ex.) 这个箱子非常**重**，我搬不动。(Chiếc hộp này rất nặng, tôi bê không nổi.) | Cơ bản
+轻 | qīng | nhẹ | (ex.) 这台新笔记本电脑非常**轻**。(Chiếc laptop mới này vô cùng nhẹ.) | Cơ bản
+宽 | kuān | rộng | (ex.) 这条马路又**宽**又干净。(Con đường này vừa rộng vừa sạch sẽ.) | Cơ bản
+窄 | zhǎi | hẹp, chật | (ex.) 这条小巷子有点**窄**。(Con ngõ nhỏ này hơi hẹp một chút.) | Cơ bản
+生病 | shēngbìng | bị ốm | (ex.) 注意天气变化，千万别**生病**了。(Chú ý thời tiết thay đổi, đừng để bị ốm nhé.) | Giao tiếp
+唱歌 | chànggē | hát | (ex.) 她很喜欢和朋友们一起**唱歌**。(Cô ấy rất thích cùng bạn bè ca hát.) | Giao tiếp
+跳舞 | tiàowǔ | nhảy, khiêu vũ | (ex.) 周末晚会上大家开心地**跳舞**。(Trong buổi tiệc cuối tuần mọi người vui vẻ khiêu vũ.) | Giao tiếp
+画画 | huàhuà | vẽ tranh | (ex.) 弟弟正在用平板电脑**画画**。(Em trai đang dùng máy tính bảng vẽ tranh.) | Cơ bản
+拍照 | pāizhào | chụp ảnh | (ex.) 用手机**拍照**保存重要资料。(Dùng điện thoại chụp ảnh lưu lại tài liệu quan trọng.) | Giao tiếp
+找 | zhǎo | tìm, tìm kiếm | (ex.) 我正在**找**一本好用的外语词典。(Tôi đang tìm một cuốn từ điển ngoại ngữ dễ dùng.) | Cơ bản
+坏 | huài | hỏng, xấu | (ex.) 旧手机的电池已经**坏**了。(Pin của chiếc điện thoại cũ đã hỏng rồi.) | Cơ bản
+换 | huàn | đổi, thay thế | (ex.) 你可以随时在设置里**换**一个语言。(Bạn có thể đổi sang ngôn ngữ khác bất cứ lúc nào trong cài đặt.) | Cơ bản
+亮 | liàng | sáng | (ex.) 白天阳光照进来，房间非常**亮**。(Ban ngày ánh nắng chiếu vào, căn phòng rất sáng.) | Cơ bản
+黑 | hēi | tối, màu đen | (ex.) 晚上开启**黑**色主题更加保护眼睛。(Buổi tối bật giao diện tối giúp bảo vệ mắt hơn.) | Cơ bản
+甜 | tián | ngọt | (ex.) 这个西瓜又新鲜又**甜**。(Quả dưa hấu này vừa tươi vừa ngọt.) | Giao tiếp
+辣 | là | cay | (ex.) 四川菜通常比较**辣**，但是很香。(Món ăn Tứ Xuyên thường khá cay nhưng rất thơm.) | Giao tiếp
+咸 | xián | mặn | (ex.) 今天的汤稍微有点**咸**。(Món canh hôm nay hơi mặn một chút.) | Giao tiếp
+热 | rè | nóng | (ex.) 夏天中午外面特别**热**。(Buổi trưa mùa hè bên ngoài đặc biệt nóng.) | Giao tiếp
+冷 | lěng | lạnh | (ex.) 冬天早上起床感觉有点**冷**。(Sáng mùa đông thức dậy cảm thấy hơi lạnh.) | Giao tiếp
+暖和 | nuǎnhuo | ấm áp | (ex.) 春天来了，天气渐渐变得**暖和**起来。(Mùa xuân tới rồi, thời tiết dần trở nên ấm áp.) | Giao tiếp
+凉快 | liángkuai | mát mẻ | (ex.) 晚上吹着微风非常**凉快**。(Buổi tối gió thổi nhẹ vô cùng mát mẻ.) | Giao tiếp
+饿 | è | đói bụng | (ex.) 忙到下午两点才觉得有点**饿**。(Bận tới 2 giờ chiều mới thấy hơi đói bụng.) | Giao tiếp
+渴 | kě | khát nước | (ex.) 跑完步之后特别**渴**，想喝冰水。(Sau khi chạy bộ xong đặc biệt khát nước, muốn uống nước đá.) | Giao tiếp
+聪明 | cōngming | thông minh | (ex.) 用碎片时间背单词是一个**聪明**的方法。(Dùng thời gian rảnh rỗi học từ vựng là một cách thông minh.) | Cơ bản
+认真 | rènzhēn | nghiêm túc, chăm chỉ | (ex.) 他对待每一项工作都非常**认真**。(Anh ấy đối với mỗi công việc đều vô cùng nghiêm túc.) | Cơ bản

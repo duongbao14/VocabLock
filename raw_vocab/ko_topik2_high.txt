@@ -23,3 +23,102 @@
 지속적 | jisokjeok | liên tục, bền vững | (ex.) **지속적**인 성장을 이루다。(Đạt được sự tăng trưởng bền vững.) | Học thuật
 혁신 | hyeoksin | đổi mới, cách tân | (ex.) 끊임없는 기술 **혁신**을 추구하다。(Theo đuổi sự đổi mới công nghệ không ngừng.) | Học thuật
 기여하다 | giyeohada | đóng góp, cống hiến | (ex.) 회사 발전에 크게 **기여하다**。(Đóng góp lớn cho sự phát triển của công ty.) | Công việc
+자산 | jasan | tài sản | (ex.) 디지털 **자산**을 안전하게 보호하다。(Bảo vệ tài sản số an toàn.) | Công việc
+부채 | buchae | khoản nợ, nợ phải trả | (ex.) 기업의 **부채** 비율을 낮추다。(Giảm tỷ lệ nợ của doanh nghiệp.) | Công việc
+담보 | dambo | tài sản thế chấp | (ex.) 기기를 **담보**로 대출을 진행하다。(Tiến hành cho vay thế chấp bằng thiết bị.) | Công việc
+대출 | daechul | khoản vay, cho vay | (ex.) 온라인 **대출** 신청을 승인하다。(Phê duyệt đơn đăng ký vay trực tuyến.) | Công việc
+심사 | simsa | thẩm định, xét duyệt | (ex.) 서류 **심사**가 신속하게 완료되었다。(Thẩm định hồ sơ đã hoàn tất nhanh chóng.) | Công việc
+연체 | yeonche | quá hạn thanh toán | (ex.) **연체** 없이 매달 제때 납부하다。(Thanh toán đúng hạn hàng tháng không quá hạn.) | Công việc
+상환 | sanghwan | hoàn trả, trả nợ | (ex.) 분할 **상환** 계획을 세우다。(Lập kế hoạch trả góp từng kỳ.) | Công việc
+수수료 | susuryo | phí dịch vụ, hoa hồng | (ex.) 이체 **수수료**가 완전히 무료입니다。(Phí chuyển khoản hoàn toàn miễn phí.) | Công việc
+투명성 | tumyeongseong | tính minh bạch | (ex.) 거래의 **투명성**을 확보하다。(Đảm bảo tính minh bạch của giao dịch.) | Học thuật
+규정 | gyujeong | quy định | (ex.) 내부 보안 **규정**을 철저히 지키다。(Tuân thủ nghiêm ngặt quy định bảo mật nội bộ.) | Công việc
+준수하다 | junsuhada | tuân thủ | (ex.) 관련 법규를 엄격히 **준수하다**。(Tuân thủ nghiêm chỉnh pháp luật liên quan.) | Học thuật
+위반하다 | wibanhada | vi phạm | (ex.) 계약 조건을 **위반하다**。(Vi phạm điều khoản hợp đồng.) | Công việc
+의무 | uimu | nghĩa vụ | (ex.) 법적 **의무**를 성실히 이행하다。(Thực hiện đầy đủ nghĩa vụ pháp lý.) | Học thuật
+권리 | gwolli | quyền lợi | (ex.) 이용자의 **권리**를 존중하다。(Tôn trọng quyền lợi của người dùng.) | Học thuật
+타협하다 | tahyeophada | thỏa hiệp | (ex.) 원칙과는 절대 **타협하다** 않는다。(Tuyệt đối không thỏa hiệp với nguyên tắc.) | Học thuật
+갈등 | galdeung | xung đột, mâu thuẫn | (ex.) 대화로 **갈등**을 원만히 해결하다。(Giải quyết êm đẹp mâu thuẫn bằng đối thoại.) | Học thuật
+예방하다 | yebanghada | phòng ngừa | (ex.) 사고를 사전에 **예방하다**。(Phòng ngừa sự cố từ trước.) | Cơ bản
+도입하다 | doiphada | áp dụng, đưa vào | (ex.) 최신 기술을 시스템에 **도입하다**。(Áp dụng công nghệ mới nhất vào hệ thống.) | Công việc
+확립하다 | hwangniphada | thiết lập, xác lập | (ex.) 체계적인 운영 기준을 **확립하다**。(Thiết lập tiêu chuẩn vận hành có hệ thống.) | Học thuật
+채권 | chaegwon | trái phiếu, quyền đòi nợ | (ex.) **채권** 회수 절차를 진행하다。(Tiến hành thủ tục thu hồi công nợ.) | Công việc
+채무 | chaemu | nghĩa vụ nợ, khoản nợ | (ex.) **채무** 불이행 위험을 평가하다。(Đánh giá rủi ro vỡ nợ.) | Công việc
+이자율 | ijayul | lãi suất | (ex.) 합리적인 **이자율**을 적용하다。(Áp dụng mức lãi suất hợp lý.) | Công việc
+원금 | wongeum | tiền gốc | (ex.) 매달 **원금**과 이자를 함께 갚다。(Hàng tháng trả cả tiền gốc lẫn lãi.) | Công việc
+신용도 | sinyongdo | mức độ tín nhiệm, điểm tín dụng | (ex.) 고객의 **신용도**를 정확히 심사하다。(Thẩm định chính xác độ tín nhiệm của khách hàng.) | Công việc
+배상 | baesang | bồi thường | (ex.) 손해 **배상** 책임을 지다。(Chịu trách nhiệm bồi thường thiệt hại.) | Học thuật
+소송 | sosong | kiện tụng | (ex.) 법적 **소송**을 사전에 예방하다。(Phòng ngừa trước kiện tụng pháp lý.) | Học thuật
+분쟁 | bunjaeng | tranh chấp | (ex.) 계약 **분쟁**을 원만히 조정하다。(Hòa giải êm đẹp tranh chấp hợp đồng.) | Học thuật
+기밀 | gimil | cơ mật, bí mật | (ex.) 영업 **기밀**을 철저히 유지하다。(Giữ bí mật kinh doanh triệt để.) | Công việc
+유출 | yuchul | rò rỉ (thông tin) | (ex.) 데이터 **유출** 방지 시스템을 구축하다。(Xây dựng hệ thống chống rò rỉ dữ liệu.) | Công việc
+규제 | gyuje | quy chế, sự kiểm soát | (ex.) 금융 **규제** 변화에 빠르게 대응하다。(Ứng phó nhanh với thay đổi quy chế tài chính.) | Học thuật
+완화 | wanhwa | nới lỏng, giảm nhẹ | (ex.) 대출 **완화** 정책이 발표되었다。(Chính sách nới lỏng cho vay đã được công bố.) | Học thuật
+통합 | tonghap | tích hợp, hợp nhất | (ex.) 여러 은행 계좌를 하나로 **통합**하다。(Hợp nhất nhiều tài khoản ngân hàng làm một.) | Công việc
+구축하다 | guchukhada | xây dựng, thiết lập (hệ thống) | (ex.) 자동 알림 봇을 직접 **구축하다**。(Tự tay xây dựng bot thông báo tự động.) | Công việc
+최적화 | choejeokhwa | tối ưu hóa | (ex.) 데이터베이스 성능을 **최적화**하다。(Tối ưu hóa hiệu năng cơ sở dữ liệu.) | Công việc
+타당성 | tadangseong | tính hợp lý, tính khả thi | (ex.) 사업 **타당성**을 면밀히 검토하다。(Xem xét kỹ lưỡng tính khả thi của dự án.) | Học thuật
+전망 | jeonmang | triển vọng | (ex.) 내년 시장 **전망**이 매우 밝다。(Triển vọng thị trường năm tới rất tươi sáng.) | Học thuật
+수요 | suyo | nhu cầu | (ex.) 모바일 결제 **수요**가 급증하고 있다。(Nhu cầu thanh toán di động đang tăng vọt.) | Học thuật
+공급 | gonggeup | nguồn cung | (ex.) 안정적인 **공급**망을 확보하다。(Đảm bảo chuỗi cung ứng ổn định.) | Học thuật
+격차 | gyeokcha | khoảng cách, sự chênh lệch | (ex.) 기술 **격차**를 빠르게 좁히다。(Thu hẹp nhanh chóng khoảng cách công nghệ.) | Học thuật
+통찰력 | tongchallyeok | sự thấu hiểu sâu sắc, nhãn quan | (ex.) 시장을 읽는 뛰어난 **통찰력**을 갖추다。(Sở hữu nhãn quan sắc bén đọc vị thị trường.) | Học thuật
+모색하다 | mosaekhada | tìm tòi, tìm kiếm giải pháp | (ex.) 새로운 성장 동력을 **모색하다**。(Tìm kiếm động lực tăng trưởng mới.) | Học thuật
+타개하다 | tagaehada | tháo gỡ, đột phá bế tắc | (ex.) 난관을 **타개하다** 위해 전략을 수정하다。(Điều chỉnh chiến lược để tháo gỡ khó khăn.) | Công việc
+수행하다 | suhaenghada | thực hiện, thi hành nhiệm vụ | (ex.) 맡은 역할을 완벽히 **수행하다**。(Hoàn thành trọn vẹn vai trò được giao.) | Công việc
+일탈 | iltal | sự đi chệch, lệch chuẩn | (ex.) 규정에서의 **일탈**을 사전에 방지하다。(Ngăn ngừa trước việc đi chệch khỏi quy định.) | Học thuật
+망라하다 | mangnahada | bao quát toàn bộ | (ex.) 필수 어휘를 빠짐없이 **망라하다**。(Bao quát đầy đủ từ vựng thiết yếu không sót từ nào.) | Học thuật
+추출하다 | chuchulhada | trích xuất | (ex.) 미암기 단어만 자동으로 **추출하다**。(Tự động trích xuất riêng những từ chưa thuộc.) | Công việc
+검증하다 | geomjeunghada | kiểm chứng, xác minh | (ex.) 데이터 정확성을 철저히 **검증하다**。(Xác minh triệt để tính chính xác của dữ liệu.) | Công việc
+정밀하다 | jeongmilhada | tinh vi, chính xác cao | (ex.) **정밀하다** 분석으로 오차를 줄이다。(Giảm sai số nhờ phân tích chính xác cao.) | Học thuật
+균형 | gyunhyeong | sự cân bằng | (ex.) 일과 학습의 **균형**을 잘 맞추다。(Giữ tốt sự cân bằng giữa công việc và học tập.) | Học thuật
+정체 | jeongche | sự đình trệ, chững lại | (ex.) 실력 **정체**기를 극복하고 한 단계 도약하다。(Vượt qua giai đoạn chững lại để tiến thêm một bậc.) | Học thuật
+도약 | doyag | bước nhảy vọt | (ex.) 글로벌 시장 진출로 새로운 **도약**을 이루다。(Tạo bước nhảy vọt mới nhờ tiến ra thị trường quốc tế.) | Công việc
+쇄신 | swaesin | sự đổi mới, cải tổ | (ex.) 조직 문화를 근본적으로 **쇄신**하다。(Cải tổ tận gốc văn hóa tổ chức.) | Công việc
+계승하다 | gyeseunghada | kế thừa | (ex.) 기존 시스템의 장점을 **계승하다**。(Kế thừa ưu điểm của hệ thống hiện có.) | Học thuật
+옹호하다 | onghohada | bảo vệ, ủng hộ | (ex.) 소비자의 정당한 권익을 **옹호하다**。(Bảo vệ quyền lợi chính đáng của người tiêu dùng.) | Học thuật
+배타적 | baetajeok | độc quyền, bài trừ | (ex.) **배타적**인 구조를 벗어나 개방성을 높이다。(Thoát khỏi cấu trúc độc quyền để tăng tính mở.) | Học thuật
+포괄적 | pogwaljeok | bao quát, toàn diện | (ex.) **포괄적**인 협약을 체결해 협력을 강화하다。(Ký kết thỏa thuận toàn diện để tăng cường hợp tác.) | Công việc
+가시화 | gasihwa | sự hiện thực hóa, lộ diện rõ | (ex.) 투자 성과가 점차 **가시화**되고 있다。(Thành quả đầu tư đang dần lộ diện rõ rệt.) | Công việc
+근본적 | geunbonjeok | căn bản, tận gốc | (ex.) **근본적**인 원인을 찾아 해결책을 세우다。(Tìm nguyên nhân tận gốc để đưa ra giải pháp.) | Học thuật
+실용적 | siryongjeok | thực tế, thiết thực | (ex.) 가장 **실용적**인 기능부터 우선 구현하다。(Ưu tiên triển khai trước những tính năng thiết thực nhất.) | Công việc
+분할납부 | bunhalnapbu | thanh toán trả góp | (ex.) 무이자 **분할납부** 상품을 안내하다。(Tư vấn gói thanh toán trả góp lãi suất 0%.) | Công việc
+여신 | yeosin | cấp tín dụng | (ex.) **여신** 심사 기준을 체계적으로 정비하다。(Chỉnh đốn có hệ thống tiêu chuẩn thẩm định tín dụng.) | Công việc
+파산 | pasan | phá sản | (ex.) 무리한 투자는 기업 **파산**으로 이어질 수 있다。(Đầu tư quá sức có thể dẫn tới phá sản doanh nghiệp.) | Học thuật
+상계 | sanggye | bù trừ, khấu trừ | (ex.) 미수금과 보증금을 서로 **상계** 처리하다。(Xử lý bù trừ khoản phải thu và tiền đặt cọc.) | Công việc
+징수하다 | jingsuhada | thu hồi, thu (phí/nợ) | (ex.) 약정된 수수료를 투명하게 **징수하다**。(Thu phí dịch vụ đã thỏa thuận một cách minh bạch.) | Công việc
+면제하다 | myeonjehada | miễn trừ, miễn giảm | (ex.) 우수 고객에게 연회비를 **면제하다**。(Miễn phí thường niên cho khách hàng ưu tú.) | Công việc
+체결하다 | chegyeolhada | ký kết (hợp đồng) | (ex.) 정식 업무 협약을 **체결하다**。(Ký kết thỏa thuận hợp tác nghiệp vụ chính thức.) | Công việc
+이행하다 | ihaenghada | thi hành, thực hiện nghĩa vụ | (ex.) 계약상의 의무를 성실히 **이행하다**。(Thực hiện trung thực nghĩa vụ trên hợp đồng.) | Học thuật
+불이행 | burihaeng | không thực hiện nghĩa vụ, vỡ nợ | (ex.) 채무 **불이행** 발생 시 즉시 알림이 울린다。(Khi phát sinh vỡ nợ, cảnh báo sẽ kêu ngay lập tức.) | Học thuật
+암호화 | amhohwa | mã hóa | (ex.) 모든 개인 데이터를 강력하게 **암호화**하다。(Mã hóa mạnh mẽ toàn bộ dữ liệu cá nhân.) | Công việc
+인증 | injeung | xác thực | (ex.) 생체 **인증**으로 보안을 강화하다。(Tăng cường bảo mật bằng xác thực sinh trắc học.) | Công việc
+이중화 | ijunghwa | dự phòng kép (hệ thống) | (ex.) 서버 **이중화**로 장애 없이 서비스를 운영하다。(Vận hành dịch vụ không gián đoạn nhờ dự phòng kép máy chủ.) | Công việc
+취약점 | chwiyakjeom | lỗ hổng bảo mật | (ex.) 시스템 보안 **취약점**을 사전에 점검하다。(Kiểm tra trước lỗ hổng bảo mật của hệ thống.) | Công việc
+무결성 | mugyeolseong | tính toàn vẹn dữ liệu | (ex.) 데이터베이스의 **무결성**을 철저히 보장하다。(Đảm bảo triệt để tính toàn vẹn của cơ sở dữ liệu.) | Công việc
+가용성 | gayongseong | tính sẵn sàng cao | (ex.) 고**가용성** 아키텍처를 설계하다。(Thiết kế kiến trúc có tính sẵn sàng cao.) | Công việc
+지연시간 | jiyeonsigan | độ trễ mạng | (ex.) 로컬 캐싱으로 응답 **지연시간**을 없애다。(Triệt tiêu độ trễ phản hồi nhờ lưu đệm cục bộ.) | Công việc
+대역폭 | daeyeokpok | băng thông | (ex.) 네트워크 **대역폭** 사용량을 최적화하다。(Tối ưu hóa mức sử dụng băng thông mạng.) | Công việc
+합의 | habui | sự thỏa thuận, nhất trí | (ex.) 양측의 원만한 **합의**로 조건을 확정하다。(Chốt điều kiện nhờ sự thỏa thuận êm đẹp của hai bên.) | Học thuật
+조항 | johang | điều khoản | (ex.) 세부 약관 **조항**을 명확히 규정하다。(Quy định rõ ràng từng điều khoản chi tiết.) | Học thuật
+효력 | hyoryeok | hiệu lực pháp lý | (ex.) 서명 즉시 계약의 법적 **효력**이 발생한다。(Hiệu lực pháp lý của hợp đồng phát sinh ngay khi ký.) | Học thuật
+감가상각 | gamgasanggak | khấu hao tài sản | (ex.) 고정 자산의 **감가상각** 비용을 회계에 반영하다。(Phản ánh chi phí khấu hao tài sản cố định vào kế toán.) | Công việc
+압류 | amnyu | kê biên, tịch thu tài sản | (ex.) 법원 판결에 따라 채무자 자산을 **압류**하다。(Kê biên tài sản người nợ theo phán quyết của tòa án.) | Học thuật
+저당권 | jeodanggwon | quyền thế chấp | (ex.) 담보 물건에 대해 법적 **저당권**을 설정하다。(Thiết lập quyền thế chấp pháp lý đối với tài sản bảo đảm.) | Học thuật
+연대보증 | yeondaebojeung | bảo lãnh liên đới | (ex.) 대출 실행 시 **연대보증** 조건을 명확히 고지하다。(Thông báo rõ điều kiện bảo lãnh liên đới khi giải ngân.) | Công việc
+독촉 | dokchok | đôn đốc, thúc giục thanh toán | (ex.) 연체 고객에게 단계별 **독촉** 안내를 발송하다。(Gửi thông báo đôn đốc theo từng giai đoạn cho khách quá hạn.) | Công việc
+유예 | yuye | gia hạn, hoãn lại | (ex.) 불가피한 사유가 인정되면 상환을 일시 **유예**하다。(Tạm hoãn trả nợ nếu lý do bất khả kháng được chấp nhận.) | Công việc
+충당 | chungdang | bù đắp, trích lập dự phòng | (ex.) 대손 **충당**금을 미리 확보해 리스크에 대비하다。(Trích lập sẵn quỹ dự phòng rủi ro nợ xấu.) | Công việc
+정산 | jeongsan | quyết toán, thanh toán dứt điểm | (ex.) 매일 저녁 전 지점의 현금 흐름을 **정산**하다。(Quyết toán dòng tiền toàn bộ chi nhánh mỗi tối.) | Công việc
+감사 | gamsa | kiểm toán, thanh tra | (ex.) 정기 내부 **감사**를 통해 업무 투명성을 높이다。(Nâng cao tính minh bạch nghiệp vụ qua kiểm toán nội bộ.) | Công việc
+통제 | tongje | kiểm soát, khống chế | (ex.) 접근 권한을 중앙에서 엄격하게 **통제**하다。(Kiểm soát nghiêm ngặt quyền truy cập từ trung tâm.) | Công việc
+위조 | wijo | làm giả | (ex.) 신분증 **위조** 여부를 AI로 자동 판별하다。(Tự động nhận diện giấy tờ giả mạo bằng AI.) | Công việc
+은폐 | eunpye | che giấu, bưng bít | (ex.) 오류를 **은폐**하지 않고 즉시 보고하는 문화를 만들다。(Xây dựng văn hóa báo cáo ngay chứ không che giấu lỗi.) | Học thuật
+적발 | jeokbal | phát giác, phanh phui | (ex.) 비정상 거래 패턴을 실시간으로 **적발**하다。(Phát giác theo thời gian thực các giao dịch bất thường.) | Học thuật
+처분 | cheobun | xử lý, thanh lý | (ex.) 회수된 담보 기기를 적법한 절차로 **처분**하다。(Thanh lý thiết bị thế chấp thu hồi theo đúng thủ tục.) | Công việc
+제재 | jejae | chế tài, xử phạt | (ex.) 규정 위반 계정에 대해 즉각적인 **제재**를 가하다。(Áp dụng chế tài ngay lập tức với tài khoản vi phạm.) | Học thuật
+잠정적 | jamjeongjeok | mang tính tạm thời | (ex.) **잠정적**인 합의안을 바탕으로 세부 조율을 이어가다。(Tiếp tục điều chỉnh chi tiết dựa trên thỏa thuận tạm thời.) | Học thuật
+항구적 | hanggujeok | lâu dài, vĩnh viễn | (ex.) 일시적 처방이 아닌 **항구적**인 해결책을 마련하다。(Chuẩn bị giải pháp lâu dài thay vì đối phó tạm thời.) | Học thuật
+발췌 | balchwe | trích lục, trích dẫn | (ex.) 핵심 예문만 **발췌**하여 학습 카드에 수록하다。(Chỉ trích lục các câu ví dụ cốt lõi đưa vào thẻ học.) | Học thuật
+획기적 | hoekgijeok | mang tính bước ngoặt, đột phá | (ex.) **획기적**인 자동화 도입으로 처리 시간을 단축했다。(Rút ngắn thời gian xử lý nhờ áp dụng tự động hóa đột phá.) | Học thuật
+일관성 | ilgwanseong | tính nhất quán | (ex.) 데이터베이스 설계의 **일관성**을 끝까지 유지하다。(Duy trì tính nhất quán của thiết kế cơ sở dữ liệu đến cùng.) | Học thuật

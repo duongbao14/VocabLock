@@ -23,3 +23,103 @@
 通知 | tōngzhī | thông báo | (ex.) 系统会自动发送**通知**。(Hệ thống sẽ tự động gửi thông báo.) | Công việc
 密码 | mìmǎ | mật khẩu | (ex.) 请保管好您的登录**密码**。(Vui lòng bảo quản kỹ mật khẩu đăng nhập của bạn.) | Cơ bản
 价格 | jiàgé | giá cả | (ex.) 这个**价格**非常合理。(Mức giá này vô cùng hợp lý.) | Công việc
+面试 | miànshì | phỏng vấn | (ex.) 明天上午九点参加**面试**。(9 giờ sáng mai tham gia phỏng vấn.) | Công việc
+简历 | jiǎnlì | sơ yếu lý lịch, CV | (ex.) 请把您的个人**简历**发给我。(Vui lòng gửi CV cá nhân của bạn cho tôi.) | Công việc
+工资 | gōngzī | tiền lương | (ex.) 公司按时发放**工资**。(Công ty phát lương đúng hạn.) | Công việc
+加班 | jiābān | tăng ca, làm thêm giờ | (ex.) 项目上线前需要临时**加班**。(Trước khi ra mắt dự án cần tăng ca tạm thời.) | Công việc
+出差 | chūchāi | đi công tác | (ex.) 经理下周要去国外**出差**。(Giám đốc tuần tới phải đi công tác nước ngoài.) | Công việc
+同事 | tóngshì | đồng nghiệp | (ex.) **同事**们都很热情友好。(Các đồng nghiệp đều rất nhiệt tình thân thiện.) | Công việc
+经理 | jīnglǐ | giám đốc, quản lý | (ex.) **经理**正在审阅这份报告。(Quản lý đang xem xét bản báo cáo này.) | Công việc
+客户 | kèhù | khách hàng | (ex.) 第一时间回复**客户**的消息。(Trả lời tin nhắn của khách hàng ngay lập tức.) | Công việc
+订单 | dìngdān | đơn đặt hàng | (ex.) 系统刚刚收到一笔新**订单**。(Hệ thống vừa nhận được một đơn hàng mới.) | Công việc
+发货 | fāhuò | giao hàng, xuất hàng | (ex.) 付款后二十四小时内**发货**。(Xuất hàng trong vòng 24 giờ sau khi thanh toán.) | Công việc
+退款 | tuìkuǎn | hoàn tiền | (ex.) 申请**退款**已经原路返回。(Yêu cầu hoàn tiền đã được trả về tài khoản gốc.) | Công việc
+打折 | dǎzhé | giảm giá, chiết khấu | (ex.) 老客户续费可以享受**打折**优惠。(Khách cũ gia hạn được hưởng ưu đãi giảm giá.) | Giao tiếp
+预订 | yùdìng | đặt trước | (ex.) 提前**预订**机票和酒店。(Đặt trước vé máy bay và khách sạn.) | Giao tiếp
+取消 | qǔxiāo | hủy bỏ | (ex.) 临时有事不得不**取消**会议。(Có việc đột xuất đành phải hủy cuộc họp.) | Công việc
+修改 | xiūgǎi | chỉnh sửa | (ex.) 已经按照要求**修改**了代码。(Đã chỉnh sửa mã nguồn theo đúng yêu cầu.) | Công việc
+保证 | bǎozhèng | bảo đảm, cam kết | (ex.) 我**保证**按时完成任务。(Tôi cam kết hoàn thành nhiệm vụ đúng hạn.) | Công việc
+要求 | yāoqiú | yêu cầu | (ex.) 严格按照标准**要求**执行。(Thực hiện nghiêm túc theo yêu cầu tiêu chuẩn.) | Công việc
+条件 | tiáojiàn | điều kiện | (ex.) 符合申请**条件**即可办理。(Đáp ứng đủ điều kiện đăng ký là có thể làm thủ tục.) | Công việc
+提供 | tígōng | cung cấp | (ex.) 我们为客户**提供**全天候服务。(Chúng tôi cung cấp dịch vụ 24/7 cho khách hàng.) | Công việc
+支持 | zhīchí | ủng hộ, hỗ trợ | (ex.) 感谢大家一直以来的**支持**。(Cảm ơn sự ủng hộ của mọi người suốt thời gian qua.) | Giao tiếp
+发票 | fāpiào | hóa đơn | (ex.) 请帮我开一张电子**发票**。(Vui lòng xuất giúp tôi một hóa đơn điện tử.) | Công việc
+收据 | shōujù | biên lai, phiếu thu | (ex.) 请保留好付款**收据**。(Vui lòng giữ kỹ biên lai thanh toán.) | Công việc
+账户 | zhànghù | tài khoản | (ex.) 登录您的个人**账户**查看详情。(Đăng nhập tài khoản cá nhân để xem chi tiết.) | Công việc
+转账 | zhuǎnzhàng | chuyển khoản | (ex.) 手机银行**转账**秒到账。(Chuyển khoản ngân hàng di động nhận ngay lập tức.) | Công việc
+余额 | yú'é | số dư | (ex.) 随时查询银行卡**余额**。(Tra cứu số dư thẻ ngân hàng bất cứ lúc nào.) | Công việc
+存款 | cúnkuǎn | tiền gửi, gửi tiền | (ex.) 保持充足的备用**存款**。(Duy trì khoản tiền gửi dự phòng đầy đủ.) | Công việc
+费用 | fèiyòng | chi phí | (ex.) 降低服务器维护**费用**。(Giảm chi phí bảo trì máy chủ.) | Công việc
+预算 | yùsuàn | ngân sách | (ex.) 严格控制项目开发**预算**。(Kiểm soát chặt chẽ ngân sách phát triển dự án.) | Công việc
+收入 | shōurù | thu nhập, doanh thu | (ex.) 每月**收入**都有详细记录。(Thu nhập hàng tháng đều có ghi chép chi tiết.) | Công việc
+成本 | chéngběn | giá thành, chi phí vốn | (ex.) 优化运营**成本**结构。(Tối ưu cơ cấu chi phí vận hành.) | Công việc
+规则 | guīzé | quy tắc | (ex.) 熟悉并遵守游戏**规则**。(Nắm rõ và tuân thủ quy tắc trò chơi.) | Cơ bản
+质量 | zhìliàng | chất lượng | (ex.) 我们非常重视产品**质量**。(Chúng tôi rất coi trọng chất lượng sản phẩm.) | Công việc
+技术 | jìshù | kỹ thuật, công nghệ | (ex.) 掌握最新的编程**技术**。(Nắm vững kỹ thuật lập trình mới nhất.) | Học thuật
+开发 | kāifā | phát triển (phần mềm) | (ex.) 独立**开发**完成这款应用。(Tự mình phát triển hoàn thiện ứng dụng này.) | Công việc
+设计 | shèjì | thiết kế | (ex.) 精心**设计**每一个交互细节。(Thiết kế tỉ mỉ từng chi tiết tương tác.) | Công việc
+信息 | xìnxī | thông tin | (ex.) 保护好用户的个人**信息**。(Bảo vệ tốt thông tin cá nhân của người dùng.) | Công việc
+数据 | shùjù | dữ liệu | (ex.) 所有词库**数据**都保存在本地。(Toàn bộ dữ liệu từ vựng đều lưu cục bộ.) | Công việc
+满意 | mǎnyì | hài lòng | (ex.) 客户对我们的效率非常**满意**。(Khách hàng rất hài lòng với hiệu suất của chúng tôi.) | Giao tiếp
+足够 | zúgòu | đầy đủ, đủ dùng | (ex.) 准备了**足够**的复习资料。(Đã chuẩn bị đầy đủ tài liệu ôn tập.) | Cơ bản
+缺少 | quēshǎo | thiếu, thiếu hụt | (ex.) 不能**缺少**任何一个关键步骤。(Không thể thiếu bất kỳ bước then chốt nào.) | Cơ bản
+引导 | yǐndǎo | hướng dẫn, dẫn dắt | (ex.) 新手**引导**页面非常清晰易懂。(Trang hướng dẫn người mới vô cùng rõ ràng dễ hiểu.) | Công việc
+推荐 | tuījiàn | giới thiệu, đề xuất | (ex.) 系统智能**推荐**最需要复习的词。(Hệ thống thông minh đề xuất những từ cần ôn nhất.) | Giao tiếp
+邀请 | yāoqǐng | mời | (ex.) **邀请**好友一起参加打卡挑战。(Mời bạn bè cùng tham gia thử thách điểm danh học tập.) | Giao tiếp
+鼓励 | gǔlì | khuyến khích, động viên | (ex.) 连续打卡徽章能够**鼓励**用户坚持。(Huy hiệu chuỗi ngày học giúp động viên người dùng kiên trì.) | Giao tiếp
+道歉 | dàoqiàn | xin lỗi | (ex.) 为系统维护造成的不便向大家**道歉**。(Xin lỗi mọi người vì sự bất tiện do bảo trì hệ thống.) | Giao tiếp
+允许 | yǔnxǔ | cho phép | (ex.) **允许**应用发送每日学习提醒通知。(Cho phép ứng dụng gửi thông báo nhắc học hàng ngày.) | Công việc
+禁止 | jìnzhǐ | nghiêm cấm | (ex.) **禁止**在未授权的情况下导出数据。(Nghiêm cấm xuất dữ liệu khi chưa được cấp quyền.) | Công việc
+注意 | zhùyì | chú ý | (ex.) 请**注意**查收最新的课程更新。(Xin hãy chú ý kiểm tra bản cập nhật giáo trình mới nhất.) | Cơ bản
+警告 | jǐnggào | cảnh báo | (ex.) 账单即将到期时发送**警告**提醒。(Gửi nhắc nhở cảnh báo khi hóa đơn sắp đến hạn.) | Công việc
+故障 | gùzhàng | sự cố, hỏng hóc | (ex.) 技术团队迅速排除了服务器**故障**。(Đội ngũ kỹ thuật nhanh chóng khắc phục sự cố máy chủ.) | Công việc
+修理 | xiūlǐ | sửa chữa | (ex.) 预约上门**修理**损坏的设备。(Đặt lịch sửa chữa tận nơi thiết bị bị hỏng.) | Công việc
+保存 | bǎocún | lưu giữ, bảo quản | (ex.) 点击按钮即可**保存**当前设置。(Bấm nút là có thể lưu cài đặt hiện tại.) | Công việc
+删除 | shānchú | xóa bỏ | (ex.) 左滑或点击图标即可**删除**旧单词。(Vuốt trái hoặc bấm biểu tượng để xóa từ cũ.) | Công việc
+更新 | gēngxīn | cập nhật | (ex.) 在线**更新**词库无需重新安装软件。(Cập nhật kho từ trực tuyến không cần cài lại phần mềm.) | Công việc
+注册 | zhùcè | đăng ký | (ex.) 使用手机号快速**注册**新账号。(Dùng số điện thoại đăng ký nhanh tài khoản mới.) | Công việc
+设置 | shèzhì | cài đặt, thiết lập | (ex.) 在**设置**中心切换深色或浅色主题。(Chuyển đổi giao diện tối hoặc sáng trong trung tâm cài đặt.) | Công việc
+比较 | bǐjiào | so sánh | (ex.) **比较**不同方案的优缺点再做决定。(So sánh ưu nhược điểm các phương án rồi mới quyết định.) | Học thuật
+评价 | píngjià | đánh giá | (ex.) 用户对新版小游戏给予了高度**评价**。(Người dùng đánh giá rất cao phiên bản mini-game mới.) | Học thuật
+维持 | wéichí | duy trì | (ex.) 每天十分钟就能**维持**良好的语感。(Mỗi ngày 10 phút là có thể duy trì cảm giác ngôn ngữ tốt.) | Cơ bản
+改进 | gǎijìn | cải tiến | (ex.) 根据使用体验不断**改进**功能细节。(Không ngừng cải tiến chi tiết tính năng dựa trên trải nghiệm.) | Công việc
+受理 | shòulǐ | tiếp nhận xử lý (hồ sơ) | (ex.) 客服中心已经正式**受理**您的申请。(Trung tâm CSKH đã chính thức tiếp nhận hồ sơ của bạn.) | Công việc
+手续 | shǒuxù` | thủ tục | (ex.) 办理分期付款的**手续**非常简单。(Thủ tục làm trả góp vô cùng đơn giản.) | Công việc
+文件 | wénjiàn | tài liệu, tệp tin | (ex.) 把词库导出成标准 JSON **文件**。(Xuất kho từ thành tệp JSON tiêu chuẩn.) | Công việc
+提交 | tíjiāo | nộp, gửi lên | (ex.) 确认信息无误后点击**提交**。(Sau khi xác nhận thông tin chính xác thì bấm nộp.) | Công việc
+期限 | qīxiàn | thời hạn, hạn chót | (ex.) 请在规定**期限**内完成还款。(Vui lòng hoàn tất thanh toán trong thời hạn quy định.) | Công việc
+延长 | yáncháng | gia hạn, kéo dài | (ex.) 答对五题可以**延长**两秒倒计时。(Trả lời đúng 5 câu có thể kéo dài thêm 2 giây đếm ngược.) | Công việc
+解约 | jiěyuē | hủy hợp đồng | (ex.) 提前**解约**需要按照条款办理。(Hủy hợp đồng trước hạn cần làm theo đúng điều khoản.) | Công việc
+保修卡 | bǎoxiūkǎ | thẻ bảo hành | (ex.) 请妥善保管好电子**保修卡**。(Vui lòng bảo quản kỹ thẻ bảo hành điện tử.) | Công việc
+库存 | kùcún | hàng tồn kho | (ex.) 实时同步各个门店的**库存**数量。(Đồng bộ theo thời gian thực số lượng tồn kho các cửa hàng.) | Công việc
+到达 | dàodá | đến nơi | (ex.) 航班已经准时**到达**目的地。(Chuyến bay đã đến nơi đúng giờ.) | Giao tiếp
+连接 | liánjiē | kết nối | (ex.) 正在**连接**远程服务器下载词库。(Đang kết nối máy chủ từ xa để tải kho từ.) | Công việc
+解锁 | jiěsuǒ | mở khóa | (ex.) 付清尾款后系统自动远程**解锁**。(Sau khi thanh toán nốt phần còn lại, hệ thống tự động mở khóa từ xa.) | Công việc
+限制 | xiànzhì | giới hạn, hạn chế | (ex.) 升级专业版即可解除数量**限制**。(Nâng cấp bản Pro là có thể gỡ bỏ giới hạn số lượng.) | Công việc
+搜索 | sōusuǒ | tìm kiếm, tra cứu | (ex.) 输入拼音或汉字快速**搜索**单词。(Nhập Pinyin hoặc chữ Hán để tìm kiếm nhanh từ vựng.) | Công việc
+显示 | xiǎnshì | hiển thị | (ex.) 顶部徽章会实时**显示**连续学习天数。(Huy hiệu phía trên hiển thị theo thời gian thực số ngày học liên tục.) | Công việc
+分享 | fēnxiǎng | chia sẻ | (ex.) 一键**分享**你的最高连击纪录。(Chia sẻ chỉ với một chạm kỷ lục combo cao nhất của bạn.) | Giao tiếp
+记录 | jìlù | ghi chép, bản ghi | (ex.) 系统完整保留每一笔交易**记录**。(Hệ thống lưu giữ trọn vẹn từng bản ghi giao dịch.) | Công việc
+自动 | zìdòng | tự động | (ex.) 新词每隔十五分钟**自动**轮换一次。(Từ mới tự động luân phiên mỗi 15 phút một lần.) | Công việc
+手动 | shǒudòng | thủ công | (ex.) 也可以点击按钮**手动**推送到桌面。(Cũng có thể bấm nút để đẩy thủ công ra màn hình chính.) | Công việc
+证明 | zhèngmíng | giấy chứng nhận, chứng minh | (ex.) 上传收入**证明**可以提高审批额度。(Tải lên giấy chứng nhận thu nhập có thể nâng hạn mức duyệt.) | Công việc
+分公司 | fēngōngsī | chi nhánh công ty | (ex.) 我们计划明年在河内设立新的**分公司**。(Chúng tôi dự định năm tới thành lập chi nhánh mới ở Hà Nội.) | Công việc
+总部 | zǒngbù | trụ sở chính | (ex.) **总部**技术团队负责维护核心服务器。(Đội ngũ kỹ thuật trụ sở chính phụ trách bảo trì máy chủ lõi.) | Công việc
+业务 | yèwù | nghiệp vụ, kinh doanh | (ex.) 公司今年拓展了多项海外**业务**。(Công ty năm nay mở rộng nhiều nghiệp vụ nước ngoài.) | Công việc
+财务 | cáiwù | tài chính, kế toán | (ex.) **财务**系统自动核对每一笔银行转账。(Hệ thống tài chính tự động đối soát từng giao dịch chuyển khoản.) | Công việc
+人事 | rénshì | nhân sự | (ex.) **人事**部门正在安排下周的新员工培训。(Phòng nhân sự đang sắp xếp đào tạo nhân viên mới tuần tới.) | Công việc
+招聘 | zhāopìn | tuyển dụng | (ex.) 我们正在**招聘**有经验的客服专员。(Chúng tôi đang tuyển dụng chuyên viên CSKH có kinh nghiệm.) | Công việc
+培训 | péixùn | đào tạo, tập huấn | (ex.) 新入职员工需要参加三天系统操作**培训**。(Nhân viên mới cần tham gia đào tạo thao tác hệ thống 3 ngày.) | Công việc
+升职 | shēngzhí | thăng chức | (ex.) 业绩突出让他很快获得了**升职**机会。(Thành tích nổi bật giúp anh ấy nhanh chóng có cơ hội thăng chức.) | Công việc
+辞职 | cízhí | nghỉ việc, từ chức | (ex.) 他决定**辞职**创业，打造自己的软件产品。(Anh ấy quyết định nghỉ việc khởi nghiệp, tự tạo sản phẩm phần mềm.) | Công việc
+休假 | xiūjià | nghỉ phép | (ex.) 忙完这个季度就可以申请带薪**休假**。(Xong quý này là có thể xin nghỉ phép có hưởng lương.) | Công việc
+迟到 | chídào | đến muộn | (ex.) 提前十分钟出门以免上班**迟到**。(Ra khỏi nhà sớm 10 phút để tránh đi làm muộn.) | Công việc
+早退 | zǎotuì | về sớm | (ex.) 家里有急事向主管请假提前**早退**。(Nhà có việc gấp nên xin phép quản lý về sớm.) | Công việc
+缺席 | quēxí | vắng mặt | (ex.) 重要项目评审会尽量不要**缺席**。(Cuộc họp thẩm định dự án quan trọng cố gắng đừng vắng mặt.) | Công việc
+出席 | chūxí | có mặt, tham dự | (ex.) 全体核心成员准时**出席**了本次会议。(Toàn thể thành viên cốt lõi đã có mặt đúng giờ trong cuộc họp.) | Công việc
+会议纪要 | huìyì jìyào | biên bản cuộc họp | (ex.) 会后及时发送**会议纪要**并明确分工。(Sau họp gửi ngay biên bản cuộc họp và phân công rõ ràng.) | Công việc
+报价单 | bàojiàdān | bảng báo giá | (ex.) 客户确认**报价单**后立即安排发货。(Sau khi khách xác nhận bảng báo giá liền sắp xếp giao hàng.) | Công việc
+客户群 | kèhùqún | nhóm khách hàng, tệp khách hàng | (ex.) 针对不同**客户群**制定差异化分期方案。(Xây dựng gói trả góp khác biệt cho từng tệp khách hàng.) | Công việc
+营业额 | yíngyè'é | doanh thu, doanh số | (ex.) 本月**营业额**比上个月增长了百分之三十。(Doanh thu tháng này tăng 30% so với tháng trước.) | Công việc
+支出 | zhīchū | chi tiêu, khoản chi | (ex.) 合理控制日常运营**支出**，提升净利润。(Kiểm soát hợp lý chi tiêu vận hành hàng ngày để tăng lợi nhuận ròng.) | Công việc
+报销 | bàoxiāo | thanh toán hoàn ứng chi phí | (ex.) 保留好发票方便月底统一申请**报销**。(Giữ kỹ hóa đơn để tiện cuối tháng nộp xin hoàn ứng chi phí.) | Công việc

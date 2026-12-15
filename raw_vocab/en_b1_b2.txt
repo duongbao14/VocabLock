@@ -23,3 +23,103 @@ incentive | /ɪnˈsentɪv/ | động lực, chính sách thưởng | (ex.) On-ti
 leverage | /ˈlevərɪdʒ/ | đòn bẩy, tận dụng | (ex.) Smart founders **leverage** technology to scale fast. | Công việc
 priority | /praɪˈɔːrəti/ | sự ưu tiên | (ex.) Data security is always our number one **priority**. | Công việc
 scalable | /ˈskeɪləbl/ | có thể mở rộng quy mô | (ex.) Cloud hosting makes the backend easily **scalable**. | Công việc
+acquire | /əˈkwaɪər/ | thâu tóm, đạt được | (ex.) The company plans to **acquire** a smaller startup. | Công việc
+advocate | /ˈædvəkeɪt/ | ủng hộ, đề xướng | (ex.) Many engineers **advocate** automated testing. | Công việc
+amend | /əˈmend/ | sửa đổi, bổ sung | (ex.) Both parties agreed to **amend** the contract terms. | Công việc
+anticipate | /ænˈtɪsɪpeɪt/ | lường trước, dự đoán | (ex.) Good managers **anticipate** potential bottlenecks early. | Công việc
+audit | /ˈɔːdɪt/ | kiểm toán, rà soát | (ex.) We conduct a financial **audit** every quarter. | Công việc
+authorize | /ˈɔːθəraɪz/ | cấp quyền, phê chuẩn | (ex.) Only admins can **authorize** large bank transfers. | Công việc
+capacity | /kəˈpæsəti/ | công suất, năng lực | (ex.) The new server doubled our storage **capacity**. | Công việc
+clarify | /ˈklærəfaɪ/ | làm rõ | (ex.) Could you **clarify** the payment schedule for clients? | Công việc
+comply | /kəmˈplaɪ/ | tuân thủ | (ex.) All branches must **comply** with local regulations. | Công việc
+compromise | /ˈkɑːmprəmaɪz/ | thỏa hiệp | (ex.) Both sides reached a fair **compromise** on pricing. | Công việc
+consecutive | /kənˈsekjətɪv/ | liên tiếp | (ex.) She hit her study goal for thirty **consecutive** days. | Cơ bản
+criteria | /kraɪˈtɪriə/ | tiêu chí | (ex.) Applicants must meet strict credit **criteria**. | Công việc
+deduct | /dɪˈdʌkt/ | khấu trừ | (ex.) The system will automatically **deduct** the service fee. | Công việc
+disclose | /dɪsˈkloʊz/ | tiết lộ, công khai | (ex.) Never **disclose** your API keys in public repositories. | Công việc
+endorse | /ɪnˈdɔːrs/ | chứng thực, tán thành | (ex.) Industry leaders **endorse** the new security standard. | Công việc
+escalate | /ˈeskəleɪt/ | leo thang, chuyển lên cấp trên | (ex.) Please **escalate** urgent technical bugs immediately. | Công việc
+flaw | /flɔː/ | thiếu sót, lỗ hổng | (ex.) Testers discovered a minor **flaw** in the login flow. | Công việc
+forecast | /ˈfɔːrkæst/ | dự báo | (ex.) Our Q4 revenue **forecast** looks very promising. | Công việc
+infringe | /ɪnˈfrɪndʒ/ | xâm phạm, vi phạm | (ex.) Copying proprietary code may **infringe** copyright laws. | Công việc
+liability | /ˌlaɪəˈbɪləti/ | trách nhiệm pháp lý, nợ phải trả | (ex.) Limited **liability** protects personal founder assets. | Công việc
+streamline | /ˈstriːmlaɪn/ | tinh gọn, tối ưu quy trình | (ex.) Automation helped **streamline** our approval flow. | Công việc
+synchronize | /ˈsɪŋkrənaɪz/ | đồng bộ hóa | (ex.) The app will **synchronize** offline data with the cloud. | Công việc
+threshold | /ˈθreʃhoʊld/ | ngưỡng, mức giới hạn | (ex.) Alerts trigger when CPU usage crosses the **threshold**. | Công việc
+bottleneck | /ˈbɑːtlnek/ | nút thắt cổ chai, điểm nghẽn | (ex.) Manual verification was our biggest **bottleneck**. | Công việc
+contingency | /kənˈtɪndʒənsi/ | phương án dự phòng | (ex.) Always keep a **contingency** budget for server spikes. | Công việc
+expedite | /ˈekspədaɪt/ | xúc tiến, đẩy nhanh | (ex.) Digital signatures **expedite** contract approvals. | Công việc
+feasibility | /ˌfiːzəˈbɪləti/ | tính khả thi | (ex.) We conducted a **feasibility** study before launching. | Công việc
+integrate | /ˈɪntɪɡreɪt/ | tích hợp | (ex.) We need to **integrate** bank webhooks into our bot. | Công việc
+mandate | /ˈmændeɪt/ | yêu cầu bắt buộc, chỉ thị | (ex.) New rules **mandate** two-factor authentication. | Công việc
+optimize | /ˈɑːptɪmaɪz/ | tối ưu hóa | (ex.) Indexing tables will **optimize** SQLite query speed. | Công việc
+overhaul | /ˈoʊvərhɔːl/ | đại tu, cải tổ toàn diện | (ex.) The engineering team decided to **overhaul** the UI. | Công việc
+parameter | /pəˈræmɪtər/ | tham số, thông số | (ex.) Pass the user ID as a query **parameter**. | Công việc
+proficiency | /prəˈfɪʃnsi/ | sự thành thạo, trình độ | (ex.) Choose a study pack matching your **proficiency**. | Học thuật
+protocol | /ˈproʊtəkɑːl/ | giao thức, quy trình chuẩn | (ex.) Follow the security **protocol** when handling keys. | Công việc
+quota | /ˈkwoʊtə/ | hạn ngạch, chỉ tiêu | (ex.) Each sales agent has a monthly revenue **quota**. | Công việc
+reconcile | /ˈrekənsaɪl/ | đối soát, hòa giải | (ex.) Accountants **reconcile** bank transfers every evening. | Công việc
+redundant | /rɪˈdʌndənt/ | dư thừa, dự phòng | (ex.) Remove **redundant** code to keep the bundle small. | Công việc
+reimbursement | /ˌriːɪmˈbɜːrsmənt/ | khoản hoàn trả chi phí | (ex.) Submit your travel receipts for **reimbursement**. | Công việc
+retention | /rɪˈtenʃn/ | tỷ lệ giữ chân, sự ghi nhớ | (ex.) Spaced mini-games boost vocabulary **retention**. | Học thuật
+verify | /ˈverɪfaɪ/ | xác minh, kiểm chứng | (ex.) Always **verify** IMEI numbers before financing devices. | Công việc
+acknowledge | /əkˈnɑːlɪdʒ/ | thừa nhận, xác nhận đã nhận | (ex.) Please **acknowledge** receipt of the signed contract. | Công việc
+aggregate | /ˈæɡrɪɡət/ | tổng hợp, gộp lại | (ex.) The dashboard displays **aggregate** daily collections. | Công việc
+bandwidth | /ˈbændwɪθ/ | băng thông, khả năng xử lý | (ex.) Our team has enough **bandwidth** for two more sprints. | Công việc
+calibrate | /ˈkælɪbreɪt/ | hiệu chỉnh, căn chỉnh | (ex.) **Calibrate** notification times to match your routine. | Công việc
+clause | /klɔːz/ | điều khoản (trong hợp đồng) | (ex.) Read every **clause** carefully before signing agreements. | Công việc
+constraint | /kənˈstreɪnt/ | sự hạn chế, ràng buộc | (ex.) Memory **constraint**s require lightweight local databases. | Công việc
+correlate | /ˈkɔːrəleɪt/ | tương quan, liên hệ chặt | (ex.) Study streaks strongly **correlate** with exam scores. | Học thuật
+custody | /ˈkʌstədi/ | quyền quản lý, lưu giữ | (ex.) Secure **custody** of keys prevents unauthorized access. | Công việc
+default | /dɪˈfɔːlt/ | vỡ nợ, không thanh toán / mặc định | (ex.) Early reminders help lower loan **default** rates. | Công việc
+deployment | /dɪˈplɔɪmənt/ | sự triển khai (lên máy chủ) | (ex.) Automated **deployment** finishes in under three minutes. | Công việc
+dividend | /ˈdɪvɪdend/ | cổ tức, lợi tức | (ex.) Consistent effort pays a huge **dividend** over time. | Công việc
+enforce | /ɪnˈfɔːrs/ | thực thi, áp đặt | (ex.) Device policies **enforce** strict security restrictions. | Công việc
+granular | /ˈɡrænjələr/ | chi tiết, chia nhỏ từng cấp | (ex.) **Granular** analytics track progress by each level. | Công việc
+jurisdiction | /ˌdʒʊrɪsˈdɪkʃn/ | quyền tài phán, khu vực pháp lý | (ex.) Financial rules vary depending on local **jurisdiction**. | Công việc
+latency | /ˈleɪtnsi/ | độ trễ (mạng / phản hồi) | (ex.) Local SQLite queries run with near-zero **latency**. | Công việc
+outbound | /ˈaʊtbaʊnd/ | hướng ra ngoài, gọi đi | (ex.) Staff handle **outbound** calls from a shared CRM panel. | Công việc
+provisioning | /prəˈvɪʒnɪŋ/ | cấp phát, thiết lập tài nguyên | (ex.) Server **provisioning** takes only a few clicks today. | Công việc
+solvency | /ˈsɑːlvənsi/ | khả năng thanh toán nợ | (ex.) Cash reserves ensure long-term business **solvency**. | Công việc
+throttle | /ˈθrɑːtl/ | điều tiết, giới hạn lưu lượng | (ex.) Rate limits **throttle** excessive requests to the API. | Công việc
+waiver | /ˈweɪvər/ | giấy miễn trừ, sự từ bỏ quyền | (ex.) Late fees were canceled under a one-time **waiver**. | Công việc
+amortize | /ˈæmərtaɪz/ | khấu hao, trả dần nợ gốc | (ex.) Installment plans **amortize** payments over twelve months. | Công việc
+arbitration | /ˌɑːrbɪˈtreɪʃn/ | trọng tài phân xử | (ex.) Contract disputes are settled through binding **arbitration**. | Công việc
+attrition | /əˈtrɪʃn/ | hao hụt nhân sự / khách hàng | (ex.) Better UX reduces monthly user **attrition**. | Công việc
+backlog | /ˈbæklɔːɡ/ | lượng công việc tồn đọng | (ex.) Our developers cleared the entire feature **backlog**. | Công việc
+breach | /briːtʃ/ | vi phạm (hợp đồng / bảo mật) | (ex.) Tampering with device locks is a contract **breach**. | Công việc
+collateralize | /kəˈlætərəlaɪz/` | thế chấp bằng tài sản | (ex.) Borrowers **collateralize** loans with verified devices. | Công việc
+compliance | /kəmˈplaɪəns/ | sự tuân thủ quy định | (ex.) Strict **compliance** protects the business from fines. | Công việc
+credential | /krəˈdenʃl/ | thông tin xác thực, chứng chỉ | (ex.) Store admin **credential**s inside encrypted vaults. | Công việc
+delinquent | /dɪˈlɪŋkwənt/ | quá hạn thanh toán (nợ xấu) | (ex.) Automated alerts notify **delinquent** accounts early. | Công việc
+disburse | /dɪsˈbɜːrs/ | giải ngân, chi trả | (ex.) Once approved, we **disburse** funds immediately. | Công việc
+downtime | /ˈdaʊntaɪm/ | thời gian ngừng hoạt động | (ex.) Our Linux VPS achieved zero **downtime** this month. | Công việc
+equity | /ˈekwəti/ | vốn chủ sở hữu, sự công bằng | (ex.) Founders retained full **equity** in the startup. | Công việc
+escrow | /ˈeskroʊ/ | ký quỹ trung gian | (ex.) Funds remain in **escrow** until delivery is confirmed. | Công việc
+forfeit | /ˈfɔːrfɪt/ | mất quyền lợi, bị tịch thu | (ex.) Late borrowers may **forfeit** promotional discounts. | Công việc
+indemnify | /ɪnˈdemnɪfaɪ/ | bồi thường thiệt hại | (ex.) The vendor agreed to **indemnify** against data loss. | Công việc
+liquidity | /lɪˈkwɪdəti/ | tính thanh khoản | (ex.) High cash **liquidity** allows rapid expansion. | Công việc
+milestone | /ˈmaɪlstoʊn/ | cột mốc quan trọng | (ex.) Reaching a thousand words is a major **milestone**. | Công việc
+overhead | /ˈoʊvərhed/ | chi phí vận hành cố định | (ex.) Automation keeps monthly **overhead** costs low. | Công việc
+throughput | /ˈθruːpʊt/ | thông lượng xử lý | (ex.) Database indexing boosted query **throughput**. | Công việc
+underwrite | /ˌʌndərˈraɪt/ | thẩm định bảo lãnh / rủi ro vay | (ex.) Algorithms help **underwrite** micro-loans faster. | Công việc
+accrual | /əˈkruːəl/ | sự tích lũy (lãi / doanh thu) | (ex.) Monthly interest **accrual** is calculated automatically. | Công việc
+adjudicate | /əˈdʒuːdɪkeɪt/ | phân xử, xét xử | (ex.) A neutral panel will **adjudicate** any billing dispute. | Công việc
+affiliate | /əˈfɪlieɪt/ | đối tác liên kết, chi nhánh | (ex.) Regional **affiliate** stores follow the same pricing rules. | Công việc
+appraisal | /əˈpreɪzl/ | sự định giá, thẩm định | (ex.) Device **appraisal** determines the maximum loan limit. | Công việc
+arrears | /əˈrɪrz/ | tiền nợ quá hạn | (ex.) Accounts in **arrears** receive automated payment reminders. | Công việc
+asset | /ˈæset/ | tài sản | (ex.) A strong customer database is a valuable business **asset**. | Công việc
+attestation | /ˌæteˈsteɪʃn/ | sự chứng thực, xác nhận | (ex.) Digital **attestation** verifies device authenticity remotely. | Công việc
+bootstrap | /ˈbuːtstræp/ | tự lực khởi nghiệp không gọi vốn | (ex.) Many solo founders **bootstrap** profitable SaaS tools. | Công việc
+cadence | /ˈkeɪdns/ | nhịp độ, tần suất | (ex.) Set a comfortable study **cadence** of fifteen words a day. | Công việc
+capitalization | /ˌkæpɪtələˈzeɪʃn/ | vốn hóa, sự cấp vốn | (ex.) Proper **capitalization** keeps lending operations stable. | Công việc
+churn | /tʃɜːrn/ | tỷ lệ rời bỏ của khách hàng | (ex.) Engaging notifications help minimize monthly user **churn**. | Công việc
+disbursement | /dɪsˈbɜːrsmənt/ | khoản giải ngân | (ex.) Instant **disbursement** improves borrower satisfaction. | Công việc
+encumber | /ɪnˈkʌmbər/ | gây trở ngại, ràng buộc tài sản | (ex.) Legal liens **encumber** the transfer of disputed assets. | Công việc
+fiduciary | /fɪˈduːʃieri/ | ủy thác, trách nhiệm tín thác | (ex.) Escrow agents hold a strict **fiduciary** duty to clients. | Công việc
+foreclosure | /fɔːrˈkloʊʒər/ | tịch thu tài sản thế chấp | (ex.) Early restructuring helps borrowers avoid **foreclosure**. | Công việc
+garnishment | /ˈɡɑːrnɪʃmənt/ | lệnh khấu trừ thu nhập trả nợ | (ex.) Court-ordered **garnishment** recovers unpaid balances. | Công việc
+insolvency | /ɪnˈsɑːlvənsi/ | tình trạng mất khả năng thanh toán | (ex.) Prudent risk limits protect lenders from **insolvency**. | Công việc
+ledger | /ˈledʒər/ | sổ cái kế toán | (ex.) Every incoming transfer is recorded in the main **ledger**. | Công việc
+lien | /liːn/ | quyền cầm giữ tài sản bảo đảm | (ex.) The financier places a **lien** on financed hardware. | Công việc
+moratorium | /ˌmɔːrəˈtɔːriəm/ | lệnh tạm hoãn (trả nợ / hoạt động) | (ex.) The bank granted a thirty-day **moratorium** on fees. | Công việc

@@ -23,3 +23,102 @@
 迅速 | じんそく · jinsoku | nhanh chóng, kịp thời | (ex.) **迅速**な対応に感謝します。(Cảm ơn sự phản hồi nhanh chóng.) | Công việc
 貢献 | こうけん · kōken | cống hiến, đóng góp | (ex.) 社会に**貢献**する企業を目指す。(Hướng tới doanh nghiệp cống hiến cho xã hội.) | Học thuật
 達成 | たっせい · tassei | đạt được, hoàn thành | (ex.) 目標を**達成**した。(Đã đạt được mục tiêu.) | Công việc
+業績 | ぎょうせき · gyōseki | thành tích kinh doanh | (ex.) 今期の**業績**が大幅に伸びた。(Thành tích kinh doanh kỳ này tăng mạnh.) | Công việc
+予算 | よさん · yosan | ngân sách | (ex.) 新規開発の**予算**を組む。(Lập ngân sách cho phát triển mới.) | Công việc
+資産 | しさん · shisan | tài sản | (ex.) デジタル**資産**を安全に管理する。(Quản lý tài sản số một cách an toàn.) | Công việc
+負債 | ふさい · fusai | khoản nợ, nợ phải trả | (ex.) **負債**の比率を下げる。(Giảm tỷ lệ nợ phải trả.) | Công việc
+担保 | たんぽ · tanpo | tài sản thế chấp | (ex.) 端末を**担保**に融資を行う。(Thực hiện cho vay thế chấp bằng thiết bị.) | Công việc
+融資 | ゆうし · yūshi | cấp vốn, cho vay | (ex.) 事業拡大のため**融資**を受ける。(Nhận khoản vay để mở rộng kinh doanh.) | Công việc
+審査 | しんさ · shinsa | thẩm định, xét duyệt | (ex.) 申込書類を厳格に**審査**する。(Thẩm định nghiêm ngặt hồ sơ đăng ký.) | Công việc
+違反 | いはん · ihan | vi phạm | (ex.) 規約**違反**のアカウントを停止する。(Khóa tài khoản vi phạm điều khoản.) | Công việc
+義務 | ぎむ · gimu | nghĩa vụ | (ex.) 契約上の**義務**を果たす。(Thực hiện nghĩa vụ theo hợp đồng.) | Học thuật
+権利 | けんり · kenri | quyền lợi | (ex.) 消費者の**権利**を守る。(Bảo vệ quyền lợi người tiêu dùng.) | Học thuật
+妥協 | だきょう · dakyō | thỏa hiệp | (ex.) 品質に関しては一切**妥協**しない。(Tuyệt đối không thỏa hiệp về chất lượng.) | Công việc
+紛争 | ふんそう · funsō | tranh chấp, xung đột | (ex.) 法的**紛争**を未然に防ぐ。(Phòng ngừa trước tranh chấp pháp lý.) | Học thuật
+対策 | たいさく · taisaku | đối sách, biện pháp | (ex.) セキュリティ**対策**を強化する。(Tăng cường biện pháp bảo mật.) | Công việc
+予防 | よぼう · yobō | phòng ngừa | (ex.) トラブルの**予防**に努める。(Nỗ lực phòng ngừa sự cố.) | Cơ bản
+促進 | そくしん · sokushin | xúc tiến, thúc đẩy | (ex.) 業務の自動化を**促進**する。(Thúc đẩy tự động hóa nghiệp vụ.) | Công việc
+導入 | どうにゅう · dōnyū | áp dụng, đưa vào sử dụng | (ex.) 新しいシステムを**導入**する。(Đưa hệ thống mới vào vận hành.) | Công việc
+運用 | うんよう · un'yō | vận hành, khai thác | (ex.) サーバーを安定して**運用**する。(Vận hành máy chủ ổn định.) | Công việc
+展開 | てんかい · tenkai | triển khai, mở rộng | (ex.) 海外市場へビジネスを**展開**する。(Triển khai kinh doanh ra thị trường nước ngoài.) | Công việc
+確立 | かくりつ · kakuritsu | thiết lập, xác lập | (ex.) 独自のブランドを**確立**する。(Xác lập thương hiệu độc đáo.) | Học thuật
+収益 | しゅうえき · shūeki | doanh thu, lợi tức | (ex.) 安定した**収益**を確保する。(Đảm bảo nguồn doanh thu ổn định.) | Công việc
+採算 | さいさん · saisan | tính sinh lời, hạch toán | (ex.) **採算**が合うビジネスモデル。(Mô hình kinh doanh có lãi.) | Công việc
+景気 | けいき · keiki | tình hình kinh tế | (ex.) **景気**の動向を注意深く見る。(Theo dõi sát sao xu hướng kinh tế.) | Học thuật
+需要 | じゅよう · juyō | nhu cầu | (ex.) スマホ決済の**需要**が高まっている。(Nhu cầu thanh toán di động đang tăng cao.) | Học thuật
+供給 | きょうきゅう · kyōkyū | nguồn cung, cung cấp | (ex.) 需要と**供給**のバランス。(Sự cân bằng giữa cung và cầu.) | Học thuật
+格差 | かくさ · kakusa | sự chênh lệch | (ex.) 地域間の情報**格差**をなくす。(Xóa bỏ chênh lệch thông tin giữa các vùng.) | Học thuật
+革新 | かくしん · kakushin | đổi mới, cách tân | (ex.) 技術**革新**が社会を変える。(Đổi mới công nghệ làm thay đổi xã hội.) | Học thuật
+構築 | こうちく · kōchiku | xây dựng, kiến tạo (hệ thống) | (ex.) 独自のサーバーを**構築**する。(Xây dựng máy chủ riêng.) | Công việc
+統合 | とうごう · tōgō | tích hợp, hợp nhất | (ex.) 複数の口座データを**統合**する。(Hợp nhất dữ liệu nhiều tài khoản.) | Công việc
+連携 | れんけい · renkei | liên kết, phối hợp | (ex.) 外部システムとスムーズに**連携**する。(Liên kết mượt mà với hệ thống bên ngoài.) | Công việc
+機密 | きみつ · kimitsu | cơ mật, bí mật | (ex.) **機密**情報の取り扱いに注意する。(Cẩn trọng khi xử lý thông tin cơ mật.) | Công việc
+漏洩 | ろうえい · rōei | rò rỉ (dữ liệu) | (ex.) 個人情報**漏洩**を防ぐ。(Ngăn chặn rò rỉ thông tin cá nhân.) | Công việc
+賠償 | ばいしょう · baishō | bồi thường | (ex.) 損害**賠償**を請求する。(Yêu cầu bồi thường thiệt hại.) | Học thuật
+訴訟 | そしょう · soshō | kiện tụng, tố tụng | (ex.) **訴訟**リスクを最小限に抑える。(Giảm thiểu rủi ro kiện tụng.) | Học thuật
+規制 | きせい · kisei | quy định, kiểm soát | (ex.) 金融**規制**に対応する。(Đáp ứng các quy định tài chính.) | Học thuật
+緩和 | けいわ · kanwa | nới lỏng, làm dịu | (ex.) 制限が一部**緩和**された。(Các hạn chế đã được nới lỏng một phần.) | Học thuật
+撤廃 | てっぱい · teppai | bãi bỏ | (ex.) 古いルールを**撤廃**する。(Bãi bỏ các quy tắc cũ.) | Học thuật
+兆候 | ちょうこう · chōkō | dấu hiệu, triệu chứng | (ex.) 回復の**兆候**が見え始めた。(Bắt đầu thấy dấu hiệu phục hồi.) | Học thuật
+顕著 | けんちょ · kencho | rõ rệt, nổi bật | (ex.) **顕著**な成長を記録した。(Ghi nhận mức tăng trưởng rõ rệt.) | Học thuật
+妥当 | だとう · datō | thỏa đáng, hợp lý | (ex.) **妥当**な価格を設定する。(Thiết lập mức giá hợp lý.) | Công việc
+洞察 | どうさつ · dōsatsu | sự thấu hiểu sâu sắc | (ex.) 市場に対する鋭い**洞察**力を持つ。(Có khả năng thấu hiểu sâu sắc về thị trường.) | Học thuật
+模索 | もさく · mosaku | tìm tòi, mò mẫm hướng đi | (ex.) より良い解決策を**模索**する。(Tìm tòi giải pháp tốt hơn.) | Học thuật
+打開 | だかい · dakai | đột phá, tháo gỡ bế tắc | (ex.) 現状を**打開**するための新戦略。(Chiến lược mới nhằm tháo gỡ tình hình hiện tại.) | Công việc
+遂行 | すいこう · suikō | thi hành, hoàn thành nhiệm vụ | (ex.) 与えられた任務を確実に**遂行**する。(Hoàn thành chắc chắn nhiệm vụ được giao.) | Công việc
+遵守 | じゅんしゅ · junshu | tuân thủ nghiêm ngặt | (ex.) セキュリティ規定の**遵守**を徹底する。(Triệt để tuân thủ các quy định bảo mật.) | Công việc
+逸脱 | いつだつ · itsudatsu | đi chệch, vượt quá giới hạn | (ex.) 契約の範囲から**逸脱**してはならない。(Không được đi chệch khỏi phạm vi hợp đồng.) | Học thuật
+網羅 | もうら · mōra | bao quát toàn bộ | (ex.) 試験に出る重要単語を**網羅**する。(Bao quát toàn bộ từ vựng quan trọng xuất hiện trong kỳ thi.) | Học thuật
+抽出 | ちゅうしゅつ · chūshutsu | trích xuất, rút ra | (ex.) データベースから未習得の単語を**抽出**する。(Trích xuất các từ chưa thuộc từ cơ sở dữ liệu.) | Công việc
+検証 | けんしょう · kenshō | kiểm chứng, xác minh | (ex.) 仮説をデータで**検証**する。(Kiểm chứng giả thuyết bằng dữ liệu.) | Học thuật
+精査 | せいさ · seisa | rà soát kỹ lưỡng | (ex.) 申込内容を細かく**精査**する。(Rà soát chi tiết nội dung đăng ký.) | Công việc
+均衡 | きんこう · kinkō | sự cân bằng | (ex.) 収入と支出の**均衡**を保つ。(Giữ sự cân bằng giữa thu nhập và chi tiêu.) | Học thuật
+停滞 | ていたい · teitai | đình trệ, chững lại | (ex.) 学習の**停滞**期をミニゲームで乗り越える。(Vượt qua giai đoạn chững lại khi học bằng mini-game.) | Học thuật
+飛躍 | ひやく · hiyaku | nhảy vọt, bước tiến lớn | (ex.) AIの活用で生産性が**飛躍**的に向上した。(Năng suất tăng vượt bậc nhờ ứng dụng AI.) | Học thuật
+刷新 | さっしん · sasshin | cải tổ, làm mới toàn diện | (ex.) アプリのUIデザインを全面的に**刷新**する。(Làm mới toàn diện thiết kế giao diện ứng dụng.) | Công việc
+継承 | けいしょう · keishō | kế thừa | (ex.) 従来の良さを**継承**しつつ進化させる。(Phát triển trong khi vẫn kế thừa ưu điểm truyền thống.) | Học thuật
+擁護 | ようご · yōgo | bảo vệ, ủng hộ | (ex.) 利用者のプライバシーを**擁護**する。(Bảo vệ quyền riêng tư của người dùng.) | Học thuật
+排他 | はいた · haita | độc quyền, loại trừ | (ex.) **排他**的な仕様をなくし互換性を高める。(Loại bỏ thông số độc quyền để tăng tính tương thích.) | Học thuật
+包括 | ほうかつ · hōkatsu | bao hàm, toàn diện | (ex.) **包括**的なサポート体制を整える。(Thiết lập hệ thống hỗ trợ toàn diện.) | Công việc
+顕在化 | けんざいか · kenzaika | bộc lộ rõ rệt | (ex.) 潜在的なリスクが**顕在化**した。(Rủi ro tiềm ẩn đã bộc lộ rõ rệt.) | Học thuật
+抜本的 | ばっぽんてき · bapponteki | triệt để, tận gốc | (ex.) **抜本的**な業務改革に取り組む。(Bắt tay vào cải cách nghiệp vụ triệt để.) | Công việc
+債権 | さいけん · saiken | quyền đòi nợ, trái quyền | (ex.) **債権**の回収を適切に行う。(Thực hiện thu hồi công nợ một cách phù hợp.) | Công việc
+債務 | さいむ · saimu | nghĩa vụ nợ, khoản nợ | (ex.) **債務**を期限通りに履行する。(Thực hiện nghĩa vụ nợ đúng kỳ hạn.) | Công việc
+金利 | きんり · kinri | lãi suất | (ex.) 低い**金利**で資金を調達する。(Huy động vốn với lãi suất thấp.) | Công việc
+元金 | がんきん · gankin | tiền gốc | (ex.) 毎月**元金**と利息を返済する。(Hàng tháng hoàn trả cả tiền gốc lẫn lãi.) | Công việc
+延滞 | えんたい · entai | quá hạn thanh toán | (ex.) 支払いの**延滞**を防ぐために通知を送る。(Gửi thông báo để phòng ngừa quá hạn thanh toán.) | Công việc
+返済 | へんさい · hensai | hoàn trả, trả nợ | (ex.) 分割**返済**の計画を立てる。(Lập kế hoạch trả nợ theo từng kỳ.) | Công việc
+分割 | ぶんかつ · bunkatsu | chia nhỏ, trả góp | (ex.) 十二回の**分割**払いで購入する。(Mua theo hình thức trả góp 12 kỳ.) | Công việc
+与信 | よしん · yoshin | cấp tín dụng, thẩm định tín dụng | (ex.) **与信**審査の基準を見直す。(Xem xét lại tiêu chuẩn thẩm định tín dụng.) | Công việc
+破綻 | はたん · hatan | phá sản, đổ vỡ | (ex.) 資金繰りが悪化し経営が**破綻**する。(Dòng tiền xấu đi khiến kinh doanh đổ vỡ.) | Học thuật
+相殺 | そうさい · sōsai | bù trừ, khấu trừ lẫn nhau | (ex.) 利益と損失を**相殺**する。(Bù trừ lợi nhuận và tổn thất.) | Công việc
+徴収 | ちょうしゅう · chōshū | thu (phí, thuế, nợ) | (ex.) 手数料を自動的に**徴収**する。(Tự động thu phí dịch vụ.) | Công việc
+免除 | めんじょ · menjo | miễn trừ, miễn giảm | (ex.) 初回の手数料が**免除**される。(Được miễn phí dịch vụ lần đầu.) | Công việc
+締結 | ていけつ · teiketsu | ký kết (hiệp ước, hợp đồng) | (ex.) 新たな業務提携を**締結**する。(Ký kết hợp tác nghiệp vụ mới.) | Công việc
+履行 | りこう · rikō | thi hành, thực hiện nghĩa vụ | (ex.) 契約内容を誠実に**履行**する。(Thực hiện trung thực nội dung hợp đồng.) | Học thuật
+不履行 | ふりこう · furikō | không thực hiện nghĩa vụ, vỡ nợ | (ex.) 債務**不履行**のリスクを評価する。(Đánh giá rủi ro vỡ nợ.) | Học thuật
+暗号化 | あんごうか · angōka | mã hóa | (ex.) 通信データをすべて**暗号化**する。(Mã hóa toàn bộ dữ liệu truyền tải.) | Công việc
+認証 | にんしょう · ninshō | xác thực | (ex.) 二段階**認証**を有効にする。(Kích hoạt xác thực hai bước.) | Công việc
+冗長性 | じょうちょうせい · jōchōsei | tính dự phòng (hệ thống) | (ex.) サーバーの**冗長性**を確保する。(Đảm bảo tính dự phòng cho máy chủ.) | Công việc
+脆弱性 | ぜいじゃくせい · zeijakusei | lỗ hổng bảo mật | (ex.) システムの**脆弱性**を修正する。(Vá lỗ hổng bảo mật của hệ thống.) | Công việc
+最適化 | さいてきか · saitekika | tối ưu hóa | (ex.) データベースのクエリを**最適化**する。(Tối ưu hóa truy vấn cơ sở dữ liệu.) | Công việc
+償却 | しょうきゃく · shōkyaku | khấu hao, hoàn trả dần | (ex.) 設備投資の費用を数年かけて**償却**する。(Khấu hao chi phí đầu tư thiết bị trong vài năm.) | Công việc
+差押え | さしおさえ · sashiosae | kê biên, tịch thu tài sản | (ex.) 裁判所の命令で資産の**差押え**を行う。(Thực hiện kê biên tài sản theo lệnh của tòa án.) | Học thuật
+抵当権 | ていとうけん · teitōken | quyền thế chấp | (ex.) 不動産に**抵当権**を設定する。(Thiết lập quyền thế chấp đối với bất động sản.) | Học thuật
+連帯保証 | れんたいほしょう · rentai hoshō | bảo lãnh liên đới | (ex.) 契約時に**連帯保証**人を立てる必要がある。(Cần có người bảo lãnh liên đới khi ký hợp đồng.) | Công việc
+督促 | とくそく · tokusoku | đôn đốc, nhắc nợ | (ex.) 期限を過ぎた顧客に**督促**メールを送る。(Gửi email nhắc thanh toán cho khách hàng quá hạn.) | Công việc
+猶予 | ゆうよ · yūyo | gia hạn, ân hạn | (ex.) 支払いの**猶予**期間を三日間設ける。(Thiết lập thời gian ân hạn thanh toán 3 ngày.) | Công việc
+充当 | じゅうとう · jūtō | phân bổ, khấu trừ vào | (ex.) 保証金を未払い分に**充当**する。(Khấu trừ tiền đặt cọc vào khoản chưa thanh toán.) | Công việc
+精算 | せいさん · seisan | thanh toán dứt điểm, quyết toán | (ex.) 出張経費を月末にまとめて**精算**する。(Quyết toán gộp chi phí công tác vào cuối tháng.) | Công việc
+監査 | かんさ · kansa | kiểm toán | (ex.) 外部機関による会計**監査**を受ける。(Tiếp nhận kiểm toán kế toán từ đơn vị độc lập.) | Công việc
+統制 | とうせい · tōsei | kiểm soát, điều tiết | (ex.) 内部**統制**を強化して不正を防ぐ。(Tăng cường kiểm soát nội bộ để ngăn ngừa gian lận.) | Học thuật
+改ざん | かいざん · kaizan | làm giả, sửa đổi trái phép | (ex.) データの**改ざん**を検知する仕組み。(Cơ chế phát hiện hành vi sửa đổi dữ liệu trái phép.) | Công việc
+隠蔽 | いんぺい · inpei | che giấu, bưng bít | (ex.) ミスの**隠蔽**は信頼を大きく損なう。(Việc che giấu sai sót làm tổn hại nghiêm trọng uy tín.) | Học thuật
+摘発 | てきはつ · tekihatsu | phanh phui, phát hiện xử lý | (ex.) 不正アクセスを早期に**摘発**する。(Phát hiện sớm hành vi truy cập trái phép.) | Học thuật
+処分 | しょぶん · shobun | xử lý, định đoạt | (ex.) 規約違反者に対して厳正な**処分**を下す。(Đưa ra hình thức xử lý nghiêm khắc với người vi phạm.) | Học thuật
+制裁 | せいさい · seisai | chế tài, trừng phạt | (ex.) 経済**制裁**の影響を慎重に分析する。(Phân tích thận trọng tác động của các lệnh trừng phạt.) | Học thuật
+暫定 | ざんてい · zantei | tạm thời, lâm thời | (ex.) **暫定**的な措置として制限を適用する。(Áp dụng hạn chế như một biện pháp tạm thời.) | Học thuật
+恒久 | こうきゅう · kōkyū | vĩnh viễn, lâu dài | (ex.) **恒久**的なセキュリティ対策を講じる。(Triển khai các biện pháp bảo mật lâu dài.) | Học thuật
+抜粋 | ばっすい · bassui | trích lục, đoạn trích | (ex.) 重要箇所を**抜粋**してカードにまとめる。(Trích lục các điểm quan trọng để tổng hợp vào thẻ.) | Học thuật
+網羅的 | もうらてき · mōrateki | mang tính bao quát toàn diện | (ex.) **網羅的**な単語リストをSQLiteに格納する。(Lưu trữ danh sách từ vựng bao quát toàn diện vào SQLite.) | Học thuật
+飛躍的 | ひやくてき · hiyakuteki | nhảy vọt, vượt bậc | (ex.) 記憶の定着率が**飛躍的**に高まった。(Tỷ lệ ghi nhớ tăng lên một cách vượt bậc.) | Học thuật

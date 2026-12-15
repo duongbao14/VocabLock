@@ -23,3 +23,103 @@ lucrative | /ˈluːkrətɪv/ | sinh lời cao | (ex.) Enterprise software is a h
 predominant | /prɪˈdɑːmɪnənt/ | chiếm ưu thế, nổi trội | (ex.) Mobile payments are now **predominant** in Asia. | Học thuật
 scrutinize | /ˈskruːtənaɪz/ | xem xét kỹ lưỡng | (ex.) Regulators **scrutinize** every cross-border transfer. | Học thuật
 ubiquitous | /juːˈbɪkwɪtəs/ | có mặt ở khắp nơi | (ex.) QR codes have become **ubiquitous** in retail stores. | Học thuật
+alleviate | /əˈliːvieɪt/ | làm giảm bớt, xoa dịu | (ex.) Automation helps **alleviate** manual workload for staff. | Học thuật
+anomaly | /əˈnɑːməli/ | sự bất thường, dị biệt | (ex.) The monitoring bot flagged an unusual traffic **anomaly**. | Học thuật
+arbitrary | /ˈɑːrbɪtreri/ | tùy tiện, độc đoán | (ex.) Decisions should rely on data rather than **arbitrary** guesses. | Học thuật
+bolster | /ˈboʊlstər/ | củng cố, tăng cường | (ex.) Strong cash reserves **bolster** investor confidence. | Học thuật
+circumvent | /ˌsɜːrkəmˈvent/ | lách qua, né tránh | (ex.) New controls prevent users from trying to **circumvent** locks. | Học thuật
+clandestine | /klænˈdestɪn/ | bí mật, ngầm | (ex.) Investigators uncovered a **clandestine** data leak. | Học thuật
+corroborate | /kəˈrɑːbəreɪt/ | xác nhận, củng cố bằng chứng | (ex.) Bank statements **corroborate** the borrower's income. | Học thuật
+culminate | /ˈkʌlmɪneɪt/ | lên đến đỉnh điểm, kết thúc bằng | (ex.) Months of coding will **culminate** in tomorrow's launch. | Học thuật
+deplete | /dɪˈpliːt/ | làm cạn kiệt | (ex.) Unchecked expenses can quickly **deplete** working capital. | Học thuật
+detrimental | /ˌdetrɪˈmentl/ | có hại, bất lợi | (ex.) High latency is **detrimental** to user retention. | Học thuật
+dichotomy | /daɪˈkɑːtəmi/ | sự phân đôi, đối lập | (ex.) There is a clear **dichotomy** between speed and security. | Học thuật
+disseminate | /dɪˈsemɪneɪt/ | phổ biến, truyền bá | (ex.) Push notifications **disseminate** alerts in milliseconds. | Học thuật
+elusive | /ɪˈluːsɪv/ | khó nắm bắt, hay lẩn tránh | (ex.) Consistent profit remains **elusive** for careless traders. | Học thuật
+encompass | /ɪnˈkʌmpəs/ | bao gồm, bao quát | (ex.) The platform will **encompass** lending, CRM, and MDM tools. | Học thuật
+eradicate | /ɪˈrædɪkeɪt/ | xóa bỏ tận gốc | (ex.) Strict validation rules help **eradicate** input errors. | Học thuật
+exemplify | /ɪɡˈzemplɪfaɪ/ | minh họa điển hình | (ex.) These case studies **exemplify** sustainable growth. | Học thuật
+imminent | /ˈɪmɪnənt/ | sắp xảy ra | (ex.) An official release of version 2.0 is **imminent**. | Học thuật
+lucid | /ˈluːsɪd/ | minh bạch, sáng suốt | (ex.) She gave a **lucid** explanation of the new tax rules. | Học thuật
+obsolete | /ˌɑːbsəˈliːt/ | lỗi thời | (ex.) Legacy authentication methods are rapidly becoming **obsolete**. | Học thuật
+pervasive | /pərˈveɪsɪv/ | lan tỏa khắp nơi | (ex.) Mobile banking has become **pervasive** across Vietnam. | Học thuật
+acumen | /ˈækjəmən/ | sự nhạy bén (kinh doanh) | (ex.) Strong financial **acumen** separates top founders. | Học thuật
+ambivalence | /æmˈbɪvələns/ | tâm lý mâu thuẫn, lưỡng lự | (ex.) Investors showed **ambivalence** toward volatile assets. | Học thuật
+burgeoning | /ˈbɜːrdʒənɪŋ/ | đang phát triển nhanh chóng | (ex.) Fintech is a **burgeoning** industry across Southeast Asia. | Học thuật
+cognizance | /ˈkɑːɡnɪzəns/ | sự nhận thức rõ | (ex.) Leaders must take **cognizance** of shifting regulations. | Học thuật
+delineate | /dɪˈlɪnieɪt/ | vạch rõ, mô tả chi tiết | (ex.) The agreement clearly **delineate**s each party's duties. | Học thuật
+disparate | /ˈdɪspərət/ | khác biệt hoàn toàn | (ex.) The dashboard unifies **disparate** banking data streams. | Học thuật
+ephemeral | /ɪˈfemərəl/ | ngắn ngủi, chóng tàn | (ex.) Viral market trends are often **ephemeral**. | Học thuật
+equivocal | /ɪˈkwɪvəkl/ | mập mờ, nước đôi | (ex.) Avoid **equivocal** answers during compliance audits. | Học thuật
+extrapolate | /ɪkˈstræpəleɪt/ | ngoại suy, dự đoán từ dữ liệu | (ex.) Analysts **extrapolate** annual growth from Q1 numbers. | Học thuật
+formidable | /ˈfɔːrmɪdəbl/ | đáng gờm, xuất sắc | (ex.) Building a custom MDM server is a **formidable** feat. | Học thuật
+garner | /ˈɡɑːrnər/ | thu thập, giành được | (ex.) The new app design began to **garner** praise from users. | Học thuật
+idiosyncratic | /ˌɪdiəsɪŋˈkrætɪk/ | mang nét đặc thù riêng | (ex.) Every language has **idiosyncratic** grammar patterns. | Học thuật
+imperative | /ɪmˈperətɪv/ | cấp bách, bắt buộc | (ex.) Backing up encrypted databases is **imperative**. | Học thuật
+inadvertent | /ˌɪnədˈvɜːrtnt/ | vô ý, không cố ý | (ex.) Automated checks prevent **inadvertent** data deletion. | Học thuật
+juxtaposed | /ˌdʒʌkstəˈpoʊzd/ | đặt cạnh nhau để đối chiếu | (ex.) Dark cards look sharp **juxtaposed** with neon accents. | Học thuật
+magnanimous | /mæɡˈnænɪməs/ | cao thượng, rộng lượng | (ex.) He was **magnanimous** in sharing credit with his team. | Học thuật
+meticulous | /məˈtɪkjələs/ | tỉ mỉ, kỹ lưỡng | (ex.) **Meticulous** logging makes debugging effortless. | Học thuật
+ostensible | /ɑːˈstensəbl/ | bề ngoài, có vẻ như | (ex.) The **ostensible** delay was caused by DNS propagation. | Học thuật
+pragmatic | /præɡˈmætɪk/ | thực tế, thực dụng | (ex.) Remote JSON packs are a **pragmatic** solution for updates. | Học thuật
+quintessential | /ˌkwɪntɪˈsenʃl/ | tinh túy, điển hình nhất | (ex.) Consistency is the **quintessential** trait of mastery. | Học thuật
+aberration | /ˌæbəˈreɪʃn/ | sự sai lệch, hiện tượng bất thường | (ex.) A single bad quiz score is merely an **aberration**. | Học thuật
+acquiesce | /ˌækwiˈes/ | ngầm đồng ý, chấp thuận | (ex.) Management refused to **acquiesce** to unfavorable terms. | Học thuật
+ameliorate | /əˈmiːliəreɪt/ | cải thiện, làm tốt hơn | (ex.) Targeted drills **ameliorate** weak listening reflexes. | Học thuật
+antithesis | /ænˈtɪθəsɪs/ | sự đối lập hoàn toàn | (ex.) Passive cramming is the **antithesis** of active recall. | Học thuật
+commensurate | /kəˈmenʃərət/ | tương xứng với | (ex.) Rewards should be **commensurate** with risk and effort. | Học thuật
+conducive | /kənˈduːsɪv/ | có lợi cho, tạo điều kiện cho | (ex.) Bite-sized widgets are **conducive** to daily habit building. | Học thuật
+contentious | /kənˈtenʃəs/ | gây tranh cãi | (ex.) Interest rate caps remain a **contentious** policy topic. | Học thuật
+dearth | /dɜːrθ/ | sự khan hiếm, thiếu hụt | (ex.) There is no **dearth** of free learning tools online. | Học thuật
+didactic | /daɪˈdæktɪk/ | mang tính giáo huấn, sư phạm | (ex.) Interactive games outperform dry **didactic** lectures. | Học thuật
+eclectic | /ɪˈklektɪk/ | đa dạng, chọn lọc từ nhiều nguồn | (ex.) The app blends an **eclectic** mix of seven speed games. | Học thuật
+engender | /ɪnˈdʒendər/ | gây ra, tạo ra | (ex.) Transparent reports **engender** trust among partners. | Học thuật
+fastidious | /fæˈstɪdiəs/ | kỹ tính, cầu toàn | (ex.) **Fastidious** code reviews prevent production crashes. | Học thuật
+hegemony | /hɪˈdʒeməni/ | quyền bá chủ, sự thống trị | (ex.) Mobile ecosystems compete fiercely for market **hegemony**. | Học thuật
+immutable | /ɪˈmjuːtəbl/ | bất biến, không thể thay đổi | (ex.) Audit logs are stored as **immutable** database records. | Học thuật
+innocuous | /ɪˈnɑːkjuəs/ | vô hại | (ex.) Even an **innocuous** typo can break a JSON configuration. | Học thuật
+obviate | /ˈɑːbvieɪt/ | loại bỏ sự cần thiết của | (ex.) Remote packs **obviate** rebuilding the app for new words. | Học thuật
+ostentation | /ˌɑːstenˈteɪʃn/ | sự phô trương | (ex.) Clean UI design favors clarity over **ostentation**. | Học thuật
+panacea | /ˌpænəˈsiːə/ | thuốc chữa bách bệnh, giải pháp vạn năng | (ex.) No single app is a **panacea** without daily practice. | Học thuật
+recalcitrant | /rɪˈkælsɪtrənt/ | ngoan cố, khó bảo | (ex.) Strict locks deter **recalcitrant** borrowers from default. | Học thuật
+veracity | /vəˈræsəti/ | tính xác thực, chân thật | (ex.) Automated checks verify the **veracity** of bank transfers. | Học thuật
+altruism | /ˈæltruɪzəm/ | lòng vị tha | (ex.) True **altruism** drives open-source software communities. | Học thuật
+anachronism | /əˈnækrənɪzəm/ | sự lỗi thời, sai niên đại | (ex.) Paper ledgers feel like an **anachronism** in fintech. | Học thuật
+assiduous | /əˈsɪdʒuəs/ | cần mẫn, siêng năng | (ex.) **Assiduous** daily practice leads to native fluency. | Học thuật
+auspicious | /ɔːˈspɪʃəs/ | thuận lợi, đầy hứa hẹn | (ex.) A smooth launch marked an **auspicious** start to Q1. | Học thuật
+capricious | /kəˈprɪʃəs/ | thất thường, khó lường | (ex.) Crypto markets are notoriously **capricious** overnight. | Học thuật
+cogent | /ˈkoʊdʒənt/` | vững chắc, đầy sức thuyết phục | (ex.) She made a **cogent** argument for migrating to SQLite. | Học thuật
+conundrum | /kəˈnʌndrəm/ | bài toán hóc búa | (ex.) Balancing UX simplicity and power is a classic **conundrum**. | Học thuật
+deleterious | /ˌdeləˈtɪriəs/ | có hại, độc hại | (ex.) Skipping sleep has a **deleterious** effect on memory. | Học thuật
+ebullient | /ɪˈbʊliənt/ | sôi nổi, tràn đầy nhiệt huyết | (ex.) The team felt **ebullient** after passing the iOS build. | Học thuật
+esoteric | /ˌesəˈterɪk/ | uyên thâm, chuyên ngành sâu | (ex.) MDM protocols can seem **esoteric** to newcomers. | Học thuật
+exorbitant | /ɪɡˈzɔːrbɪtənt/ | quá cao, cắt cổ | (ex.) Transparent pricing avoids **exorbitant** hidden fees. | Học thuật
+fallacious | /fəˈleɪʃəs/ | sai lầm, ngụy biện | (ex.) Relying on **fallacious** assumptions leads to bad trades. | Học thuật
+harbinger | /ˈhɑːrbɪndʒər/ | điềm báo trước, người tiên phong | (ex.) Early adoption was a **harbinger** of industry change. | Học thuật
+inexorable | /ɪnˈeksərəbl/ | không thể ngăn cản, tất yếu | (ex.) The shift toward mobile automation is **inexorable**. | Học thuật
+nascent | /ˈneɪsnt/ | mới chớm nở, đang hình thành | (ex.) We invested early in a **nascent** fintech niche. | Học thuật
+ostracize | /ˈɑːstrəsaɪz/ | tẩy chay, cô lập | (ex.) Markets quickly **ostracize** dishonest operators. | Học thuật
+perfidious | /pərˈfɪdiəs/ | bội tín, phản trắc | (ex.) Strict contracts guard against **perfidious** partners. | Học thuật
+precarious | /prɪˈkeriəs/ | bấp bênh, không chắc chắn | (ex.) High leverage creates a **precarious** trading position. | Học thuật
+salient | /ˈseɪliənt/ | nổi bật, đáng chú ý nhất | (ex.) Highlight the most **salient** metrics on the home screen. | Học thuật
+vicarious | /vaɪˈkeriəs/ | gián tiếp, cảm nhận thay | (ex.) Case studies offer **vicarious** business experience. | Học thuật
+abstruse | /əbˈstruːs/ | khó hiểu, thâm thúy | (ex.) Good tutorials simplify **abstruse** technical documentation. | Học thuật
+acrimonious | /ˌækrɪˈmoʊniəs/ | gay gắt, chua cay | (ex.) Clear contracts prevent **acrimonious** disputes later. | Học thuật
+aesthetic | /esˈθetɪk/ | tính thẩm mỹ | (ex.) Dark mode with neon accents creates a sleek **aesthetic**. | Học thuật
+amalgamation | /əˌmælɡəˈmeɪʃn/ | sự hợp nhất, sáp nhập | (ex.) The platform is an **amalgamation** of CRM and automation. | Học thuật
+apocryphal | /əˈpɑːkrɪfl/ | hư cấu, không xác thực | (ex.) Ignore **apocryphal** market rumors and verify on-chain data. | Học thuật
+arduous | /ˈɑːrdʒuəs/ | gian nan, đòi hỏi nhiều nỗ lực | (ex.) Mastering four languages is an **arduous** yet rewarding goal. | Học thuật
+astute | /əˈstuːt/ | sắc sảo, tinh tường | (ex.) **Astute** traders manage position sizing before entering. | Học thuật
+axiomatic | /ˌæksiəˈmætɪk/ | hiển nhiên như tiên đề | (ex.) It is **axiomatic** that daily recall strengthens memory. | Học thuật
+benevolent | /bəˈnevələnt/ | nhân từ, rộng lượng | (ex.) **Benevolent** mentors share practical lessons freely. | Học thuật
+candor | /ˈkændər/ | sự thẳng thắn, chân thật | (ex.) Effective feedback balances empathy with complete **candor**. | Học thuật
+caustic | /ˈkɔːstɪk/ | châm biếm sâu cay, ăn mòn | (ex.) **Caustic** remarks rarely motivate junior team members. | Học thuật
+circumspect | /ˈsɜːrkəmspekt/ | thận trọng, kín kẽ | (ex.) Remain **circumspect** when granting admin permissions. | Học thuật
+coalesce | /ˌkoʊəˈles/ | hợp lại, kết tụ thành một | (ex.) Separate scripts **coalesce** into a unified build pipeline. | Học thuật
+compendious | /kəmˈpendiəs/ | súc tích, bao quát | (ex.) Flashcards offer a **compendious** summary of key idioms. | Học thuật
+concomitant | /kənˈkɑːmɪtənt/ | đi kèm, đồng thời xảy ra | (ex.) Rapid scaling brings **concomitant** server load challenges. | Học thuật
+copious | /ˈkoʊpiəs/ | phong phú, dồi dào | (ex.) The catalog now provides **copious** examples per level. | Học thuật
+deference | /ˈdefərəns/ | sự tôn trọng, kính nể | (ex.) Honorifics express **deference** in formal Japanese speech. | Học thuật
+denigrate | /ˈdenɪɡreɪt/ | gièm pha, hạ thấp | (ex.) Professional leaders never **denigrate** competing teams. | Học thuật
+diffident | /ˈdɪfɪdənt/ | rụt rè, thiếu tự tin | (ex.) Audio drills help **diffident** learners speak out loud. | Học thuật
+discerning | /dɪˈsɜːrnɪŋ/ | sáng suốt, tinh đời | (ex.) **Discerning** users appreciate fast, ad-free interfaces. | Học thuật

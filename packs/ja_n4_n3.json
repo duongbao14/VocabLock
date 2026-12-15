@@ -173,5 +173,698 @@
     "meaning": "tham gia",
     "detail": "(ex.) イベントに**参加**する。(Tham gia sự kiện.)",
     "category": "Giao tiếp"
+  },
+  {
+    "word": "会社員",
+    "phonetic": "かいしゃいん · kaishain",
+    "meaning": "nhân viên công ty",
+    "detail": "(ex.) 兄は銀行の**会社員**です。(Anh trai tôi là nhân viên ngân hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "部長",
+    "phonetic": "ぶちょう · buchō",
+    "meaning": "trưởng phòng",
+    "detail": "(ex.) **部長**に企画書を見せる。(Trình bản kế hoạch cho trưởng phòng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "給料",
+    "phonetic": "きゅうりょう · kyūryō",
+    "meaning": "tiền lương",
+    "detail": "(ex.) 今月の**給料**が振り込まれた。(Tiền lương tháng này đã được chuyển khoản.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "残業",
+    "phonetic": "ざんぎょう · zangyō",
+    "meaning": "làm thêm giờ, tăng ca",
+    "detail": "(ex.) 今日は少し**残業**します。(Hôm nay tôi sẽ tăng ca một chút.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "出張",
+    "phonetic": "しゅっちょう · shutchō",
+    "meaning": "đi công tác",
+    "detail": "(ex.) 来月から大阪へ**出張**する。(Từ tháng sau sẽ đi công tác Osaka.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "面接",
+    "phonetic": "めんせつ · mensetsu",
+    "meaning": "phỏng vấn",
+    "detail": "(ex.) 明日は大事な**面接**がある。(Ngày mai có buổi phỏng vấn quan trọng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "履歴書",
+    "phonetic": "りれきしょ · rirekisho",
+    "meaning": "sơ yếu lý lịch, CV",
+    "detail": "(ex.) **履歴書**をメールで送る。(Gửi CV qua email.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "合格",
+    "phonetic": "ごうかく · gōkaku",
+    "meaning": "đỗ, trúng tuyển",
+    "detail": "(ex.) 日本語試験に**合格**した。(Đã đỗ kỳ thi tiếng Nhật.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "集中",
+    "phonetic": "しゅうちゅう · shūchū",
+    "meaning": "tập trung",
+    "detail": "(ex.) 勉強に**集中**する。(Tập trung vào việc học.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "緊張",
+    "phonetic": "きんちょう · kinchō",
+    "meaning": "căng thẳng, hồi hộp",
+    "detail": "(ex.) 発表の前はとても**緊張**する。(Trước buổi thuyết trình rất hồi hộp.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "失敗",
+    "phonetic": "しっぱい · shippai",
+    "meaning": "thất bại, sai sót",
+    "detail": "(ex.) **失敗**から多くを学ぶ。(Học được nhiều điều từ thất bại.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "原因",
+    "phonetic": "げんいん · gen'in",
+    "meaning": "nguyên nhân",
+    "detail": "(ex.) エラーの**原因**を調べる。(Tìm hiểu nguyên nhân của lỗi.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "結果",
+    "phonetic": "けっか · kekka",
+    "meaning": "kết quả",
+    "detail": "(ex.) テストの**結果**が発表された。(Kết quả bài kiểm tra đã được công bố.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "方法",
+    "phonetic": "ほうほう · hōhō",
+    "meaning": "phương pháp, cách thức",
+    "detail": "(ex.) 効率的な勉強**方法**を探す。(Tìm phương pháp học hiệu quả.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "習慣",
+    "phonetic": "しゅうかん · shūkan",
+    "meaning": "thói quen",
+    "detail": "(ex.) 早起きの**習慣**をつける。(Tạo thói quen dậy sớm.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "意見",
+    "phonetic": "いけん · iken",
+    "meaning": "ý kiến",
+    "detail": "(ex.) 自分の**意見**をはっきり言う。(Nói rõ ý kiến của bản thân.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "賛成",
+    "phonetic": "さんせい · sansei",
+    "meaning": "tán thành, đồng ý",
+    "detail": "(ex.) その計画に**賛成**です。(Tôi tán thành kế hoạch đó.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "反対",
+    "phonetic": "はんたい · hantai",
+    "meaning": "phản đối, ngược lại",
+    "detail": "(ex.) 意見に**反対**する。(Phản đối ý kiến.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "普通",
+    "phonetic": "ふつう · futsū",
+    "meaning": "bình thường, thông thường",
+    "detail": "(ex.) **普通**の電車で行く。(Đi bằng tàu thường.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "契約書",
+    "phonetic": "けいやくしょ · keiyakusho",
+    "meaning": "bản hợp đồng",
+    "detail": "(ex.) **契約書**にサインをする。(Ký tên vào bản hợp đồng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "請求書",
+    "phonetic": "せいきゅうしょ · seikyūsho",
+    "meaning": "hóa đơn yêu cầu thanh toán",
+    "detail": "(ex.) 今月分の**請求書**を発行する。(Phát hành hóa đơn của tháng này.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "領収書",
+    "phonetic": "りょうしゅうしょ · ryōshūsho",
+    "meaning": "biên lai, hóa đơn thu tiền",
+    "detail": "(ex.) **領収書**をもらえますか。(Tôi có thể lấy biên lai không?)",
+    "category": "Công việc"
+  },
+  {
+    "word": "振込",
+    "phonetic": "ふりこみ · furikomi",
+    "meaning": "chuyển khoản ngân hàng",
+    "detail": "(ex.) 銀行**振込**で支払う。(Thanh toán bằng chuyển khoản ngân hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "手数料",
+    "phonetic": "てすうりょう · tesūryō",
+    "meaning": "phí giao dịch, hoa hồng",
+    "detail": "(ex.) 振込**手数料**は無料です。(Phí chuyển khoản được miễn phí.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "割引",
+    "phonetic": "わりびき · waribiki",
+    "meaning": "giảm giá, chiết khấu",
+    "detail": "(ex.) 学生は二十パーセント**割引**になる。(Học sinh được giảm giá 20%.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "注文",
+    "phonetic": "ちゅうもん · chūmon",
+    "meaning": "đặt hàng",
+    "detail": "(ex.) ネットで商品を**注文**する。(Đặt mua sản phẩm trên mạng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "配達",
+    "phonetic": "はいたつ · haitatsu",
+    "meaning": "giao hàng, phát hàng",
+    "detail": "(ex.) 明日午前中に**配達**されます。(Sẽ được giao hàng vào sáng mai.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "返品",
+    "phonetic": "へんぴん · henpin",
+    "meaning": "trả lại hàng",
+    "detail": "(ex.) 不良品は**返品**できます。(Hàng lỗi có thể trả lại được.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "交換",
+    "phonetic": "こうかん · kōkan",
+    "meaning": "đổi trả, trao đổi",
+    "detail": "(ex.) 新しいサイズと**交換**する。(Đổi sang kích cỡ mới.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "規則",
+    "phonetic": "きそく · kisoku",
+    "meaning": "quy tắc, nội quy",
+    "detail": "(ex.) 会社の**規則**を守る。(Tuân thủ nội quy công ty.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "法律",
+    "phonetic": "ほうりつ · hōritsu",
+    "meaning": "pháp luật",
+    "detail": "(ex.) **法律**に従って運営する。(Vận hành tuân theo pháp luật.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "技術",
+    "phonetic": "ぎじゅつ · gijutsu",
+    "meaning": "kỹ thuật, công nghệ",
+    "detail": "(ex.) 新しい**技術**を身につける。(Nắm vững công nghệ mới.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "開発",
+    "phonetic": "かいはつ · kaihatsu",
+    "meaning": "phát triển (phần mềm/sản phẩm)",
+    "detail": "(ex.) モバイルアプリを**開発**する。(Phát triển ứng dụng di động.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "設計",
+    "phonetic": "せっけい · sekkei",
+    "meaning": "thiết kế",
+    "detail": "(ex.) データベースを**設計**する。(Thiết kế cơ sở dữ liệu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "協力",
+    "phonetic": "きょうりょく · kyōryoku",
+    "meaning": "hợp tác",
+    "detail": "(ex.) チーム全員で**協力**する。(Toàn bộ nhóm cùng hợp tác.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "情報",
+    "phonetic": "じょうほう · jōhō",
+    "meaning": "thông tin",
+    "detail": "(ex.) 最新の**情報**を確認する。(Kiểm tra thông tin mới nhất.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "通信",
+    "phonetic": "つうしん · tsūshin",
+    "meaning": "viễn thông, truyền thông",
+    "detail": "(ex.) **通信**環境が安定している。(Môi trường kết nối mạng ổn định.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "環境",
+    "phonetic": "かんきょう · kankyō",
+    "meaning": "môi trường",
+    "detail": "(ex.) 働きやすい**環境**を作る。(Tạo môi trường dễ làm việc.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "満足",
+    "phonetic": "まんぞく · manzoku",
+    "meaning": "hài lòng, thỏa mãn",
+    "detail": "(ex.) サービスにとても**満足**している。(Rất hài lòng với dịch vụ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "案内",
+    "phonetic": "あんない · annai",
+    "meaning": "hướng dẫn, chỉ dẫn",
+    "detail": "(ex.) 会議室までお客様を**案内**する。(Hướng dẫn khách hàng tới phòng họp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "紹介",
+    "phonetic": "しょうかい · shōkai",
+    "meaning": "giới thiệu",
+    "detail": "(ex.) 新しいスタッフをチームに**紹介**する。(Giới thiệu nhân viên mới với cả nhóm.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "招待",
+    "phonetic": "しょうたい · shōtai",
+    "meaning": "mời (tiệc, sự kiện)",
+    "detail": "(ex.) 新築祝いに同僚を**招待**する。(Mời đồng nghiệp tới dự tiệc tân gia.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "応援",
+    "phonetic": "おうえん · ōen",
+    "meaning": "cổ vũ, ủng hộ",
+    "detail": "(ex.) 新しい挑戦を心から**応援**しています。(Chân thành ủng hộ thử thách mới của bạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "感謝",
+    "phonetic": "かんしゃ · kansha",
+    "meaning": "cảm tạ, biết ơn",
+    "detail": "(ex.) ご協力に深く**感謝**いたします。(Xin chân thành cảm ơn sự hợp tác của quý vị.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "謝罪",
+    "phonetic": "しゃざい · shazai",
+    "meaning": "xin lỗi, tạ lỗi",
+    "detail": "(ex.) 遅延について顧客に**謝罪**する。(Xin lỗi khách hàng về sự chậm trễ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "許可",
+    "phonetic": "きょか · kyoka",
+    "meaning": "cho phép, giấy phép",
+    "detail": "(ex.) 管理者の**許可**を得て操作する。(Thao tác sau khi nhận được sự cho phép của quản lý.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "禁止",
+    "phonetic": "きんし · kinshi",
+    "meaning": "nghiêm cấm",
+    "detail": "(ex.) 無断コピーは**禁止**されています。(Nghiêm cấm sao chép trái phép.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "注意",
+    "phonetic": "ちゅうい · chūi",
+    "meaning": "chú ý, lưu ý",
+    "detail": "(ex.) 入力ミスに**注意**してください。(Vui lòng chú ý tránh lỗi nhập liệu.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "警告",
+    "phonetic": "けいこく · keikoku",
+    "meaning": "cảnh báo",
+    "detail": "(ex.) 期限切れの前に**警告**通知を送る。(Gửi thông báo cảnh báo trước khi quá hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "故障",
+    "phonetic": "こしょう · koshō",
+    "meaning": "hỏng hóc, trục trặc",
+    "detail": "(ex.) 端末が**故障**したら修理に出す。(Nếu thiết bị hỏng hóc thì mang đi sửa.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "修理",
+    "phonetic": "しゅうり · shūri",
+    "meaning": "sửa chữa",
+    "detail": "(ex.) 画面の**修理**は一日で終わる。(Việc sửa chữa màn hình hoàn tất trong một ngày.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "保存",
+    "phonetic": "ほぞん · hozon",
+    "meaning": "lưu trữ, bảo quản",
+    "detail": "(ex.) データをローカルに**保存**する。(Lưu trữ dữ liệu tại máy cục bộ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "削除",
+    "phonetic": "さくじょ · sakujo",
+    "meaning": "xóa bỏ",
+    "detail": "(ex.) 不要な単語をリストから**削除**する。(Xóa từ không cần thiết khỏi danh sách.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "更新",
+    "phonetic": "こうしん · kōshin",
+    "meaning": "cập nhật, gia hạn",
+    "detail": "(ex.) 最新の単語パックに**更新**する。(Cập nhật lên gói từ vựng mới nhất.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "登録",
+    "phonetic": "とうろく · tōroku",
+    "meaning": "đăng ký",
+    "detail": "(ex.) 新規アカウントを**登録**する。(Đăng ký tài khoản mới.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "設定",
+    "phonetic": "せってい · settei",
+    "meaning": "cài đặt, thiết lập",
+    "detail": "(ex.) 通知の時間を自由に**設定**する。(Tự do cài đặt thời gian thông báo.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "選択",
+    "phonetic": "せんたく · sentaku",
+    "meaning": "lựa chọn",
+    "detail": "(ex.) 自分のレベルを**選択**してください。(Vui lòng lựa chọn trình độ của bạn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "比較",
+    "phonetic": "ひかく · hikaku",
+    "meaning": "so sánh",
+    "detail": "(ex.) 二つのプランを**比較**して選ぶ。(So sánh hai gói dịch vụ rồi lựa chọn.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "評価",
+    "phonetic": "ひょうか · hyōka",
+    "meaning": "đánh giá",
+    "detail": "(ex.) 学習の成果を定期的に**評価**する。(Đánh giá định kỳ kết quả học tập.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "受付",
+    "phonetic": "うけつけ · uketsuke",
+    "meaning": "quầy lễ tân, tiếp nhận",
+    "detail": "(ex.) 一階の**受付**で名前を言う。(Báo tên ở quầy lễ tân tầng 1.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "申込",
+    "phonetic": "もうしこみ · mōshikomi",
+    "meaning": "đăng ký, nộp đơn",
+    "detail": "(ex.) オンラインで**申込**をする。(Làm đăng ký trực tuyến.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "手続き",
+    "phonetic": "てつづき · tetsuzuki",
+    "meaning": "thủ tục",
+    "detail": "(ex.) 銀行の**手続き**はすぐに終わった。(Thủ tục ngân hàng đã xong ngay.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "書類",
+    "phonetic": "しょるい · shorui",
+    "meaning": "tài liệu, giấy tờ",
+    "detail": "(ex.) 必要な**書類**を提出する。(Nộp các giấy tờ cần thiết.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "提出",
+    "phonetic": "ていしゅつ · teishutsu",
+    "meaning": "nộp, đệ trình",
+    "detail": "(ex.) レポートを期限までに**提出**する。(Nộp báo cáo trước thời hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "期限",
+    "phonetic": "きげん · kigen",
+    "meaning": "thời hạn, hạn chót",
+    "detail": "(ex.) 支払いの**期限**を守る。(Giữ đúng thời hạn thanh toán.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "延長",
+    "phonetic": "えんちょう · enchō",
+    "meaning": "gia hạn, kéo dài",
+    "detail": "(ex.) 契約期間を一年**延長**する。(Gia hạn thời hạn hợp đồng thêm 1 năm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "解約",
+    "phonetic": "かいやく · kaiyaku",
+    "meaning": "hủy hợp đồng",
+    "detail": "(ex.) 不要なサービスを**解約**する。(Hủy dịch vụ không cần thiết.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "保証書",
+    "phonetic": "ほしょうしょ · hoshōsho",
+    "meaning": "phiếu bảo hành",
+    "detail": "(ex.) **保証書**を大切に保管する。(Bảo quản cẩn thận phiếu bảo hành.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "在庫",
+    "phonetic": "ざいこ · zaiko",
+    "meaning": "hàng tồn kho",
+    "detail": "(ex.) 商品の**在庫**を確認する。(Kiểm tra lượng hàng tồn kho của sản phẩm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "発送",
+    "phonetic": "はっそう · hassō",
+    "meaning": "gửi hàng, xuất kho",
+    "detail": "(ex.) 注文の品を本日**発送**しました。(Đã xuất kho gửi món hàng đặt hôm nay.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "到着",
+    "phonetic": "とうちゃく · tōchaku",
+    "meaning": "đến nơi",
+    "detail": "(ex.) 荷物が無事に**到着**した。(Hành lý đã đến nơi an toàn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "接続",
+    "phonetic": "せつぞく · setsuzoku",
+    "meaning": "kết nối",
+    "detail": "(ex.) サーバーに正常に**接続**された。(Đã kết nối bình thường tới máy chủ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "解除",
+    "phonetic": "かいじょ · kaijo",
+    "meaning": "gỡ bỏ, mở khóa",
+    "detail": "(ex.) 画面ロックを**解除**する。(Mở khóa màn hình.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "制限",
+    "phonetic": "せいげん · seigen",
+    "meaning": "giới hạn, hạn chế",
+    "detail": "(ex.) アクセス**制限**をかける。(Áp dụng giới hạn truy cập.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "検索",
+    "phonetic": "けんさく · kensaku",
+    "meaning": "tìm kiếm, tra cứu",
+    "detail": "(ex.) キーワードで単語を**検索**する。(Tìm kiếm từ vựng bằng từ khóa.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "表示",
+    "phonetic": "ひょうじ · hyōji",
+    "meaning": "hiển thị",
+    "detail": "(ex.) ロック画面に単語を**表示**する。(Hiển thị từ vựng trên màn hình khóa.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "共有",
+    "phonetic": "きょうゆう · kyōyū`",
+    "meaning": "chia sẻ",
+    "detail": "(ex.) チームで情報を**共有**する。(Chia sẻ thông tin trong cả nhóm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "記録",
+    "phonetic": "きろく · kiroku",
+    "meaning": "ghi chép, lưu vết",
+    "detail": "(ex.) 毎日の学習時間を**記録**する。(Ghi chép thời gian học mỗi ngày.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "自動",
+    "phonetic": "じどう · jidō",
+    "meaning": "tự động",
+    "detail": "(ex.) 通知が**自動**で送信される。(Thông báo được gửi đi tự động.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "支店",
+    "phonetic": "してん · shiten",
+    "meaning": "chi nhánh",
+    "detail": "(ex.) 来月ハノイに新しい**支店**を開く。(Tháng tới mở chi nhánh mới tại Hà Nội.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "本社",
+    "phonetic": "ほんしゃ · honsha",
+    "meaning": "trụ sở chính",
+    "detail": "(ex.) 東京の**本社**から連絡が来た。(Có liên lạc gửi tới từ trụ sở chính ở Tokyo.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "営業",
+    "phonetic": "えいぎょう · eigyō",
+    "meaning": "kinh doanh, bán hàng",
+    "detail": "(ex.) **営業**部で顧客対応を担当する。(Phụ trách chăm sóc khách hàng ở phòng kinh doanh.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "経理",
+    "phonetic": "けいり · keiri",
+    "meaning": "kế toán",
+    "detail": "(ex.) **経理**担当者が毎日の入金をチェックする。(Nhân viên kế toán kiểm tra tiền vào hàng ngày.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "総務",
+    "phonetic": "そうむ · sōmu",
+    "meaning": "hành chính tổng hợp",
+    "detail": "(ex.) **総務**部に備品の発注をお願いする。(Nhờ phòng hành chính đặt mua văn phòng phẩm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "人事",
+    "phonetic": "じんじ · jinji",
+    "meaning": "nhân sự",
+    "detail": "(ex.) **人事**異動のお知らせが発表された。(Thông báo điều chuyển nhân sự đã được công bố.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "採用",
+    "phonetic": "さいよう · saiyō",
+    "meaning": "tuyển dụng",
+    "detail": "(ex.) 優秀なエンジニアを積極的に**採用**する。(Tích cực tuyển dụng kỹ sư giỏi.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "研修",
+    "phonetic": "けんしゅう · kenshū",
+    "meaning": "đào tạo, tập huấn",
+    "detail": "(ex.) 新入社員の**研修**が一週間続く。(Khóa đào tạo nhân viên mới kéo dài một tuần.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "昇進",
+    "phonetic": "しょうしん · shōshin",
+    "meaning": "thăng chức",
+    "detail": "(ex.) 努力が認められて課長に**昇進**した。(Nỗ lực được ghi nhận nên đã thăng chức trưởng nhóm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "退職",
+    "phonetic": "たいしょく · taishoku",
+    "meaning": "nghỉ việc, thôi việc",
+    "detail": "(ex.) 一身上の都合で来月**退職**する。(Tháng tới xin nghỉ việc vì lý do cá nhân.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "休暇",
+    "phonetic": "きゅうか · kyūka",
+    "meaning": "kỳ nghỉ phép",
+    "detail": "(ex.) 有給**休暇**を取って旅行に行く。(Xin nghỉ phép có lương để đi du lịch.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "遅刻",
+    "phonetic": "ちこく · chikoku",
+    "meaning": "đi muộn",
+    "detail": "(ex.) 電車が遅れて会社に**遅刻**した。(Tàu đến trễ nên đã đi làm muộn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "早退",
+    "phonetic": "そうたい · sōtai",
+    "meaning": "về sớm",
+    "detail": "(ex.) 体調が悪いため午後は**早退**する。(Vì sức khỏe không tốt nên buổi chiều xin về sớm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "欠席",
+    "phonetic": "けっせき · kesseki",
+    "meaning": "vắng mặt",
+    "detail": "(ex.) 急用で今日の会議を**欠席**する。(Vắng mặt cuộc họp hôm nay vì có việc gấp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "出席",
+    "phonetic": "しゅっせき · shusseki",
+    "meaning": "tham dự, có mặt",
+    "detail": "(ex.) 全員がオンライン会議に**出席**した。(Toàn bộ mọi người đều có mặt trong cuộc họp trực tuyến.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "議事録",
+    "phonetic": "ぎじろく · gijiroku",
+    "meaning": "biên bản cuộc họp",
+    "detail": "(ex.) 会議のあとすぐに**議事録**を共有する。(Chia sẻ ngay biên bản cuộc họp sau khi kết thúc.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "見積書",
+    "phonetic": "みつもりしょ · mitsumorisho",
+    "meaning": "bảng báo giá",
+    "detail": "(ex.) クライアントに**見積書**を送付する。(Gửi bảng báo giá cho khách hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "納品書",
+    "phonetic": "のうひんしょ · nōhinsho",
+    "meaning": "phiếu giao hàng",
+    "detail": "(ex.) 商品と一緒に**納品書**を同封する。(Đóng gói kèm phiếu giao hàng cùng sản phẩm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "振替",
+    "phonetic": "ふりかえ · furikae",
+    "meaning": "chuyển khoản nội bộ / trích nợ",
+    "detail": "(ex.) 口座**振替**で自動的に引き落とされる。(Tự động trích nợ qua chuyển khoản tài khoản.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "口座",
+    "phonetic": "こうざ · kōza",
+    "meaning": "tài khoản ngân hàng",
+    "detail": "(ex.) 法人**口座**の残高をリアルタイムで監視する。(Giám sát số dư tài khoản doanh nghiệp theo thời gian thực.)",
+    "category": "Công việc"
   }
 ]

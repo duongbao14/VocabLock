@@ -23,3 +23,102 @@
 変更 | へんこう · henkō | thay đổi | (ex.) 時間の**変更**をお願いします。(Vui lòng thay đổi thời gian.) | Công việc
 安心 | あんしん · anshin | yên tâm | (ex.) それを聞いて**安心**しました。(Nghe vậy tôi đã yên tâm.) | Giao tiếp
 参加 | さんか · sanka | tham gia | (ex.) イベントに**参加**する。(Tham gia sự kiện.) | Giao tiếp
+会社員 | かいしゃいん · kaishain | nhân viên công ty | (ex.) 兄は銀行の**会社員**です。(Anh trai tôi là nhân viên ngân hàng.) | Công việc
+部長 | ぶちょう · buchō | trưởng phòng | (ex.) **部長**に企画書を見せる。(Trình bản kế hoạch cho trưởng phòng.) | Công việc
+給料 | きゅうりょう · kyūryō | tiền lương | (ex.) 今月の**給料**が振り込まれた。(Tiền lương tháng này đã được chuyển khoản.) | Công việc
+残業 | ざんぎょう · zangyō | làm thêm giờ, tăng ca | (ex.) 今日は少し**残業**します。(Hôm nay tôi sẽ tăng ca một chút.) | Công việc
+出張 | しゅっちょう · shutchō | đi công tác | (ex.) 来月から大阪へ**出張**する。(Từ tháng sau sẽ đi công tác Osaka.) | Công việc
+面接 | めんせつ · mensetsu | phỏng vấn | (ex.) 明日は大事な**面接**がある。(Ngày mai có buổi phỏng vấn quan trọng.) | Công việc
+履歴書 | りれきしょ · rirekisho | sơ yếu lý lịch, CV | (ex.) **履歴書**をメールで送る。(Gửi CV qua email.) | Công việc
+合格 | ごうかく · gōkaku | đỗ, trúng tuyển | (ex.) 日本語試験に**合格**した。(Đã đỗ kỳ thi tiếng Nhật.) | Học thuật
+集中 | しゅうちゅう · shūchū | tập trung | (ex.) 勉強に**集中**する。(Tập trung vào việc học.) | Học thuật
+緊張 | きんちょう · kinchō | căng thẳng, hồi hộp | (ex.) 発表の前はとても**緊張**する。(Trước buổi thuyết trình rất hồi hộp.) | Giao tiếp
+失敗 | しっぱい · shippai | thất bại, sai sót | (ex.) **失敗**から多くを学ぶ。(Học được nhiều điều từ thất bại.) | Cơ bản
+原因 | げんいん · gen'in | nguyên nhân | (ex.) エラーの**原因**を調べる。(Tìm hiểu nguyên nhân của lỗi.) | Công việc
+結果 | けっか · kekka | kết quả | (ex.) テストの**結果**が発表された。(Kết quả bài kiểm tra đã được công bố.) | Học thuật
+方法 | ほうほう · hōhō | phương pháp, cách thức | (ex.) 効率的な勉強**方法**を探す。(Tìm phương pháp học hiệu quả.) | Học thuật
+習慣 | しゅうかん · shūkan | thói quen | (ex.) 早起きの**習慣**をつける。(Tạo thói quen dậy sớm.) | Cơ bản
+意見 | いけん · iken | ý kiến | (ex.) 自分の**意見**をはっきり言う。(Nói rõ ý kiến của bản thân.) | Giao tiếp
+賛成 | さんせい · sansei | tán thành, đồng ý | (ex.) その計画に**賛成**です。(Tôi tán thành kế hoạch đó.) | Giao tiếp
+反対 | はんたい · hantai | phản đối, ngược lại | (ex.) 意見に**反対**する。(Phản đối ý kiến.) | Giao tiếp
+普通 | ふつう · futsū | bình thường, thông thường | (ex.) **普通**の電車で行く。(Đi bằng tàu thường.) | Cơ bản
+契約書 | けいやくしょ · keiyakusho | bản hợp đồng | (ex.) **契約書**にサインをする。(Ký tên vào bản hợp đồng.) | Công việc
+請求書 | せいきゅうしょ · seikyūsho | hóa đơn yêu cầu thanh toán | (ex.) 今月分の**請求書**を発行する。(Phát hành hóa đơn của tháng này.) | Công việc
+領収書 | りょうしゅうしょ · ryōshūsho | biên lai, hóa đơn thu tiền | (ex.) **領収書**をもらえますか。(Tôi có thể lấy biên lai không?) | Công việc
+振込 | ふりこみ · furikomi | chuyển khoản ngân hàng | (ex.) 銀行**振込**で支払う。(Thanh toán bằng chuyển khoản ngân hàng.) | Công việc
+手数料 | てすうりょう · tesūryō | phí giao dịch, hoa hồng | (ex.) 振込**手数料**は無料です。(Phí chuyển khoản được miễn phí.) | Công việc
+割引 | わりびき · waribiki | giảm giá, chiết khấu | (ex.) 学生は二十パーセント**割引**になる。(Học sinh được giảm giá 20%.) | Giao tiếp
+注文 | ちゅうもん · chūmon | đặt hàng | (ex.) ネットで商品を**注文**する。(Đặt mua sản phẩm trên mạng.) | Công việc
+配達 | はいたつ · haitatsu | giao hàng, phát hàng | (ex.) 明日午前中に**配達**されます。(Sẽ được giao hàng vào sáng mai.) | Công việc
+返品 | へんぴん · henpin | trả lại hàng | (ex.) 不良品は**返品**できます。(Hàng lỗi có thể trả lại được.) | Công việc
+交換 | こうかん · kōkan | đổi trả, trao đổi | (ex.) 新しいサイズと**交換**する。(Đổi sang kích cỡ mới.) | Công việc
+規則 | きそく · kisoku | quy tắc, nội quy | (ex.) 会社の**規則**を守る。(Tuân thủ nội quy công ty.) | Công việc
+法律 | ほうりつ · hōritsu | pháp luật | (ex.) **法律**に従って運営する。(Vận hành tuân theo pháp luật.) | Học thuật
+技術 | ぎじゅつ · gijutsu | kỹ thuật, công nghệ | (ex.) 新しい**技術**を身につける。(Nắm vững công nghệ mới.) | Học thuật
+開発 | かいはつ · kaihatsu | phát triển (phần mềm/sản phẩm) | (ex.) モバイルアプリを**開発**する。(Phát triển ứng dụng di động.) | Công việc
+設計 | せっけい · sekkei | thiết kế | (ex.) データベースを**設計**する。(Thiết kế cơ sở dữ liệu.) | Công việc
+協力 | きょうりょく · kyōryoku | hợp tác | (ex.) チーム全員で**協力**する。(Toàn bộ nhóm cùng hợp tác.) | Công việc
+情報 | じょうほう · jōhō | thông tin | (ex.) 最新の**情報**を確認する。(Kiểm tra thông tin mới nhất.) | Công việc
+通信 | つうしん · tsūshin | viễn thông, truyền thông | (ex.) **通信**環境が安定している。(Môi trường kết nối mạng ổn định.) | Công việc
+環境 | かんきょう · kankyō | môi trường | (ex.) 働きやすい**環境**を作る。(Tạo môi trường dễ làm việc.) | Cơ bản
+満足 | まんぞく · manzoku | hài lòng, thỏa mãn | (ex.) サービスにとても**満足**している。(Rất hài lòng với dịch vụ.) | Giao tiếp
+案内 | あんない · annai | hướng dẫn, chỉ dẫn | (ex.) 会議室までお客様を**案内**する。(Hướng dẫn khách hàng tới phòng họp.) | Công việc
+紹介 | しょうかい · shōkai | giới thiệu | (ex.) 新しいスタッフをチームに**紹介**する。(Giới thiệu nhân viên mới với cả nhóm.) | Giao tiếp
+招待 | しょうたい · shōtai | mời (tiệc, sự kiện) | (ex.) 新築祝いに同僚を**招待**する。(Mời đồng nghiệp tới dự tiệc tân gia.) | Giao tiếp
+応援 | おうえん · ōen | cổ vũ, ủng hộ | (ex.) 新しい挑戦を心から**応援**しています。(Chân thành ủng hộ thử thách mới của bạn.) | Giao tiếp
+感謝 | かんしゃ · kansha | cảm tạ, biết ơn | (ex.) ご協力に深く**感謝**いたします。(Xin chân thành cảm ơn sự hợp tác của quý vị.) | Giao tiếp
+謝罪 | しゃざい · shazai | xin lỗi, tạ lỗi | (ex.) 遅延について顧客に**謝罪**する。(Xin lỗi khách hàng về sự chậm trễ.) | Công việc
+許可 | きょか · kyoka | cho phép, giấy phép | (ex.) 管理者の**許可**を得て操作する。(Thao tác sau khi nhận được sự cho phép của quản lý.) | Công việc
+禁止 | きんし · kinshi | nghiêm cấm | (ex.) 無断コピーは**禁止**されています。(Nghiêm cấm sao chép trái phép.) | Công việc
+注意 | ちゅうい · chūi | chú ý, lưu ý | (ex.) 入力ミスに**注意**してください。(Vui lòng chú ý tránh lỗi nhập liệu.) | Cơ bản
+警告 | けいこく · keikoku | cảnh báo | (ex.) 期限切れの前に**警告**通知を送る。(Gửi thông báo cảnh báo trước khi quá hạn.) | Công việc
+故障 | こしょう · koshō | hỏng hóc, trục trặc | (ex.) 端末が**故障**したら修理に出す。(Nếu thiết bị hỏng hóc thì mang đi sửa.) | Công việc
+修理 | しゅうり · shūri | sửa chữa | (ex.) 画面の**修理**は一日で終わる。(Việc sửa chữa màn hình hoàn tất trong một ngày.) | Công việc
+保存 | ほぞん · hozon | lưu trữ, bảo quản | (ex.) データをローカルに**保存**する。(Lưu trữ dữ liệu tại máy cục bộ.) | Công việc
+削除 | さくじょ · sakujo | xóa bỏ | (ex.) 不要な単語をリストから**削除**する。(Xóa từ không cần thiết khỏi danh sách.) | Công việc
+更新 | こうしん · kōshin | cập nhật, gia hạn | (ex.) 最新の単語パックに**更新**する。(Cập nhật lên gói từ vựng mới nhất.) | Công việc
+登録 | とうろく · tōroku | đăng ký | (ex.) 新規アカウントを**登録**する。(Đăng ký tài khoản mới.) | Công việc
+設定 | せってい · settei | cài đặt, thiết lập | (ex.) 通知の時間を自由に**設定**する。(Tự do cài đặt thời gian thông báo.) | Công việc
+選択 | せんたく · sentaku | lựa chọn | (ex.) 自分のレベルを**選択**してください。(Vui lòng lựa chọn trình độ của bạn.) | Cơ bản
+比較 | ひかく · hikaku | so sánh | (ex.) 二つのプランを**比較**して選ぶ。(So sánh hai gói dịch vụ rồi lựa chọn.) | Học thuật
+評価 | ひょうか · hyōka | đánh giá | (ex.) 学習の成果を定期的に**評価**する。(Đánh giá định kỳ kết quả học tập.) | Học thuật
+受付 | うけつけ · uketsuke | quầy lễ tân, tiếp nhận | (ex.) 一階の**受付**で名前を言う。(Báo tên ở quầy lễ tân tầng 1.) | Công việc
+申込 | もうしこみ · mōshikomi | đăng ký, nộp đơn | (ex.) オンラインで**申込**をする。(Làm đăng ký trực tuyến.) | Công việc
+手続き | てつづき · tetsuzuki | thủ tục | (ex.) 銀行の**手続き**はすぐに終わった。(Thủ tục ngân hàng đã xong ngay.) | Công việc
+書類 | しょるい · shorui | tài liệu, giấy tờ | (ex.) 必要な**書類**を提出する。(Nộp các giấy tờ cần thiết.) | Công việc
+提出 | ていしゅつ · teishutsu | nộp, đệ trình | (ex.) レポートを期限までに**提出**する。(Nộp báo cáo trước thời hạn.) | Công việc
+期限 | きげん · kigen | thời hạn, hạn chót | (ex.) 支払いの**期限**を守る。(Giữ đúng thời hạn thanh toán.) | Công việc
+延長 | えんちょう · enchō | gia hạn, kéo dài | (ex.) 契約期間を一年**延長**する。(Gia hạn thời hạn hợp đồng thêm 1 năm.) | Công việc
+解約 | かいやく · kaiyaku | hủy hợp đồng | (ex.) 不要なサービスを**解約**する。(Hủy dịch vụ không cần thiết.) | Công việc
+保証書 | ほしょうしょ · hoshōsho | phiếu bảo hành | (ex.) **保証書**を大切に保管する。(Bảo quản cẩn thận phiếu bảo hành.) | Công việc
+在庫 | ざいこ · zaiko | hàng tồn kho | (ex.) 商品の**在庫**を確認する。(Kiểm tra lượng hàng tồn kho của sản phẩm.) | Công việc
+発送 | はっそう · hassō | gửi hàng, xuất kho | (ex.) 注文の品を本日**発送**しました。(Đã xuất kho gửi món hàng đặt hôm nay.) | Công việc
+到着 | とうちゃく · tōchaku | đến nơi | (ex.) 荷物が無事に**到着**した。(Hành lý đã đến nơi an toàn.) | Giao tiếp
+接続 | せつぞく · setsuzoku | kết nối | (ex.) サーバーに正常に**接続**された。(Đã kết nối bình thường tới máy chủ.) | Công việc
+解除 | かいじょ · kaijo | gỡ bỏ, mở khóa | (ex.) 画面ロックを**解除**する。(Mở khóa màn hình.) | Công việc
+制限 | せいげん · seigen | giới hạn, hạn chế | (ex.) アクセス**制限**をかける。(Áp dụng giới hạn truy cập.) | Công việc
+検索 | けんさく · kensaku | tìm kiếm, tra cứu | (ex.) キーワードで単語を**検索**する。(Tìm kiếm từ vựng bằng từ khóa.) | Công việc
+表示 | ひょうじ · hyōji | hiển thị | (ex.) ロック画面に単語を**表示**する。(Hiển thị từ vựng trên màn hình khóa.) | Công việc
+共有 | きょうゆう · kyōyū` | chia sẻ | (ex.) チームで情報を**共有**する。(Chia sẻ thông tin trong cả nhóm.) | Công việc
+記録 | きろく · kiroku | ghi chép, lưu vết | (ex.) 毎日の学習時間を**記録**する。(Ghi chép thời gian học mỗi ngày.) | Học thuật
+自動 | じどう · jidō | tự động | (ex.) 通知が**自動**で送信される。(Thông báo được gửi đi tự động.) | Công việc
+支店 | してん · shiten | chi nhánh | (ex.) 来月ハノイに新しい**支店**を開く。(Tháng tới mở chi nhánh mới tại Hà Nội.) | Công việc
+本社 | ほんしゃ · honsha | trụ sở chính | (ex.) 東京の**本社**から連絡が来た。(Có liên lạc gửi tới từ trụ sở chính ở Tokyo.) | Công việc
+営業 | えいぎょう · eigyō | kinh doanh, bán hàng | (ex.) **営業**部で顧客対応を担当する。(Phụ trách chăm sóc khách hàng ở phòng kinh doanh.) | Công việc
+経理 | けいり · keiri | kế toán | (ex.) **経理**担当者が毎日の入金をチェックする。(Nhân viên kế toán kiểm tra tiền vào hàng ngày.) | Công việc
+総務 | そうむ · sōmu | hành chính tổng hợp | (ex.) **総務**部に備品の発注をお願いする。(Nhờ phòng hành chính đặt mua văn phòng phẩm.) | Công việc
+人事 | じんじ · jinji | nhân sự | (ex.) **人事**異動のお知らせが発表された。(Thông báo điều chuyển nhân sự đã được công bố.) | Công việc
+採用 | さいよう · saiyō | tuyển dụng | (ex.) 優秀なエンジニアを積極的に**採用**する。(Tích cực tuyển dụng kỹ sư giỏi.) | Công việc
+研修 | けんしゅう · kenshū | đào tạo, tập huấn | (ex.) 新入社員の**研修**が一週間続く。(Khóa đào tạo nhân viên mới kéo dài một tuần.) | Công việc
+昇進 | しょうしん · shōshin | thăng chức | (ex.) 努力が認められて課長に**昇進**した。(Nỗ lực được ghi nhận nên đã thăng chức trưởng nhóm.) | Công việc
+退職 | たいしょく · taishoku | nghỉ việc, thôi việc | (ex.) 一身上の都合で来月**退職**する。(Tháng tới xin nghỉ việc vì lý do cá nhân.) | Công việc
+休暇 | きゅうか · kyūka | kỳ nghỉ phép | (ex.) 有給**休暇**を取って旅行に行く。(Xin nghỉ phép có lương để đi du lịch.) | Công việc
+遅刻 | ちこく · chikoku | đi muộn | (ex.) 電車が遅れて会社に**遅刻**した。(Tàu đến trễ nên đã đi làm muộn.) | Công việc
+早退 | そうたい · sōtai | về sớm | (ex.) 体調が悪いため午後は**早退**する。(Vì sức khỏe không tốt nên buổi chiều xin về sớm.) | Công việc
+欠席 | けっせき · kesseki | vắng mặt | (ex.) 急用で今日の会議を**欠席**する。(Vắng mặt cuộc họp hôm nay vì có việc gấp.) | Công việc
+出席 | しゅっせき · shusseki | tham dự, có mặt | (ex.) 全員がオンライン会議に**出席**した。(Toàn bộ mọi người đều có mặt trong cuộc họp trực tuyến.) | Công việc
+議事録 | ぎじろく · gijiroku | biên bản cuộc họp | (ex.) 会議のあとすぐに**議事録**を共有する。(Chia sẻ ngay biên bản cuộc họp sau khi kết thúc.) | Công việc
+見積書 | みつもりしょ · mitsumorisho | bảng báo giá | (ex.) クライアントに**見積書**を送付する。(Gửi bảng báo giá cho khách hàng.) | Công việc
+納品書 | のうひんしょ · nōhinsho | phiếu giao hàng | (ex.) 商品と一緒に**納品書**を同封する。(Đóng gói kèm phiếu giao hàng cùng sản phẩm.) | Công việc
+振替 | ふりかえ · furikae | chuyển khoản nội bộ / trích nợ | (ex.) 口座**振替**で自動的に引き落とされる。(Tự động trích nợ qua chuyển khoản tài khoản.) | Công việc
+口座 | こうざ · kōza | tài khoản ngân hàng | (ex.) 法人**口座**の残高をリアルタイムで監視する。(Giám sát số dư tài khoản doanh nghiệp theo thời gian thực.) | Công việc

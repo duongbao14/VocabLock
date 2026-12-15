@@ -23,3 +23,103 @@
 贡献 | gòngxiàn | cống hiến, đóng góp | (ex.) 为团队做出重要**贡献**。(Đóng góp quan trọng cho đội ngũ.) | Công việc
 掌握 | zhǎngwò | nắm vững | (ex.) 熟练**掌握**多种外语。(Nắm vững thành thạo nhiều ngoại ngữ.) | Học thuật
 突破 | tūpò | đột phá | (ex.) 在技术领域取得重大**突破**。(Đạt được đột phá lớn trong lĩnh vực công nghệ.) | Học thuật
+资产 | zīchǎn | tài sản | (ex.) 合理配置个人**资产**。(Phân bổ hợp lý tài sản cá nhân.) | Công việc
+负债 | fùzhài | nợ phải trả, khoản nợ | (ex.) 有效降低企业**负债**率。(Giảm hiệu quả tỷ lệ nợ của doanh nghiệp.) | Công việc
+抵押 | dǐyā | thế chấp | (ex.) 支持多种形式的安全**抵押**。(Hỗ trợ nhiều hình thức thế chấp an toàn.) | Công việc
+贷款 | dàikuǎn | khoản vay, cho vay | (ex.) 在线提交**贷款**申请资料。(Nộp hồ sơ đăng ký vay trực tuyến.) | Công việc
+审核 | shěnhé | xét duyệt, thẩm định | (ex.) 后台自动完成信息**审核**。(Hệ thống hậu đài tự động hoàn tất thẩm định thông tin.) | Công việc
+逾期 | yúqī | quá hạn | (ex.) 提醒用户避免账单**逾期**。(Nhắc nhở người dùng tránh để hóa đơn quá hạn.) | Công việc
+还款 | huánkuǎn | trả nợ, thanh toán | (ex.) 支持随时提前**还款**。(Hỗ trợ thanh toán trước hạn bất cứ lúc nào.) | Công việc
+手续费 | shǒuxùfèi | phí thủ tục, phí dịch vụ | (ex.) 透明展示所有**手续费**明细。(Hiển thị minh bạch toàn bộ chi tiết phí dịch vụ.) | Công việc
+透明度 | tòumíngdù | tính minh bạch | (ex.) 提高财务数据的**透明度**。(Nâng cao tính minh bạch của dữ liệu tài chính.) | Học thuật
+规定 | guīdìng | quy định | (ex.) 严格遵守平台服务**规定**。(Tuân thủ nghiêm ngặt quy định dịch vụ của nền tảng.) | Công việc
+遵守 | zūnshǒu | tuân thủ | (ex.) 每个人都应当**遵守**规则。(Mỗi người đều nên tuân thủ quy tắc.) | Học thuật
+违反 | wéifǎn | vi phạm | (ex.) 严禁任何**违反**协议的行为。(Nghiêm cấm mọi hành vi vi phạm thỏa thuận.) | Công việc
+义务 | yìwù | nghĩa vụ | (ex.) 履行合同规定的**义务**。(Thực hiện nghĩa vụ quy định trong hợp đồng.) | Học thuật
+权利 | quánlì | quyền lợi | (ex.) 依法保护用户的合法**权利**。(Bảo vệ quyền lợi hợp pháp của người dùng theo pháp luật.) | Học thuật
+妥协 | tuǒxié | thỏa hiệp | (ex.) 在安全底线上绝不**妥协**。(Tuyệt đối không thỏa hiệp về giới hạn an toàn.) | Học thuật
+冲突 | chōngtū | xung đột, mâu thuẫn | (ex.) 及时化解团队内部的**冲突**。(Hóa giải kịp thời mâu thuẫn nội bộ nhóm.) | Học thuật
+预防 | yùfáng | phòng ngừa | (ex.) 建立完善的风险**预防**机制。(Xây dựng cơ chế phòng ngừa rủi ro hoàn chỉnh.) | Công việc
+引进 | yǐnjìn | đưa vào, du nhập | (ex.) **引进**先进的自动化技术。(Đưa vào công nghệ tự động hóa tiên tiến.) | Công việc
+运营 | yùnyíng | vận hành, điều hành | (ex.) 团队高效**运营**多个业务模块。(Đội ngũ vận hành hiệu quả nhiều phân hệ nghiệp vụ.) | Công việc
+确立 | quèlì | xác lập, thiết lập | (ex.) **确立**长期稳健的发展方向。(Xác lập phương hướng phát triển ổn định lâu dài.) | Học thuật
+债权 | zhàiquán | quyền đòi nợ, trái quyền | (ex.) 依法保护合法**债权**。(Bảo vệ quyền đòi nợ hợp pháp theo pháp luật.) | Công việc
+债务 | zhàiwù | khoản nợ, nghĩa vụ nợ | (ex.) 按期清偿所有**债务**。(Thanh toán đúng hạn mọi khoản nợ.) | Công việc
+利率 | lìlǜ | lãi suất | (ex.) 公开透明地展示分期**利率**。(Hiển thị công khai minh bạch lãi suất trả góp.) | Công việc
+本金 | běnjīn | tiền gốc | (ex.) 每期按比例归还**本金**。(Mỗi kỳ hoàn trả tiền gốc theo tỷ lệ.) | Công việc
+信用 | xìnyòng | tín dụng, uy tín | (ex.) 良好的个人**信用**非常重要。(Uy tín cá nhân tốt vô cùng quan trọng.) | Công việc
+赔偿 | péicháng | bồi thường | (ex.) 违约方需承担相应**赔偿**。(Bên vi phạm hợp đồng phải chịu bồi thường tương ứng.) | Học thuật
+诉讼 | sùsòng | kiện tụng | (ex.) 尽量避免不必要的法律**诉讼**。(Cố gắng tránh kiện tụng pháp lý không cần thiết.) | Học thuật
+纠纷 | jiūfēn | tranh chấp | (ex.) 妥善处理商务合作**纠纷**。(Xử lý ổn thỏa tranh chấp hợp tác thương mại.) | Học thuật
+机密 | jīmì | cơ mật, bí mật | (ex.) 严防商业**机密**外泄。(Đề phòng nghiêm ngặt bí mật thương mại rò rỉ.) | Công việc
+泄露 | xièlòu | rò rỉ (thông tin) | (ex.) 加密存储防止密码**泄露**。(Lưu trữ mã hóa để ngăn rò rỉ mật khẩu.) | Công việc
+监管 | jiānguǎn | giám sát, quản lý | (ex.) 严格遵守金融**监管**要求。(Tuân thủ nghiêm ngặt yêu cầu giám sát tài chính.) | Học thuật
+放宽 | fàngkuān | nới lỏng | (ex.) 逐步**放宽**准入限制条件。(Từng bước nới lỏng điều kiện hạn chế gia nhập.) | Học thuật
+整合 | zhěnghé | tích hợp, hợp nhất | (ex.) **整合**多平台消息通知功能。(Tích hợp tính năng thông báo tin nhắn đa nền tảng.) | Công việc
+构建 | gòujiàn | xây dựng, kiến tạo | (ex.) **构建**高可用的自动化后台。(Xây dựng hệ thống hậu đài tự động hóa độ sẵn sàng cao.) | Công việc
+优化 | yōuhuà | tối ưu hóa | (ex.) 持续**优化**数据库查询速度。(Liên tục tối ưu hóa tốc độ truy vấn cơ sở dữ liệu.) | Công việc
+可行性 | kěxíngxìng | tính khả thi | (ex.) 深入调研新项目的**可行性**。(Nghiên cứu sâu tính khả thi của dự án mới.) | Học thuật
+前景 | qiánjǐng | triển vọng | (ex.) 人工智能行业**前景**广阔。(Ngành trí tuệ nhân tạo có triển vọng rộng mở.) | Học thuật
+需求 | xūqiú | nhu cầu | (ex.) 精准把握用户的核心**需求**。(Nắm bắt chuẩn xác nhu cầu cốt lõi của người dùng.) | Công việc
+供给 | gōngjǐ | nguồn cung, cung cấp | (ex.) 保持市场**供给**稳定充足。(Duy trì nguồn cung thị trường ổn định đầy đủ.) | Học thuật
+差距 | chājù | khoảng cách, chênh lệch | (ex.) 不断缩小与领先者的**差距**。(Không ngừng thu hẹp khoảng cách với người dẫn đầu.) | Học thuật
+洞察力 | dòngchálì | khả năng thấu hiểu sâu sắc | (ex.) 优秀的管理者具备敏锐的市场**洞察力**。(Nhà quản lý giỏi có khả năng thấu hiểu thị trường nhạy bén.) | Học thuật
+摸索 | mōsuǒ | tìm tòi, mày mò | (ex.) 经过反复**摸索**终于找到了最优方案。(Sau khi tìm tòi nhiều lần cuối cùng đã tìm ra phương án tối ưu.) | Học thuật
+打破 | dǎpò | phá vỡ | (ex.) 新的学习模式**打破**了传统背单词的枯燥。(Mô hình học mới phá vỡ sự nhàm chán của việc học từ truyền thống.) | Học thuật
+履行 | lǚxíng | thực hiện, thi hành (nghĩa vụ/hợp đồng) | (ex.) 双方均应严格**履行**合同约定的条款。(Hai bên đều phải thực hiện nghiêm túc các điều khoản hợp đồng.) | Công việc
+偏离 | piānlí | đi chệch hướng | (ex.) 确保项目进度没有**偏离**既定目标。(Đảm bảo tiến độ dự án không đi chệch khỏi mục tiêu đã định.) | Học thuật
+涵盖 | hángài | bao gồm, bao quát | (ex.) 词库**涵盖**了从初级到高级的全部核心词汇。(Kho từ bao quát toàn bộ từ vựng cốt lõi từ sơ cấp đến cao cấp.) | Học thuật
+提取 | tíqǔ | trích xuất, rút ra | (ex.) 自动**提取**未掌握的重点词汇进行强化。(Tự động trích xuất từ trọng tâm chưa nắm vững để củng cố.) | Công việc
+验证 | yànzhèng | kiểm chứng, xác thực | (ex.) 通过多维数据**验证**风控模型的准确性。(Xác thực độ chính xác của mô hình kiểm soát rủi ro qua dữ liệu đa chiều.) | Công việc
+核查 | héchá | rà soát, kiểm tra đối chiếu | (ex.) 财务人员每天定时**核查**银行流水记录。(Nhân viên tài chính rà soát sao kê ngân hàng định kỳ mỗi ngày.) | Công việc
+均衡 | jūnhéng | cân bằng, đồng đều | (ex.) 听说读写四项能力需要**均衡**发展。(Bốn kỹ năng nghe nói đọc viết cần phát triển cân bằng.) | Học thuật
+停滞 | tíngzhì | đình trệ, dậm chân tại chỗ | (ex.) 突破学习**停滞**期的关键在于高频复习。(Chìa khóa vượt qua giai đoạn chững lại là ôn tập tần suất cao.) | Học thuật
+飞跃 | fēiyuè | nhảy vọt, bước tiến vượt bậc | (ex.) 坚持半年后外语水平实现了质的**飞跃**。(Sau nửa năm kiên trì, trình độ ngoại ngữ đã có bước nhảy vọt về chất.) | Học thuật
+革新 | géxīn | đổi mới, cách tân | (ex.) 持续进行技术**革新**以保持行业领先。(Liên tục đổi mới công nghệ để giữ vị thế dẫn đầu ngành.) | Công việc
+继承 | jìchéng | kế thừa | (ex.) 新架构**继承**了轻量高效的核心优势。(Kiến trúc mới kế thừa ưu thế cốt lõi gọn nhẹ và hiệu quả.) | Học thuật
+维护 | wéihù | bảo vệ, duy trì, bảo trì | (ex.) 定期**维护**服务器以保障全天候稳定在线。(Bảo trì máy chủ định kỳ để đảm bảo hoạt động ổn định 24/7.) | Công việc
+排他 | páitā | độc quyền, loại trừ | (ex.) 打破**排他**壁垒实现多端数据互通。(Phá vỡ rào cản độc quyền để dữ liệu liên thông đa nền tảng.) | Học thuật
+全面 | quánmiàn | toàn diện | (ex.) 对业务流程进行**全面**梳理与升级。(Rà soát và nâng cấp toàn diện quy trình nghiệp vụ.) | Công việc
+显现 | xiǎnxiàn | lộ rõ, thể hiện rõ | (ex.) 长期积累的效果正在逐步**显现**出来。(Hiệu quả của quá trình tích lũy dài hạn đang dần thể hiện rõ.) | Học thuật
+根本 | gēnběn | căn bản, tận gốc | (ex.) 从**根本**上解决离线数据同步冲突问题。(Giải quyết tận gốc vấn đề xung đột đồng bộ dữ liệu ngoại tuyến.) | Học thuật
+务实 | wùshí | thiết thực, thực tế | (ex.) 采取**务实**高效的策略推进业务落地。(Áp dụng chiến lược thiết thực hiệu quả để triển khai nghiệp vụ.) | Công việc
+分期付款 | fēnqī fùkuǎn | thanh toán trả góp | (ex.) 越来越多的年轻人选择**分期付款**购物。(Ngày càng nhiều bạn trẻ chọn mua sắm trả góp.) | Công việc
+授信 | shòuxìn | cấp tín dụng | (ex.) 系统根据大数据自动评估**授信**额度。(Hệ thống tự động đánh giá hạn mức tín dụng dựa trên dữ liệu lớn.) | Công việc
+破产 | pòchǎn | phá sản | (ex.) 盲目扩张导致不少企业资金链断裂而**破产**。(Mở rộng mù quáng khiến nhiều doanh nghiệp đứt gãy dòng tiền và phá sản.) | Học thuật
+抵消 | dǐxiāo | bù trừ, triệt tiêu | (ex.) 自动化节省的成本足以**抵消**服务器开支。(Chi phí tiết kiệm nhờ tự động hóa đủ để bù trừ tiền thuê máy chủ.) | Học thuật
+催收 | cuīshōu | thu hồi công nợ | (ex.) 智能化提醒大幅降低了人工**催收**压力。(Nhắc nhở thông minh giảm đáng kể áp lực thu hồi công nợ thủ công.) | Công việc
+免除 | miǎnchú | miễn trừ | (ex.) 按时履约可以**免除**部分服务费用。(Thực hiện đúng hợp đồng có thể được miễn trừ một phần phí dịch vụ.) | Công việc
+签订 | qiāndìng | ký kết (hợp đồng) | (ex.) 双方正式**签订**了长期合作协议。(Hai bên đã chính thức ký kết thỏa thuận hợp tác dài hạn.) | Công việc
+违约 | wéiyuē | vi phạm hợp đồng, vỡ nợ | (ex.) 完善的风控体系能有效降低**违约**率。(Hệ thống kiểm soát rủi ro hoàn chỉnh giúp giảm hiệu quả tỷ lệ vỡ nợ.) | Công việc
+加密 | jiāmì | mã hóa | (ex.) 本地数据库采用高强度**加密**存储。(Cơ sở dữ liệu cục bộ áp dụng lưu trữ mã hóa cường độ cao.) | Công việc
+认证 | rènzhèng | xác thực | (ex.) 开启双重身份**认证**保障后台安全。(Bật xác thực danh tính hai lớp để bảo đảm an toàn hậu đài.) | Công việc
+冗余 | rǒngyú | dự phòng (hệ thống) | (ex.) 架构设计中保留了必要的服务器**冗余**。(Trong thiết kế kiến trúc có giữ lại phần dự phòng máy chủ cần thiết.) | Công việc
+漏洞 | lòudòng | lỗ hổng (bảo mật) | (ex.) 及时修复软件中的安全**漏洞**。(Kịp thời vá các lỗ hổng bảo mật trong phần mềm.) | Công việc
+完整性 | wánzhěngxìng | tính toàn vẹn | (ex.) 事务处理确保了账户数据的**完整性**。(Xử lý giao dịch bảo đảm tính toàn vẹn của dữ liệu tài khoản.) | Công việc
+高可用 | gāo kěyòng | độ sẵn sàng cao | (ex.) 部署**高可用**集群以应对高并发访问。(Triển khai cụm máy chủ độ sẵn sàng cao để ứng phó truy cập đồng thời lớn.) | Công việc
+延迟 | yánchí | độ trễ | (ex.) 本地查询几乎没有任何网络**延迟**。(Truy vấn cục bộ hầu như không có bất kỳ độ trễ mạng nào.) | Công việc
+带宽 | dàikuān | băng thông | (ex.) 轻量级数据包极大节省了网络**带宽**。(Gói dữ liệu gọn nhẹ tiết kiệm tối đa băng thông mạng.) | Công việc
+共识 | gòngshí | sự đồng thuận | (ex.) 团队成员就产品迭代方向达成了**共识**。(Các thành viên nhóm đã đạt được đồng thuận về hướng phát triển sản phẩm.) | Học thuật
+条款 | tiáokuǎn | điều khoản | (ex.) 协议中的每一项**条款**都清晰明了。(Từng điều khoản trong thỏa thuận đều rõ ràng minh bạch.) | Học thuật
+效力 | xiàolì | hiệu lực pháp lý | (ex.) 电子签名同样具备完整的法律**效力**。(Chữ ký điện tử cũng có đầy đủ hiệu lực pháp lý.) | Học thuật
+仲裁 | zhòngcái | trọng tài phân xử | (ex.) 任何争议均提交指定机构进行**仲裁**。(Mọi tranh chấp đều được đệ trình lên cơ quan chỉ định để phân xử trọng tài.) | Học thuật
+折旧 | zhéjiù | khấu hao | (ex.) 电子设备在使用过程中会产生一定**折旧**。(Thiết bị điện tử trong quá trình sử dụng sẽ phát sinh khấu hao.) | Công việc
+扣押 | kòuyā | tạm giữ, kê biên | (ex.) 依法**扣押**违约方的抵押物以保障权益。(Tạm giữ tài sản thế chấp của bên vi phạm theo pháp luật để bảo vệ quyền lợi.) | Học thuật
+抵押权 | dǐyāquán | quyền thế chấp | (ex.) 债权人对登记的担保资产享有优先**抵押权**。(Chủ nợ có quyền thế chấp ưu tiên đối với tài sản bảo đảm đã đăng ký.) | Học thuật
+连带责任 | liándài zérèn | trách nhiệm liên đới | (ex.) 担保人需在合同范围内承担**连带责任**。(Người bảo lãnh phải chịu trách nhiệm liên đới trong phạm vi hợp đồng.) | Công việc
+催告 | cuīgào | thông báo đôn đốc, nhắc nợ | (ex.) 系统自动向逾期用户发送电子**催告**函。(Hệ thống tự động gửi thư nhắc thanh toán điện tử cho người dùng quá hạn.) | Công việc
+宽限期 | kuānxiànqī | thời gian ân hạn | (ex.) 合同中通常设有三天的免息还款**宽限期**。(Trong hợp đồng thường có 3 ngày ân hạn thanh toán không tính lãi.) | Công việc
+冲抵 | chōngdǐ | bù trừ, khấu trừ | (ex.) 允许用账户余额直接**冲抵**本期应还金额。(Cho phép dùng số dư tài khoản khấu trừ trực tiếp vào số tiền phải trả kỳ này.) | Công việc
+清算 | qīngsuàn | thanh toán dứt điểm, thanh lý | (ex.) 每日凌晨自动完成所有渠道的资金**清算**。(Tự động hoàn tất thanh toán đối soát nguồn vốn mọi kênh vào rạng sáng mỗi ngày.) | Công việc
+审计 | shěnjì | kiểm toán | (ex.) 定期开展财务**审计**确保账目清晰准确。(Định kỳ triển khai kiểm toán tài chính đảm bảo sổ sách rõ ràng chính xác.) | Công việc
+内控 | nèikòng | kiểm soát nội bộ | (ex.) 健全的**内控**机制能有效防范操作风险。(Cơ chế kiểm soát nội bộ lành mạnh giúp phòng ngừa hiệu quả rủi ro vận hành.) | Công việc
+伪造 | wěizào | làm giả | (ex.) 严格识别并拦截任何**伪造**的身份证明。(Nhận diện nghiêm ngặt và chặn đứng mọi giấy tờ tùy thân giả mạo.) | Công việc
+隐瞒 | yǐnmán | che giấu, giấu giếm | (ex.) 申请时不得刻意**隐瞒**真实负债情况。(Khi đăng ký không được cố ý che giấu tình hình nợ thực tế.) | Học thuật
+查处 | cháchǔ | điều tra và xử lý | (ex.) 后台风控系统迅速**查处**了异常账号。(Hệ thống kiểm soát rủi ro hậu đài nhanh chóng điều tra xử lý tài khoản bất thường.) | Học thuật
+处分 | chǔfèn | xử lý, định đoạt, kỷ luật | (ex.) 任何员工无权私自**处分**公司托管资产。(Bất kỳ nhân viên nào cũng không có quyền tự ý định đoạt tài sản công ty quản lý.) | Học thuật
+制裁 | zhìcái | chế tài, trừng phạt | (ex.) 严格遵守国际合规标准避免触发**制裁**。(Tuân thủ nghiêm ngặt tiêu chuẩn tuân thủ quốc tế để tránh kích hoạt chế tài.) | Học thuật
+暂行 | zànxíng | tạm thời thi hành | (ex.) 新版管理规范作为**暂行**办法正式发布。(Quy định quản lý phiên bản mới chính thức ban hành dưới dạng biện pháp tạm thời.) | Học thuật
+永久 | yǒngjiǔ | vĩnh viễn, lâu dài | (ex.) 买断会员即可**永久**解锁全部高级词库。(Mua gói trọn đời là có thể mở khóa vĩnh viễn toàn bộ kho từ cao cấp.) | Cơ bản
+摘录 | zhāilù | trích lục, ghi chép lại | (ex.) **摘录**高频实用例句帮助在语境中记忆。(Trích lục các câu ví dụ thực tế tần suất cao giúp ghi nhớ theo ngữ cảnh.) | Học thuật
+跨越式 | kuàyuèshì | mang tính nhảy vọt | (ex.) 自动化工具助力团队实现**跨越式**增长。(Công cụ tự động hóa giúp đội ngũ đạt mức tăng trưởng nhảy vọt.) | Học thuật
+一致性 | yízhìxìng | tính nhất quán | (ex.) 事务锁机制保障了高并发下的数据**一致性**。(Cơ chế khóa giao dịch bảo đảm tính nhất quán dữ liệu khi truy cập đồng thời cao.) | Công việc

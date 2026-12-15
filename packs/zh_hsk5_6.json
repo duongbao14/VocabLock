@@ -173,5 +173,705 @@
     "meaning": "đột phá",
     "detail": "(ex.) 在技术领域取得重大**突破**。(Đạt được đột phá lớn trong lĩnh vực công nghệ.)",
     "category": "Học thuật"
+  },
+  {
+    "word": "资产",
+    "phonetic": "zīchǎn",
+    "meaning": "tài sản",
+    "detail": "(ex.) 合理配置个人**资产**。(Phân bổ hợp lý tài sản cá nhân.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "负债",
+    "phonetic": "fùzhài",
+    "meaning": "nợ phải trả, khoản nợ",
+    "detail": "(ex.) 有效降低企业**负债**率。(Giảm hiệu quả tỷ lệ nợ của doanh nghiệp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "抵押",
+    "phonetic": "dǐyā",
+    "meaning": "thế chấp",
+    "detail": "(ex.) 支持多种形式的安全**抵押**。(Hỗ trợ nhiều hình thức thế chấp an toàn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "贷款",
+    "phonetic": "dàikuǎn",
+    "meaning": "khoản vay, cho vay",
+    "detail": "(ex.) 在线提交**贷款**申请资料。(Nộp hồ sơ đăng ký vay trực tuyến.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "审核",
+    "phonetic": "shěnhé",
+    "meaning": "xét duyệt, thẩm định",
+    "detail": "(ex.) 后台自动完成信息**审核**。(Hệ thống hậu đài tự động hoàn tất thẩm định thông tin.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "逾期",
+    "phonetic": "yúqī",
+    "meaning": "quá hạn",
+    "detail": "(ex.) 提醒用户避免账单**逾期**。(Nhắc nhở người dùng tránh để hóa đơn quá hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "还款",
+    "phonetic": "huánkuǎn",
+    "meaning": "trả nợ, thanh toán",
+    "detail": "(ex.) 支持随时提前**还款**。(Hỗ trợ thanh toán trước hạn bất cứ lúc nào.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "手续费",
+    "phonetic": "shǒuxùfèi",
+    "meaning": "phí thủ tục, phí dịch vụ",
+    "detail": "(ex.) 透明展示所有**手续费**明细。(Hiển thị minh bạch toàn bộ chi tiết phí dịch vụ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "透明度",
+    "phonetic": "tòumíngdù",
+    "meaning": "tính minh bạch",
+    "detail": "(ex.) 提高财务数据的**透明度**。(Nâng cao tính minh bạch của dữ liệu tài chính.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "规定",
+    "phonetic": "guīdìng",
+    "meaning": "quy định",
+    "detail": "(ex.) 严格遵守平台服务**规定**。(Tuân thủ nghiêm ngặt quy định dịch vụ của nền tảng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "遵守",
+    "phonetic": "zūnshǒu",
+    "meaning": "tuân thủ",
+    "detail": "(ex.) 每个人都应当**遵守**规则。(Mỗi người đều nên tuân thủ quy tắc.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "违反",
+    "phonetic": "wéifǎn",
+    "meaning": "vi phạm",
+    "detail": "(ex.) 严禁任何**违反**协议的行为。(Nghiêm cấm mọi hành vi vi phạm thỏa thuận.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "义务",
+    "phonetic": "yìwù",
+    "meaning": "nghĩa vụ",
+    "detail": "(ex.) 履行合同规定的**义务**。(Thực hiện nghĩa vụ quy định trong hợp đồng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "权利",
+    "phonetic": "quánlì",
+    "meaning": "quyền lợi",
+    "detail": "(ex.) 依法保护用户的合法**权利**。(Bảo vệ quyền lợi hợp pháp của người dùng theo pháp luật.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "妥协",
+    "phonetic": "tuǒxié",
+    "meaning": "thỏa hiệp",
+    "detail": "(ex.) 在安全底线上绝不**妥协**。(Tuyệt đối không thỏa hiệp về giới hạn an toàn.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "冲突",
+    "phonetic": "chōngtū",
+    "meaning": "xung đột, mâu thuẫn",
+    "detail": "(ex.) 及时化解团队内部的**冲突**。(Hóa giải kịp thời mâu thuẫn nội bộ nhóm.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "预防",
+    "phonetic": "yùfáng",
+    "meaning": "phòng ngừa",
+    "detail": "(ex.) 建立完善的风险**预防**机制。(Xây dựng cơ chế phòng ngừa rủi ro hoàn chỉnh.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "引进",
+    "phonetic": "yǐnjìn",
+    "meaning": "đưa vào, du nhập",
+    "detail": "(ex.) **引进**先进的自动化技术。(Đưa vào công nghệ tự động hóa tiên tiến.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "运营",
+    "phonetic": "yùnyíng",
+    "meaning": "vận hành, điều hành",
+    "detail": "(ex.) 团队高效**运营**多个业务模块。(Đội ngũ vận hành hiệu quả nhiều phân hệ nghiệp vụ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "确立",
+    "phonetic": "quèlì",
+    "meaning": "xác lập, thiết lập",
+    "detail": "(ex.) **确立**长期稳健的发展方向。(Xác lập phương hướng phát triển ổn định lâu dài.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "债权",
+    "phonetic": "zhàiquán",
+    "meaning": "quyền đòi nợ, trái quyền",
+    "detail": "(ex.) 依法保护合法**债权**。(Bảo vệ quyền đòi nợ hợp pháp theo pháp luật.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "债务",
+    "phonetic": "zhàiwù",
+    "meaning": "khoản nợ, nghĩa vụ nợ",
+    "detail": "(ex.) 按期清偿所有**债务**。(Thanh toán đúng hạn mọi khoản nợ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "利率",
+    "phonetic": "lìlǜ",
+    "meaning": "lãi suất",
+    "detail": "(ex.) 公开透明地展示分期**利率**。(Hiển thị công khai minh bạch lãi suất trả góp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "本金",
+    "phonetic": "běnjīn",
+    "meaning": "tiền gốc",
+    "detail": "(ex.) 每期按比例归还**本金**。(Mỗi kỳ hoàn trả tiền gốc theo tỷ lệ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "信用",
+    "phonetic": "xìnyòng",
+    "meaning": "tín dụng, uy tín",
+    "detail": "(ex.) 良好的个人**信用**非常重要。(Uy tín cá nhân tốt vô cùng quan trọng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "赔偿",
+    "phonetic": "péicháng",
+    "meaning": "bồi thường",
+    "detail": "(ex.) 违约方需承担相应**赔偿**。(Bên vi phạm hợp đồng phải chịu bồi thường tương ứng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "诉讼",
+    "phonetic": "sùsòng",
+    "meaning": "kiện tụng",
+    "detail": "(ex.) 尽量避免不必要的法律**诉讼**。(Cố gắng tránh kiện tụng pháp lý không cần thiết.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "纠纷",
+    "phonetic": "jiūfēn",
+    "meaning": "tranh chấp",
+    "detail": "(ex.) 妥善处理商务合作**纠纷**。(Xử lý ổn thỏa tranh chấp hợp tác thương mại.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "机密",
+    "phonetic": "jīmì",
+    "meaning": "cơ mật, bí mật",
+    "detail": "(ex.) 严防商业**机密**外泄。(Đề phòng nghiêm ngặt bí mật thương mại rò rỉ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "泄露",
+    "phonetic": "xièlòu",
+    "meaning": "rò rỉ (thông tin)",
+    "detail": "(ex.) 加密存储防止密码**泄露**。(Lưu trữ mã hóa để ngăn rò rỉ mật khẩu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "监管",
+    "phonetic": "jiānguǎn",
+    "meaning": "giám sát, quản lý",
+    "detail": "(ex.) 严格遵守金融**监管**要求。(Tuân thủ nghiêm ngặt yêu cầu giám sát tài chính.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "放宽",
+    "phonetic": "fàngkuān",
+    "meaning": "nới lỏng",
+    "detail": "(ex.) 逐步**放宽**准入限制条件。(Từng bước nới lỏng điều kiện hạn chế gia nhập.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "整合",
+    "phonetic": "zhěnghé",
+    "meaning": "tích hợp, hợp nhất",
+    "detail": "(ex.) **整合**多平台消息通知功能。(Tích hợp tính năng thông báo tin nhắn đa nền tảng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "构建",
+    "phonetic": "gòujiàn",
+    "meaning": "xây dựng, kiến tạo",
+    "detail": "(ex.) **构建**高可用的自动化后台。(Xây dựng hệ thống hậu đài tự động hóa độ sẵn sàng cao.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "优化",
+    "phonetic": "yōuhuà",
+    "meaning": "tối ưu hóa",
+    "detail": "(ex.) 持续**优化**数据库查询速度。(Liên tục tối ưu hóa tốc độ truy vấn cơ sở dữ liệu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "可行性",
+    "phonetic": "kěxíngxìng",
+    "meaning": "tính khả thi",
+    "detail": "(ex.) 深入调研新项目的**可行性**。(Nghiên cứu sâu tính khả thi của dự án mới.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "前景",
+    "phonetic": "qiánjǐng",
+    "meaning": "triển vọng",
+    "detail": "(ex.) 人工智能行业**前景**广阔。(Ngành trí tuệ nhân tạo có triển vọng rộng mở.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "需求",
+    "phonetic": "xūqiú",
+    "meaning": "nhu cầu",
+    "detail": "(ex.) 精准把握用户的核心**需求**。(Nắm bắt chuẩn xác nhu cầu cốt lõi của người dùng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "供给",
+    "phonetic": "gōngjǐ",
+    "meaning": "nguồn cung, cung cấp",
+    "detail": "(ex.) 保持市场**供给**稳定充足。(Duy trì nguồn cung thị trường ổn định đầy đủ.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "差距",
+    "phonetic": "chājù",
+    "meaning": "khoảng cách, chênh lệch",
+    "detail": "(ex.) 不断缩小与领先者的**差距**。(Không ngừng thu hẹp khoảng cách với người dẫn đầu.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "洞察力",
+    "phonetic": "dòngchálì",
+    "meaning": "khả năng thấu hiểu sâu sắc",
+    "detail": "(ex.) 优秀的管理者具备敏锐的市场**洞察力**。(Nhà quản lý giỏi có khả năng thấu hiểu thị trường nhạy bén.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "摸索",
+    "phonetic": "mōsuǒ",
+    "meaning": "tìm tòi, mày mò",
+    "detail": "(ex.) 经过反复**摸索**终于找到了最优方案。(Sau khi tìm tòi nhiều lần cuối cùng đã tìm ra phương án tối ưu.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "打破",
+    "phonetic": "dǎpò",
+    "meaning": "phá vỡ",
+    "detail": "(ex.) 新的学习模式**打破**了传统背单词的枯燥。(Mô hình học mới phá vỡ sự nhàm chán của việc học từ truyền thống.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "履行",
+    "phonetic": "lǚxíng",
+    "meaning": "thực hiện, thi hành (nghĩa vụ/hợp đồng)",
+    "detail": "(ex.) 双方均应严格**履行**合同约定的条款。(Hai bên đều phải thực hiện nghiêm túc các điều khoản hợp đồng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "偏离",
+    "phonetic": "piānlí",
+    "meaning": "đi chệch hướng",
+    "detail": "(ex.) 确保项目进度没有**偏离**既定目标。(Đảm bảo tiến độ dự án không đi chệch khỏi mục tiêu đã định.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "涵盖",
+    "phonetic": "hángài",
+    "meaning": "bao gồm, bao quát",
+    "detail": "(ex.) 词库**涵盖**了从初级到高级的全部核心词汇。(Kho từ bao quát toàn bộ từ vựng cốt lõi từ sơ cấp đến cao cấp.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "提取",
+    "phonetic": "tíqǔ",
+    "meaning": "trích xuất, rút ra",
+    "detail": "(ex.) 自动**提取**未掌握的重点词汇进行强化。(Tự động trích xuất từ trọng tâm chưa nắm vững để củng cố.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "验证",
+    "phonetic": "yànzhèng",
+    "meaning": "kiểm chứng, xác thực",
+    "detail": "(ex.) 通过多维数据**验证**风控模型的准确性。(Xác thực độ chính xác của mô hình kiểm soát rủi ro qua dữ liệu đa chiều.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "核查",
+    "phonetic": "héchá",
+    "meaning": "rà soát, kiểm tra đối chiếu",
+    "detail": "(ex.) 财务人员每天定时**核查**银行流水记录。(Nhân viên tài chính rà soát sao kê ngân hàng định kỳ mỗi ngày.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "均衡",
+    "phonetic": "jūnhéng",
+    "meaning": "cân bằng, đồng đều",
+    "detail": "(ex.) 听说读写四项能力需要**均衡**发展。(Bốn kỹ năng nghe nói đọc viết cần phát triển cân bằng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "停滞",
+    "phonetic": "tíngzhì",
+    "meaning": "đình trệ, dậm chân tại chỗ",
+    "detail": "(ex.) 突破学习**停滞**期的关键在于高频复习。(Chìa khóa vượt qua giai đoạn chững lại là ôn tập tần suất cao.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "飞跃",
+    "phonetic": "fēiyuè",
+    "meaning": "nhảy vọt, bước tiến vượt bậc",
+    "detail": "(ex.) 坚持半年后外语水平实现了质的**飞跃**。(Sau nửa năm kiên trì, trình độ ngoại ngữ đã có bước nhảy vọt về chất.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "革新",
+    "phonetic": "géxīn",
+    "meaning": "đổi mới, cách tân",
+    "detail": "(ex.) 持续进行技术**革新**以保持行业领先。(Liên tục đổi mới công nghệ để giữ vị thế dẫn đầu ngành.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "继承",
+    "phonetic": "jìchéng",
+    "meaning": "kế thừa",
+    "detail": "(ex.) 新架构**继承**了轻量高效的核心优势。(Kiến trúc mới kế thừa ưu thế cốt lõi gọn nhẹ và hiệu quả.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "维护",
+    "phonetic": "wéihù",
+    "meaning": "bảo vệ, duy trì, bảo trì",
+    "detail": "(ex.) 定期**维护**服务器以保障全天候稳定在线。(Bảo trì máy chủ định kỳ để đảm bảo hoạt động ổn định 24/7.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "排他",
+    "phonetic": "páitā",
+    "meaning": "độc quyền, loại trừ",
+    "detail": "(ex.) 打破**排他**壁垒实现多端数据互通。(Phá vỡ rào cản độc quyền để dữ liệu liên thông đa nền tảng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "全面",
+    "phonetic": "quánmiàn",
+    "meaning": "toàn diện",
+    "detail": "(ex.) 对业务流程进行**全面**梳理与升级。(Rà soát và nâng cấp toàn diện quy trình nghiệp vụ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "显现",
+    "phonetic": "xiǎnxiàn",
+    "meaning": "lộ rõ, thể hiện rõ",
+    "detail": "(ex.) 长期积累的效果正在逐步**显现**出来。(Hiệu quả của quá trình tích lũy dài hạn đang dần thể hiện rõ.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "根本",
+    "phonetic": "gēnběn",
+    "meaning": "căn bản, tận gốc",
+    "detail": "(ex.) 从**根本**上解决离线数据同步冲突问题。(Giải quyết tận gốc vấn đề xung đột đồng bộ dữ liệu ngoại tuyến.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "务实",
+    "phonetic": "wùshí",
+    "meaning": "thiết thực, thực tế",
+    "detail": "(ex.) 采取**务实**高效的策略推进业务落地。(Áp dụng chiến lược thiết thực hiệu quả để triển khai nghiệp vụ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "分期付款",
+    "phonetic": "fēnqī fùkuǎn",
+    "meaning": "thanh toán trả góp",
+    "detail": "(ex.) 越来越多的年轻人选择**分期付款**购物。(Ngày càng nhiều bạn trẻ chọn mua sắm trả góp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "授信",
+    "phonetic": "shòuxìn",
+    "meaning": "cấp tín dụng",
+    "detail": "(ex.) 系统根据大数据自动评估**授信**额度。(Hệ thống tự động đánh giá hạn mức tín dụng dựa trên dữ liệu lớn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "破产",
+    "phonetic": "pòchǎn",
+    "meaning": "phá sản",
+    "detail": "(ex.) 盲目扩张导致不少企业资金链断裂而**破产**。(Mở rộng mù quáng khiến nhiều doanh nghiệp đứt gãy dòng tiền và phá sản.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "抵消",
+    "phonetic": "dǐxiāo",
+    "meaning": "bù trừ, triệt tiêu",
+    "detail": "(ex.) 自动化节省的成本足以**抵消**服务器开支。(Chi phí tiết kiệm nhờ tự động hóa đủ để bù trừ tiền thuê máy chủ.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "催收",
+    "phonetic": "cuīshōu",
+    "meaning": "thu hồi công nợ",
+    "detail": "(ex.) 智能化提醒大幅降低了人工**催收**压力。(Nhắc nhở thông minh giảm đáng kể áp lực thu hồi công nợ thủ công.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "免除",
+    "phonetic": "miǎnchú",
+    "meaning": "miễn trừ",
+    "detail": "(ex.) 按时履约可以**免除**部分服务费用。(Thực hiện đúng hợp đồng có thể được miễn trừ một phần phí dịch vụ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "签订",
+    "phonetic": "qiāndìng",
+    "meaning": "ký kết (hợp đồng)",
+    "detail": "(ex.) 双方正式**签订**了长期合作协议。(Hai bên đã chính thức ký kết thỏa thuận hợp tác dài hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "违约",
+    "phonetic": "wéiyuē",
+    "meaning": "vi phạm hợp đồng, vỡ nợ",
+    "detail": "(ex.) 完善的风控体系能有效降低**违约**率。(Hệ thống kiểm soát rủi ro hoàn chỉnh giúp giảm hiệu quả tỷ lệ vỡ nợ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "加密",
+    "phonetic": "jiāmì",
+    "meaning": "mã hóa",
+    "detail": "(ex.) 本地数据库采用高强度**加密**存储。(Cơ sở dữ liệu cục bộ áp dụng lưu trữ mã hóa cường độ cao.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "认证",
+    "phonetic": "rènzhèng",
+    "meaning": "xác thực",
+    "detail": "(ex.) 开启双重身份**认证**保障后台安全。(Bật xác thực danh tính hai lớp để bảo đảm an toàn hậu đài.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "冗余",
+    "phonetic": "rǒngyú",
+    "meaning": "dự phòng (hệ thống)",
+    "detail": "(ex.) 架构设计中保留了必要的服务器**冗余**。(Trong thiết kế kiến trúc có giữ lại phần dự phòng máy chủ cần thiết.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "漏洞",
+    "phonetic": "lòudòng",
+    "meaning": "lỗ hổng (bảo mật)",
+    "detail": "(ex.) 及时修复软件中的安全**漏洞**。(Kịp thời vá các lỗ hổng bảo mật trong phần mềm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "完整性",
+    "phonetic": "wánzhěngxìng",
+    "meaning": "tính toàn vẹn",
+    "detail": "(ex.) 事务处理确保了账户数据的**完整性**。(Xử lý giao dịch bảo đảm tính toàn vẹn của dữ liệu tài khoản.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "高可用",
+    "phonetic": "gāo kěyòng",
+    "meaning": "độ sẵn sàng cao",
+    "detail": "(ex.) 部署**高可用**集群以应对高并发访问。(Triển khai cụm máy chủ độ sẵn sàng cao để ứng phó truy cập đồng thời lớn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "延迟",
+    "phonetic": "yánchí",
+    "meaning": "độ trễ",
+    "detail": "(ex.) 本地查询几乎没有任何网络**延迟**。(Truy vấn cục bộ hầu như không có bất kỳ độ trễ mạng nào.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "带宽",
+    "phonetic": "dàikuān",
+    "meaning": "băng thông",
+    "detail": "(ex.) 轻量级数据包极大节省了网络**带宽**。(Gói dữ liệu gọn nhẹ tiết kiệm tối đa băng thông mạng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "共识",
+    "phonetic": "gòngshí",
+    "meaning": "sự đồng thuận",
+    "detail": "(ex.) 团队成员就产品迭代方向达成了**共识**。(Các thành viên nhóm đã đạt được đồng thuận về hướng phát triển sản phẩm.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "条款",
+    "phonetic": "tiáokuǎn",
+    "meaning": "điều khoản",
+    "detail": "(ex.) 协议中的每一项**条款**都清晰明了。(Từng điều khoản trong thỏa thuận đều rõ ràng minh bạch.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "效力",
+    "phonetic": "xiàolì",
+    "meaning": "hiệu lực pháp lý",
+    "detail": "(ex.) 电子签名同样具备完整的法律**效力**。(Chữ ký điện tử cũng có đầy đủ hiệu lực pháp lý.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "仲裁",
+    "phonetic": "zhòngcái",
+    "meaning": "trọng tài phân xử",
+    "detail": "(ex.) 任何争议均提交指定机构进行**仲裁**。(Mọi tranh chấp đều được đệ trình lên cơ quan chỉ định để phân xử trọng tài.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "折旧",
+    "phonetic": "zhéjiù",
+    "meaning": "khấu hao",
+    "detail": "(ex.) 电子设备在使用过程中会产生一定**折旧**。(Thiết bị điện tử trong quá trình sử dụng sẽ phát sinh khấu hao.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "扣押",
+    "phonetic": "kòuyā",
+    "meaning": "tạm giữ, kê biên",
+    "detail": "(ex.) 依法**扣押**违约方的抵押物以保障权益。(Tạm giữ tài sản thế chấp của bên vi phạm theo pháp luật để bảo vệ quyền lợi.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "抵押权",
+    "phonetic": "dǐyāquán",
+    "meaning": "quyền thế chấp",
+    "detail": "(ex.) 债权人对登记的担保资产享有优先**抵押权**。(Chủ nợ có quyền thế chấp ưu tiên đối với tài sản bảo đảm đã đăng ký.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "连带责任",
+    "phonetic": "liándài zérèn",
+    "meaning": "trách nhiệm liên đới",
+    "detail": "(ex.) 担保人需在合同范围内承担**连带责任**。(Người bảo lãnh phải chịu trách nhiệm liên đới trong phạm vi hợp đồng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "催告",
+    "phonetic": "cuīgào",
+    "meaning": "thông báo đôn đốc, nhắc nợ",
+    "detail": "(ex.) 系统自动向逾期用户发送电子**催告**函。(Hệ thống tự động gửi thư nhắc thanh toán điện tử cho người dùng quá hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "宽限期",
+    "phonetic": "kuānxiànqī",
+    "meaning": "thời gian ân hạn",
+    "detail": "(ex.) 合同中通常设有三天的免息还款**宽限期**。(Trong hợp đồng thường có 3 ngày ân hạn thanh toán không tính lãi.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "冲抵",
+    "phonetic": "chōngdǐ",
+    "meaning": "bù trừ, khấu trừ",
+    "detail": "(ex.) 允许用账户余额直接**冲抵**本期应还金额。(Cho phép dùng số dư tài khoản khấu trừ trực tiếp vào số tiền phải trả kỳ này.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "清算",
+    "phonetic": "qīngsuàn",
+    "meaning": "thanh toán dứt điểm, thanh lý",
+    "detail": "(ex.) 每日凌晨自动完成所有渠道的资金**清算**。(Tự động hoàn tất thanh toán đối soát nguồn vốn mọi kênh vào rạng sáng mỗi ngày.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "审计",
+    "phonetic": "shěnjì",
+    "meaning": "kiểm toán",
+    "detail": "(ex.) 定期开展财务**审计**确保账目清晰准确。(Định kỳ triển khai kiểm toán tài chính đảm bảo sổ sách rõ ràng chính xác.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "内控",
+    "phonetic": "nèikòng",
+    "meaning": "kiểm soát nội bộ",
+    "detail": "(ex.) 健全的**内控**机制能有效防范操作风险。(Cơ chế kiểm soát nội bộ lành mạnh giúp phòng ngừa hiệu quả rủi ro vận hành.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "伪造",
+    "phonetic": "wěizào",
+    "meaning": "làm giả",
+    "detail": "(ex.) 严格识别并拦截任何**伪造**的身份证明。(Nhận diện nghiêm ngặt và chặn đứng mọi giấy tờ tùy thân giả mạo.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "隐瞒",
+    "phonetic": "yǐnmán",
+    "meaning": "che giấu, giấu giếm",
+    "detail": "(ex.) 申请时不得刻意**隐瞒**真实负债情况。(Khi đăng ký không được cố ý che giấu tình hình nợ thực tế.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "查处",
+    "phonetic": "cháchǔ",
+    "meaning": "điều tra và xử lý",
+    "detail": "(ex.) 后台风控系统迅速**查处**了异常账号。(Hệ thống kiểm soát rủi ro hậu đài nhanh chóng điều tra xử lý tài khoản bất thường.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "处分",
+    "phonetic": "chǔfèn",
+    "meaning": "xử lý, định đoạt, kỷ luật",
+    "detail": "(ex.) 任何员工无权私自**处分**公司托管资产。(Bất kỳ nhân viên nào cũng không có quyền tự ý định đoạt tài sản công ty quản lý.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "制裁",
+    "phonetic": "zhìcái",
+    "meaning": "chế tài, trừng phạt",
+    "detail": "(ex.) 严格遵守国际合规标准避免触发**制裁**。(Tuân thủ nghiêm ngặt tiêu chuẩn tuân thủ quốc tế để tránh kích hoạt chế tài.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "暂行",
+    "phonetic": "zànxíng",
+    "meaning": "tạm thời thi hành",
+    "detail": "(ex.) 新版管理规范作为**暂行**办法正式发布。(Quy định quản lý phiên bản mới chính thức ban hành dưới dạng biện pháp tạm thời.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "永久",
+    "phonetic": "yǒngjiǔ",
+    "meaning": "vĩnh viễn, lâu dài",
+    "detail": "(ex.) 买断会员即可**永久**解锁全部高级词库。(Mua gói trọn đời là có thể mở khóa vĩnh viễn toàn bộ kho từ cao cấp.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "摘录",
+    "phonetic": "zhāilù",
+    "meaning": "trích lục, ghi chép lại",
+    "detail": "(ex.) **摘录**高频实用例句帮助在语境中记忆。(Trích lục các câu ví dụ thực tế tần suất cao giúp ghi nhớ theo ngữ cảnh.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "跨越式",
+    "phonetic": "kuàyuèshì",
+    "meaning": "mang tính nhảy vọt",
+    "detail": "(ex.) 自动化工具助力团队实现**跨越式**增长。(Công cụ tự động hóa giúp đội ngũ đạt mức tăng trưởng nhảy vọt.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "一致性",
+    "phonetic": "yízhìxìng",
+    "meaning": "tính nhất quán",
+    "detail": "(ex.) 事务锁机制保障了高并发下的数据**一致性**。(Cơ chế khóa giao dịch bảo đảm tính nhất quán dữ liệu khi truy cập đồng thời cao.)",
+    "category": "Công việc"
   }
 ]

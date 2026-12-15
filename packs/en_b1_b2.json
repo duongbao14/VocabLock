@@ -173,5 +173,705 @@
     "meaning": "có thể mở rộng quy mô",
     "detail": "(ex.) Cloud hosting makes the backend easily **scalable**.",
     "category": "Công việc"
+  },
+  {
+    "word": "acquire",
+    "phonetic": "/əˈkwaɪər/",
+    "meaning": "thâu tóm, đạt được",
+    "detail": "(ex.) The company plans to **acquire** a smaller startup.",
+    "category": "Công việc"
+  },
+  {
+    "word": "advocate",
+    "phonetic": "/ˈædvəkeɪt/",
+    "meaning": "ủng hộ, đề xướng",
+    "detail": "(ex.) Many engineers **advocate** automated testing.",
+    "category": "Công việc"
+  },
+  {
+    "word": "amend",
+    "phonetic": "/əˈmend/",
+    "meaning": "sửa đổi, bổ sung",
+    "detail": "(ex.) Both parties agreed to **amend** the contract terms.",
+    "category": "Công việc"
+  },
+  {
+    "word": "anticipate",
+    "phonetic": "/ænˈtɪsɪpeɪt/",
+    "meaning": "lường trước, dự đoán",
+    "detail": "(ex.) Good managers **anticipate** potential bottlenecks early.",
+    "category": "Công việc"
+  },
+  {
+    "word": "audit",
+    "phonetic": "/ˈɔːdɪt/",
+    "meaning": "kiểm toán, rà soát",
+    "detail": "(ex.) We conduct a financial **audit** every quarter.",
+    "category": "Công việc"
+  },
+  {
+    "word": "authorize",
+    "phonetic": "/ˈɔːθəraɪz/",
+    "meaning": "cấp quyền, phê chuẩn",
+    "detail": "(ex.) Only admins can **authorize** large bank transfers.",
+    "category": "Công việc"
+  },
+  {
+    "word": "capacity",
+    "phonetic": "/kəˈpæsəti/",
+    "meaning": "công suất, năng lực",
+    "detail": "(ex.) The new server doubled our storage **capacity**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "clarify",
+    "phonetic": "/ˈklærəfaɪ/",
+    "meaning": "làm rõ",
+    "detail": "(ex.) Could you **clarify** the payment schedule for clients?",
+    "category": "Công việc"
+  },
+  {
+    "word": "comply",
+    "phonetic": "/kəmˈplaɪ/",
+    "meaning": "tuân thủ",
+    "detail": "(ex.) All branches must **comply** with local regulations.",
+    "category": "Công việc"
+  },
+  {
+    "word": "compromise",
+    "phonetic": "/ˈkɑːmprəmaɪz/",
+    "meaning": "thỏa hiệp",
+    "detail": "(ex.) Both sides reached a fair **compromise** on pricing.",
+    "category": "Công việc"
+  },
+  {
+    "word": "consecutive",
+    "phonetic": "/kənˈsekjətɪv/",
+    "meaning": "liên tiếp",
+    "detail": "(ex.) She hit her study goal for thirty **consecutive** days.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "criteria",
+    "phonetic": "/kraɪˈtɪriə/",
+    "meaning": "tiêu chí",
+    "detail": "(ex.) Applicants must meet strict credit **criteria**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "deduct",
+    "phonetic": "/dɪˈdʌkt/",
+    "meaning": "khấu trừ",
+    "detail": "(ex.) The system will automatically **deduct** the service fee.",
+    "category": "Công việc"
+  },
+  {
+    "word": "disclose",
+    "phonetic": "/dɪsˈkloʊz/",
+    "meaning": "tiết lộ, công khai",
+    "detail": "(ex.) Never **disclose** your API keys in public repositories.",
+    "category": "Công việc"
+  },
+  {
+    "word": "endorse",
+    "phonetic": "/ɪnˈdɔːrs/",
+    "meaning": "chứng thực, tán thành",
+    "detail": "(ex.) Industry leaders **endorse** the new security standard.",
+    "category": "Công việc"
+  },
+  {
+    "word": "escalate",
+    "phonetic": "/ˈeskəleɪt/",
+    "meaning": "leo thang, chuyển lên cấp trên",
+    "detail": "(ex.) Please **escalate** urgent technical bugs immediately.",
+    "category": "Công việc"
+  },
+  {
+    "word": "flaw",
+    "phonetic": "/flɔː/",
+    "meaning": "thiếu sót, lỗ hổng",
+    "detail": "(ex.) Testers discovered a minor **flaw** in the login flow.",
+    "category": "Công việc"
+  },
+  {
+    "word": "forecast",
+    "phonetic": "/ˈfɔːrkæst/",
+    "meaning": "dự báo",
+    "detail": "(ex.) Our Q4 revenue **forecast** looks very promising.",
+    "category": "Công việc"
+  },
+  {
+    "word": "infringe",
+    "phonetic": "/ɪnˈfrɪndʒ/",
+    "meaning": "xâm phạm, vi phạm",
+    "detail": "(ex.) Copying proprietary code may **infringe** copyright laws.",
+    "category": "Công việc"
+  },
+  {
+    "word": "liability",
+    "phonetic": "/ˌlaɪəˈbɪləti/",
+    "meaning": "trách nhiệm pháp lý, nợ phải trả",
+    "detail": "(ex.) Limited **liability** protects personal founder assets.",
+    "category": "Công việc"
+  },
+  {
+    "word": "streamline",
+    "phonetic": "/ˈstriːmlaɪn/",
+    "meaning": "tinh gọn, tối ưu quy trình",
+    "detail": "(ex.) Automation helped **streamline** our approval flow.",
+    "category": "Công việc"
+  },
+  {
+    "word": "synchronize",
+    "phonetic": "/ˈsɪŋkrənaɪz/",
+    "meaning": "đồng bộ hóa",
+    "detail": "(ex.) The app will **synchronize** offline data with the cloud.",
+    "category": "Công việc"
+  },
+  {
+    "word": "threshold",
+    "phonetic": "/ˈθreʃhoʊld/",
+    "meaning": "ngưỡng, mức giới hạn",
+    "detail": "(ex.) Alerts trigger when CPU usage crosses the **threshold**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "bottleneck",
+    "phonetic": "/ˈbɑːtlnek/",
+    "meaning": "nút thắt cổ chai, điểm nghẽn",
+    "detail": "(ex.) Manual verification was our biggest **bottleneck**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "contingency",
+    "phonetic": "/kənˈtɪndʒənsi/",
+    "meaning": "phương án dự phòng",
+    "detail": "(ex.) Always keep a **contingency** budget for server spikes.",
+    "category": "Công việc"
+  },
+  {
+    "word": "expedite",
+    "phonetic": "/ˈekspədaɪt/",
+    "meaning": "xúc tiến, đẩy nhanh",
+    "detail": "(ex.) Digital signatures **expedite** contract approvals.",
+    "category": "Công việc"
+  },
+  {
+    "word": "feasibility",
+    "phonetic": "/ˌfiːzəˈbɪləti/",
+    "meaning": "tính khả thi",
+    "detail": "(ex.) We conducted a **feasibility** study before launching.",
+    "category": "Công việc"
+  },
+  {
+    "word": "integrate",
+    "phonetic": "/ˈɪntɪɡreɪt/",
+    "meaning": "tích hợp",
+    "detail": "(ex.) We need to **integrate** bank webhooks into our bot.",
+    "category": "Công việc"
+  },
+  {
+    "word": "mandate",
+    "phonetic": "/ˈmændeɪt/",
+    "meaning": "yêu cầu bắt buộc, chỉ thị",
+    "detail": "(ex.) New rules **mandate** two-factor authentication.",
+    "category": "Công việc"
+  },
+  {
+    "word": "optimize",
+    "phonetic": "/ˈɑːptɪmaɪz/",
+    "meaning": "tối ưu hóa",
+    "detail": "(ex.) Indexing tables will **optimize** SQLite query speed.",
+    "category": "Công việc"
+  },
+  {
+    "word": "overhaul",
+    "phonetic": "/ˈoʊvərhɔːl/",
+    "meaning": "đại tu, cải tổ toàn diện",
+    "detail": "(ex.) The engineering team decided to **overhaul** the UI.",
+    "category": "Công việc"
+  },
+  {
+    "word": "parameter",
+    "phonetic": "/pəˈræmɪtər/",
+    "meaning": "tham số, thông số",
+    "detail": "(ex.) Pass the user ID as a query **parameter**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "proficiency",
+    "phonetic": "/prəˈfɪʃnsi/",
+    "meaning": "sự thành thạo, trình độ",
+    "detail": "(ex.) Choose a study pack matching your **proficiency**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "protocol",
+    "phonetic": "/ˈproʊtəkɑːl/",
+    "meaning": "giao thức, quy trình chuẩn",
+    "detail": "(ex.) Follow the security **protocol** when handling keys.",
+    "category": "Công việc"
+  },
+  {
+    "word": "quota",
+    "phonetic": "/ˈkwoʊtə/",
+    "meaning": "hạn ngạch, chỉ tiêu",
+    "detail": "(ex.) Each sales agent has a monthly revenue **quota**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "reconcile",
+    "phonetic": "/ˈrekənsaɪl/",
+    "meaning": "đối soát, hòa giải",
+    "detail": "(ex.) Accountants **reconcile** bank transfers every evening.",
+    "category": "Công việc"
+  },
+  {
+    "word": "redundant",
+    "phonetic": "/rɪˈdʌndənt/",
+    "meaning": "dư thừa, dự phòng",
+    "detail": "(ex.) Remove **redundant** code to keep the bundle small.",
+    "category": "Công việc"
+  },
+  {
+    "word": "reimbursement",
+    "phonetic": "/ˌriːɪmˈbɜːrsmənt/",
+    "meaning": "khoản hoàn trả chi phí",
+    "detail": "(ex.) Submit your travel receipts for **reimbursement**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "retention",
+    "phonetic": "/rɪˈtenʃn/",
+    "meaning": "tỷ lệ giữ chân, sự ghi nhớ",
+    "detail": "(ex.) Spaced mini-games boost vocabulary **retention**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "verify",
+    "phonetic": "/ˈverɪfaɪ/",
+    "meaning": "xác minh, kiểm chứng",
+    "detail": "(ex.) Always **verify** IMEI numbers before financing devices.",
+    "category": "Công việc"
+  },
+  {
+    "word": "acknowledge",
+    "phonetic": "/əkˈnɑːlɪdʒ/",
+    "meaning": "thừa nhận, xác nhận đã nhận",
+    "detail": "(ex.) Please **acknowledge** receipt of the signed contract.",
+    "category": "Công việc"
+  },
+  {
+    "word": "aggregate",
+    "phonetic": "/ˈæɡrɪɡət/",
+    "meaning": "tổng hợp, gộp lại",
+    "detail": "(ex.) The dashboard displays **aggregate** daily collections.",
+    "category": "Công việc"
+  },
+  {
+    "word": "bandwidth",
+    "phonetic": "/ˈbændwɪθ/",
+    "meaning": "băng thông, khả năng xử lý",
+    "detail": "(ex.) Our team has enough **bandwidth** for two more sprints.",
+    "category": "Công việc"
+  },
+  {
+    "word": "calibrate",
+    "phonetic": "/ˈkælɪbreɪt/",
+    "meaning": "hiệu chỉnh, căn chỉnh",
+    "detail": "(ex.) **Calibrate** notification times to match your routine.",
+    "category": "Công việc"
+  },
+  {
+    "word": "clause",
+    "phonetic": "/klɔːz/",
+    "meaning": "điều khoản (trong hợp đồng)",
+    "detail": "(ex.) Read every **clause** carefully before signing agreements.",
+    "category": "Công việc"
+  },
+  {
+    "word": "constraint",
+    "phonetic": "/kənˈstreɪnt/",
+    "meaning": "sự hạn chế, ràng buộc",
+    "detail": "(ex.) Memory **constraint**s require lightweight local databases.",
+    "category": "Công việc"
+  },
+  {
+    "word": "correlate",
+    "phonetic": "/ˈkɔːrəleɪt/",
+    "meaning": "tương quan, liên hệ chặt",
+    "detail": "(ex.) Study streaks strongly **correlate** with exam scores.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "custody",
+    "phonetic": "/ˈkʌstədi/",
+    "meaning": "quyền quản lý, lưu giữ",
+    "detail": "(ex.) Secure **custody** of keys prevents unauthorized access.",
+    "category": "Công việc"
+  },
+  {
+    "word": "default",
+    "phonetic": "/dɪˈfɔːlt/",
+    "meaning": "vỡ nợ, không thanh toán / mặc định",
+    "detail": "(ex.) Early reminders help lower loan **default** rates.",
+    "category": "Công việc"
+  },
+  {
+    "word": "deployment",
+    "phonetic": "/dɪˈplɔɪmənt/",
+    "meaning": "sự triển khai (lên máy chủ)",
+    "detail": "(ex.) Automated **deployment** finishes in under three minutes.",
+    "category": "Công việc"
+  },
+  {
+    "word": "dividend",
+    "phonetic": "/ˈdɪvɪdend/",
+    "meaning": "cổ tức, lợi tức",
+    "detail": "(ex.) Consistent effort pays a huge **dividend** over time.",
+    "category": "Công việc"
+  },
+  {
+    "word": "enforce",
+    "phonetic": "/ɪnˈfɔːrs/",
+    "meaning": "thực thi, áp đặt",
+    "detail": "(ex.) Device policies **enforce** strict security restrictions.",
+    "category": "Công việc"
+  },
+  {
+    "word": "granular",
+    "phonetic": "/ˈɡrænjələr/",
+    "meaning": "chi tiết, chia nhỏ từng cấp",
+    "detail": "(ex.) **Granular** analytics track progress by each level.",
+    "category": "Công việc"
+  },
+  {
+    "word": "jurisdiction",
+    "phonetic": "/ˌdʒʊrɪsˈdɪkʃn/",
+    "meaning": "quyền tài phán, khu vực pháp lý",
+    "detail": "(ex.) Financial rules vary depending on local **jurisdiction**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "latency",
+    "phonetic": "/ˈleɪtnsi/",
+    "meaning": "độ trễ (mạng / phản hồi)",
+    "detail": "(ex.) Local SQLite queries run with near-zero **latency**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "outbound",
+    "phonetic": "/ˈaʊtbaʊnd/",
+    "meaning": "hướng ra ngoài, gọi đi",
+    "detail": "(ex.) Staff handle **outbound** calls from a shared CRM panel.",
+    "category": "Công việc"
+  },
+  {
+    "word": "provisioning",
+    "phonetic": "/prəˈvɪʒnɪŋ/",
+    "meaning": "cấp phát, thiết lập tài nguyên",
+    "detail": "(ex.) Server **provisioning** takes only a few clicks today.",
+    "category": "Công việc"
+  },
+  {
+    "word": "solvency",
+    "phonetic": "/ˈsɑːlvənsi/",
+    "meaning": "khả năng thanh toán nợ",
+    "detail": "(ex.) Cash reserves ensure long-term business **solvency**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "throttle",
+    "phonetic": "/ˈθrɑːtl/",
+    "meaning": "điều tiết, giới hạn lưu lượng",
+    "detail": "(ex.) Rate limits **throttle** excessive requests to the API.",
+    "category": "Công việc"
+  },
+  {
+    "word": "waiver",
+    "phonetic": "/ˈweɪvər/",
+    "meaning": "giấy miễn trừ, sự từ bỏ quyền",
+    "detail": "(ex.) Late fees were canceled under a one-time **waiver**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "amortize",
+    "phonetic": "/ˈæmərtaɪz/",
+    "meaning": "khấu hao, trả dần nợ gốc",
+    "detail": "(ex.) Installment plans **amortize** payments over twelve months.",
+    "category": "Công việc"
+  },
+  {
+    "word": "arbitration",
+    "phonetic": "/ˌɑːrbɪˈtreɪʃn/",
+    "meaning": "trọng tài phân xử",
+    "detail": "(ex.) Contract disputes are settled through binding **arbitration**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "attrition",
+    "phonetic": "/əˈtrɪʃn/",
+    "meaning": "hao hụt nhân sự / khách hàng",
+    "detail": "(ex.) Better UX reduces monthly user **attrition**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "backlog",
+    "phonetic": "/ˈbæklɔːɡ/",
+    "meaning": "lượng công việc tồn đọng",
+    "detail": "(ex.) Our developers cleared the entire feature **backlog**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "breach",
+    "phonetic": "/briːtʃ/",
+    "meaning": "vi phạm (hợp đồng / bảo mật)",
+    "detail": "(ex.) Tampering with device locks is a contract **breach**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "collateralize",
+    "phonetic": "/kəˈlætərəlaɪz/`",
+    "meaning": "thế chấp bằng tài sản",
+    "detail": "(ex.) Borrowers **collateralize** loans with verified devices.",
+    "category": "Công việc"
+  },
+  {
+    "word": "compliance",
+    "phonetic": "/kəmˈplaɪəns/",
+    "meaning": "sự tuân thủ quy định",
+    "detail": "(ex.) Strict **compliance** protects the business from fines.",
+    "category": "Công việc"
+  },
+  {
+    "word": "credential",
+    "phonetic": "/krəˈdenʃl/",
+    "meaning": "thông tin xác thực, chứng chỉ",
+    "detail": "(ex.) Store admin **credential**s inside encrypted vaults.",
+    "category": "Công việc"
+  },
+  {
+    "word": "delinquent",
+    "phonetic": "/dɪˈlɪŋkwənt/",
+    "meaning": "quá hạn thanh toán (nợ xấu)",
+    "detail": "(ex.) Automated alerts notify **delinquent** accounts early.",
+    "category": "Công việc"
+  },
+  {
+    "word": "disburse",
+    "phonetic": "/dɪsˈbɜːrs/",
+    "meaning": "giải ngân, chi trả",
+    "detail": "(ex.) Once approved, we **disburse** funds immediately.",
+    "category": "Công việc"
+  },
+  {
+    "word": "downtime",
+    "phonetic": "/ˈdaʊntaɪm/",
+    "meaning": "thời gian ngừng hoạt động",
+    "detail": "(ex.) Our Linux VPS achieved zero **downtime** this month.",
+    "category": "Công việc"
+  },
+  {
+    "word": "equity",
+    "phonetic": "/ˈekwəti/",
+    "meaning": "vốn chủ sở hữu, sự công bằng",
+    "detail": "(ex.) Founders retained full **equity** in the startup.",
+    "category": "Công việc"
+  },
+  {
+    "word": "escrow",
+    "phonetic": "/ˈeskroʊ/",
+    "meaning": "ký quỹ trung gian",
+    "detail": "(ex.) Funds remain in **escrow** until delivery is confirmed.",
+    "category": "Công việc"
+  },
+  {
+    "word": "forfeit",
+    "phonetic": "/ˈfɔːrfɪt/",
+    "meaning": "mất quyền lợi, bị tịch thu",
+    "detail": "(ex.) Late borrowers may **forfeit** promotional discounts.",
+    "category": "Công việc"
+  },
+  {
+    "word": "indemnify",
+    "phonetic": "/ɪnˈdemnɪfaɪ/",
+    "meaning": "bồi thường thiệt hại",
+    "detail": "(ex.) The vendor agreed to **indemnify** against data loss.",
+    "category": "Công việc"
+  },
+  {
+    "word": "liquidity",
+    "phonetic": "/lɪˈkwɪdəti/",
+    "meaning": "tính thanh khoản",
+    "detail": "(ex.) High cash **liquidity** allows rapid expansion.",
+    "category": "Công việc"
+  },
+  {
+    "word": "milestone",
+    "phonetic": "/ˈmaɪlstoʊn/",
+    "meaning": "cột mốc quan trọng",
+    "detail": "(ex.) Reaching a thousand words is a major **milestone**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "overhead",
+    "phonetic": "/ˈoʊvərhed/",
+    "meaning": "chi phí vận hành cố định",
+    "detail": "(ex.) Automation keeps monthly **overhead** costs low.",
+    "category": "Công việc"
+  },
+  {
+    "word": "throughput",
+    "phonetic": "/ˈθruːpʊt/",
+    "meaning": "thông lượng xử lý",
+    "detail": "(ex.) Database indexing boosted query **throughput**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "underwrite",
+    "phonetic": "/ˌʌndərˈraɪt/",
+    "meaning": "thẩm định bảo lãnh / rủi ro vay",
+    "detail": "(ex.) Algorithms help **underwrite** micro-loans faster.",
+    "category": "Công việc"
+  },
+  {
+    "word": "accrual",
+    "phonetic": "/əˈkruːəl/",
+    "meaning": "sự tích lũy (lãi / doanh thu)",
+    "detail": "(ex.) Monthly interest **accrual** is calculated automatically.",
+    "category": "Công việc"
+  },
+  {
+    "word": "adjudicate",
+    "phonetic": "/əˈdʒuːdɪkeɪt/",
+    "meaning": "phân xử, xét xử",
+    "detail": "(ex.) A neutral panel will **adjudicate** any billing dispute.",
+    "category": "Công việc"
+  },
+  {
+    "word": "affiliate",
+    "phonetic": "/əˈfɪlieɪt/",
+    "meaning": "đối tác liên kết, chi nhánh",
+    "detail": "(ex.) Regional **affiliate** stores follow the same pricing rules.",
+    "category": "Công việc"
+  },
+  {
+    "word": "appraisal",
+    "phonetic": "/əˈpreɪzl/",
+    "meaning": "sự định giá, thẩm định",
+    "detail": "(ex.) Device **appraisal** determines the maximum loan limit.",
+    "category": "Công việc"
+  },
+  {
+    "word": "arrears",
+    "phonetic": "/əˈrɪrz/",
+    "meaning": "tiền nợ quá hạn",
+    "detail": "(ex.) Accounts in **arrears** receive automated payment reminders.",
+    "category": "Công việc"
+  },
+  {
+    "word": "asset",
+    "phonetic": "/ˈæset/",
+    "meaning": "tài sản",
+    "detail": "(ex.) A strong customer database is a valuable business **asset**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "attestation",
+    "phonetic": "/ˌæteˈsteɪʃn/",
+    "meaning": "sự chứng thực, xác nhận",
+    "detail": "(ex.) Digital **attestation** verifies device authenticity remotely.",
+    "category": "Công việc"
+  },
+  {
+    "word": "bootstrap",
+    "phonetic": "/ˈbuːtstræp/",
+    "meaning": "tự lực khởi nghiệp không gọi vốn",
+    "detail": "(ex.) Many solo founders **bootstrap** profitable SaaS tools.",
+    "category": "Công việc"
+  },
+  {
+    "word": "cadence",
+    "phonetic": "/ˈkeɪdns/",
+    "meaning": "nhịp độ, tần suất",
+    "detail": "(ex.) Set a comfortable study **cadence** of fifteen words a day.",
+    "category": "Công việc"
+  },
+  {
+    "word": "capitalization",
+    "phonetic": "/ˌkæpɪtələˈzeɪʃn/",
+    "meaning": "vốn hóa, sự cấp vốn",
+    "detail": "(ex.) Proper **capitalization** keeps lending operations stable.",
+    "category": "Công việc"
+  },
+  {
+    "word": "churn",
+    "phonetic": "/tʃɜːrn/",
+    "meaning": "tỷ lệ rời bỏ của khách hàng",
+    "detail": "(ex.) Engaging notifications help minimize monthly user **churn**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "disbursement",
+    "phonetic": "/dɪsˈbɜːrsmənt/",
+    "meaning": "khoản giải ngân",
+    "detail": "(ex.) Instant **disbursement** improves borrower satisfaction.",
+    "category": "Công việc"
+  },
+  {
+    "word": "encumber",
+    "phonetic": "/ɪnˈkʌmbər/",
+    "meaning": "gây trở ngại, ràng buộc tài sản",
+    "detail": "(ex.) Legal liens **encumber** the transfer of disputed assets.",
+    "category": "Công việc"
+  },
+  {
+    "word": "fiduciary",
+    "phonetic": "/fɪˈduːʃieri/",
+    "meaning": "ủy thác, trách nhiệm tín thác",
+    "detail": "(ex.) Escrow agents hold a strict **fiduciary** duty to clients.",
+    "category": "Công việc"
+  },
+  {
+    "word": "foreclosure",
+    "phonetic": "/fɔːrˈkloʊʒər/",
+    "meaning": "tịch thu tài sản thế chấp",
+    "detail": "(ex.) Early restructuring helps borrowers avoid **foreclosure**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "garnishment",
+    "phonetic": "/ˈɡɑːrnɪʃmənt/",
+    "meaning": "lệnh khấu trừ thu nhập trả nợ",
+    "detail": "(ex.) Court-ordered **garnishment** recovers unpaid balances.",
+    "category": "Công việc"
+  },
+  {
+    "word": "insolvency",
+    "phonetic": "/ɪnˈsɑːlvənsi/",
+    "meaning": "tình trạng mất khả năng thanh toán",
+    "detail": "(ex.) Prudent risk limits protect lenders from **insolvency**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "ledger",
+    "phonetic": "/ˈledʒər/",
+    "meaning": "sổ cái kế toán",
+    "detail": "(ex.) Every incoming transfer is recorded in the main **ledger**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "lien",
+    "phonetic": "/liːn/",
+    "meaning": "quyền cầm giữ tài sản bảo đảm",
+    "detail": "(ex.) The financier places a **lien** on financed hardware.",
+    "category": "Công việc"
+  },
+  {
+    "word": "moratorium",
+    "phonetic": "/ˌmɔːrəˈtɔːriəm/",
+    "meaning": "lệnh tạm hoãn (trả nợ / hoạt động)",
+    "detail": "(ex.) The bank granted a thirty-day **moratorium** on fees.",
+    "category": "Công việc"
   }
 ]

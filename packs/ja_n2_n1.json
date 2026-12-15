@@ -173,5 +173,698 @@
     "meaning": "đạt được, hoàn thành",
     "detail": "(ex.) 目標を**達成**した。(Đã đạt được mục tiêu.)",
     "category": "Công việc"
+  },
+  {
+    "word": "業績",
+    "phonetic": "ぎょうせき · gyōseki",
+    "meaning": "thành tích kinh doanh",
+    "detail": "(ex.) 今期の**業績**が大幅に伸びた。(Thành tích kinh doanh kỳ này tăng mạnh.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "予算",
+    "phonetic": "よさん · yosan",
+    "meaning": "ngân sách",
+    "detail": "(ex.) 新規開発の**予算**を組む。(Lập ngân sách cho phát triển mới.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "資産",
+    "phonetic": "しさん · shisan",
+    "meaning": "tài sản",
+    "detail": "(ex.) デジタル**資産**を安全に管理する。(Quản lý tài sản số một cách an toàn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "負債",
+    "phonetic": "ふさい · fusai",
+    "meaning": "khoản nợ, nợ phải trả",
+    "detail": "(ex.) **負債**の比率を下げる。(Giảm tỷ lệ nợ phải trả.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "担保",
+    "phonetic": "たんぽ · tanpo",
+    "meaning": "tài sản thế chấp",
+    "detail": "(ex.) 端末を**担保**に融資を行う。(Thực hiện cho vay thế chấp bằng thiết bị.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "融資",
+    "phonetic": "ゆうし · yūshi",
+    "meaning": "cấp vốn, cho vay",
+    "detail": "(ex.) 事業拡大のため**融資**を受ける。(Nhận khoản vay để mở rộng kinh doanh.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "審査",
+    "phonetic": "しんさ · shinsa",
+    "meaning": "thẩm định, xét duyệt",
+    "detail": "(ex.) 申込書類を厳格に**審査**する。(Thẩm định nghiêm ngặt hồ sơ đăng ký.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "違反",
+    "phonetic": "いはん · ihan",
+    "meaning": "vi phạm",
+    "detail": "(ex.) 規約**違反**のアカウントを停止する。(Khóa tài khoản vi phạm điều khoản.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "義務",
+    "phonetic": "ぎむ · gimu",
+    "meaning": "nghĩa vụ",
+    "detail": "(ex.) 契約上の**義務**を果たす。(Thực hiện nghĩa vụ theo hợp đồng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "権利",
+    "phonetic": "けんり · kenri",
+    "meaning": "quyền lợi",
+    "detail": "(ex.) 消費者の**権利**を守る。(Bảo vệ quyền lợi người tiêu dùng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "妥協",
+    "phonetic": "だきょう · dakyō",
+    "meaning": "thỏa hiệp",
+    "detail": "(ex.) 品質に関しては一切**妥協**しない。(Tuyệt đối không thỏa hiệp về chất lượng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "紛争",
+    "phonetic": "ふんそう · funsō",
+    "meaning": "tranh chấp, xung đột",
+    "detail": "(ex.) 法的**紛争**を未然に防ぐ。(Phòng ngừa trước tranh chấp pháp lý.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "対策",
+    "phonetic": "たいさく · taisaku",
+    "meaning": "đối sách, biện pháp",
+    "detail": "(ex.) セキュリティ**対策**を強化する。(Tăng cường biện pháp bảo mật.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "予防",
+    "phonetic": "よぼう · yobō",
+    "meaning": "phòng ngừa",
+    "detail": "(ex.) トラブルの**予防**に努める。(Nỗ lực phòng ngừa sự cố.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "促進",
+    "phonetic": "そくしん · sokushin",
+    "meaning": "xúc tiến, thúc đẩy",
+    "detail": "(ex.) 業務の自動化を**促進**する。(Thúc đẩy tự động hóa nghiệp vụ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "導入",
+    "phonetic": "どうにゅう · dōnyū",
+    "meaning": "áp dụng, đưa vào sử dụng",
+    "detail": "(ex.) 新しいシステムを**導入**する。(Đưa hệ thống mới vào vận hành.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "運用",
+    "phonetic": "うんよう · un'yō",
+    "meaning": "vận hành, khai thác",
+    "detail": "(ex.) サーバーを安定して**運用**する。(Vận hành máy chủ ổn định.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "展開",
+    "phonetic": "てんかい · tenkai",
+    "meaning": "triển khai, mở rộng",
+    "detail": "(ex.) 海外市場へビジネスを**展開**する。(Triển khai kinh doanh ra thị trường nước ngoài.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "確立",
+    "phonetic": "かくりつ · kakuritsu",
+    "meaning": "thiết lập, xác lập",
+    "detail": "(ex.) 独自のブランドを**確立**する。(Xác lập thương hiệu độc đáo.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "収益",
+    "phonetic": "しゅうえき · shūeki",
+    "meaning": "doanh thu, lợi tức",
+    "detail": "(ex.) 安定した**収益**を確保する。(Đảm bảo nguồn doanh thu ổn định.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "採算",
+    "phonetic": "さいさん · saisan",
+    "meaning": "tính sinh lời, hạch toán",
+    "detail": "(ex.) **採算**が合うビジネスモデル。(Mô hình kinh doanh có lãi.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "景気",
+    "phonetic": "けいき · keiki",
+    "meaning": "tình hình kinh tế",
+    "detail": "(ex.) **景気**の動向を注意深く見る。(Theo dõi sát sao xu hướng kinh tế.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "需要",
+    "phonetic": "じゅよう · juyō",
+    "meaning": "nhu cầu",
+    "detail": "(ex.) スマホ決済の**需要**が高まっている。(Nhu cầu thanh toán di động đang tăng cao.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "供給",
+    "phonetic": "きょうきゅう · kyōkyū",
+    "meaning": "nguồn cung, cung cấp",
+    "detail": "(ex.) 需要と**供給**のバランス。(Sự cân bằng giữa cung và cầu.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "格差",
+    "phonetic": "かくさ · kakusa",
+    "meaning": "sự chênh lệch",
+    "detail": "(ex.) 地域間の情報**格差**をなくす。(Xóa bỏ chênh lệch thông tin giữa các vùng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "革新",
+    "phonetic": "かくしん · kakushin",
+    "meaning": "đổi mới, cách tân",
+    "detail": "(ex.) 技術**革新**が社会を変える。(Đổi mới công nghệ làm thay đổi xã hội.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "構築",
+    "phonetic": "こうちく · kōchiku",
+    "meaning": "xây dựng, kiến tạo (hệ thống)",
+    "detail": "(ex.) 独自のサーバーを**構築**する。(Xây dựng máy chủ riêng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "統合",
+    "phonetic": "とうごう · tōgō",
+    "meaning": "tích hợp, hợp nhất",
+    "detail": "(ex.) 複数の口座データを**統合**する。(Hợp nhất dữ liệu nhiều tài khoản.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "連携",
+    "phonetic": "れんけい · renkei",
+    "meaning": "liên kết, phối hợp",
+    "detail": "(ex.) 外部システムとスムーズに**連携**する。(Liên kết mượt mà với hệ thống bên ngoài.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "機密",
+    "phonetic": "きみつ · kimitsu",
+    "meaning": "cơ mật, bí mật",
+    "detail": "(ex.) **機密**情報の取り扱いに注意する。(Cẩn trọng khi xử lý thông tin cơ mật.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "漏洩",
+    "phonetic": "ろうえい · rōei",
+    "meaning": "rò rỉ (dữ liệu)",
+    "detail": "(ex.) 個人情報**漏洩**を防ぐ。(Ngăn chặn rò rỉ thông tin cá nhân.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "賠償",
+    "phonetic": "ばいしょう · baishō",
+    "meaning": "bồi thường",
+    "detail": "(ex.) 損害**賠償**を請求する。(Yêu cầu bồi thường thiệt hại.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "訴訟",
+    "phonetic": "そしょう · soshō",
+    "meaning": "kiện tụng, tố tụng",
+    "detail": "(ex.) **訴訟**リスクを最小限に抑える。(Giảm thiểu rủi ro kiện tụng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "規制",
+    "phonetic": "きせい · kisei",
+    "meaning": "quy định, kiểm soát",
+    "detail": "(ex.) 金融**規制**に対応する。(Đáp ứng các quy định tài chính.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "緩和",
+    "phonetic": "けいわ · kanwa",
+    "meaning": "nới lỏng, làm dịu",
+    "detail": "(ex.) 制限が一部**緩和**された。(Các hạn chế đã được nới lỏng một phần.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "撤廃",
+    "phonetic": "てっぱい · teppai",
+    "meaning": "bãi bỏ",
+    "detail": "(ex.) 古いルールを**撤廃**する。(Bãi bỏ các quy tắc cũ.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "兆候",
+    "phonetic": "ちょうこう · chōkō",
+    "meaning": "dấu hiệu, triệu chứng",
+    "detail": "(ex.) 回復の**兆候**が見え始めた。(Bắt đầu thấy dấu hiệu phục hồi.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "顕著",
+    "phonetic": "けんちょ · kencho",
+    "meaning": "rõ rệt, nổi bật",
+    "detail": "(ex.) **顕著**な成長を記録した。(Ghi nhận mức tăng trưởng rõ rệt.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "妥当",
+    "phonetic": "だとう · datō",
+    "meaning": "thỏa đáng, hợp lý",
+    "detail": "(ex.) **妥当**な価格を設定する。(Thiết lập mức giá hợp lý.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "洞察",
+    "phonetic": "どうさつ · dōsatsu",
+    "meaning": "sự thấu hiểu sâu sắc",
+    "detail": "(ex.) 市場に対する鋭い**洞察**力を持つ。(Có khả năng thấu hiểu sâu sắc về thị trường.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "模索",
+    "phonetic": "もさく · mosaku",
+    "meaning": "tìm tòi, mò mẫm hướng đi",
+    "detail": "(ex.) より良い解決策を**模索**する。(Tìm tòi giải pháp tốt hơn.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "打開",
+    "phonetic": "だかい · dakai",
+    "meaning": "đột phá, tháo gỡ bế tắc",
+    "detail": "(ex.) 現状を**打開**するための新戦略。(Chiến lược mới nhằm tháo gỡ tình hình hiện tại.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "遂行",
+    "phonetic": "すいこう · suikō",
+    "meaning": "thi hành, hoàn thành nhiệm vụ",
+    "detail": "(ex.) 与えられた任務を確実に**遂行**する。(Hoàn thành chắc chắn nhiệm vụ được giao.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "遵守",
+    "phonetic": "じゅんしゅ · junshu",
+    "meaning": "tuân thủ nghiêm ngặt",
+    "detail": "(ex.) セキュリティ規定の**遵守**を徹底する。(Triệt để tuân thủ các quy định bảo mật.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "逸脱",
+    "phonetic": "いつだつ · itsudatsu",
+    "meaning": "đi chệch, vượt quá giới hạn",
+    "detail": "(ex.) 契約の範囲から**逸脱**してはならない。(Không được đi chệch khỏi phạm vi hợp đồng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "網羅",
+    "phonetic": "もうら · mōra",
+    "meaning": "bao quát toàn bộ",
+    "detail": "(ex.) 試験に出る重要単語を**網羅**する。(Bao quát toàn bộ từ vựng quan trọng xuất hiện trong kỳ thi.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "抽出",
+    "phonetic": "ちゅうしゅつ · chūshutsu",
+    "meaning": "trích xuất, rút ra",
+    "detail": "(ex.) データベースから未習得の単語を**抽出**する。(Trích xuất các từ chưa thuộc từ cơ sở dữ liệu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "検証",
+    "phonetic": "けんしょう · kenshō",
+    "meaning": "kiểm chứng, xác minh",
+    "detail": "(ex.) 仮説をデータで**検証**する。(Kiểm chứng giả thuyết bằng dữ liệu.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "精査",
+    "phonetic": "せいさ · seisa",
+    "meaning": "rà soát kỹ lưỡng",
+    "detail": "(ex.) 申込内容を細かく**精査**する。(Rà soát chi tiết nội dung đăng ký.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "均衡",
+    "phonetic": "きんこう · kinkō",
+    "meaning": "sự cân bằng",
+    "detail": "(ex.) 収入と支出の**均衡**を保つ。(Giữ sự cân bằng giữa thu nhập và chi tiêu.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "停滞",
+    "phonetic": "ていたい · teitai",
+    "meaning": "đình trệ, chững lại",
+    "detail": "(ex.) 学習の**停滞**期をミニゲームで乗り越える。(Vượt qua giai đoạn chững lại khi học bằng mini-game.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "飛躍",
+    "phonetic": "ひやく · hiyaku",
+    "meaning": "nhảy vọt, bước tiến lớn",
+    "detail": "(ex.) AIの活用で生産性が**飛躍**的に向上した。(Năng suất tăng vượt bậc nhờ ứng dụng AI.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "刷新",
+    "phonetic": "さっしん · sasshin",
+    "meaning": "cải tổ, làm mới toàn diện",
+    "detail": "(ex.) アプリのUIデザインを全面的に**刷新**する。(Làm mới toàn diện thiết kế giao diện ứng dụng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "継承",
+    "phonetic": "けいしょう · keishō",
+    "meaning": "kế thừa",
+    "detail": "(ex.) 従来の良さを**継承**しつつ進化させる。(Phát triển trong khi vẫn kế thừa ưu điểm truyền thống.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "擁護",
+    "phonetic": "ようご · yōgo",
+    "meaning": "bảo vệ, ủng hộ",
+    "detail": "(ex.) 利用者のプライバシーを**擁護**する。(Bảo vệ quyền riêng tư của người dùng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "排他",
+    "phonetic": "はいた · haita",
+    "meaning": "độc quyền, loại trừ",
+    "detail": "(ex.) **排他**的な仕様をなくし互換性を高める。(Loại bỏ thông số độc quyền để tăng tính tương thích.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "包括",
+    "phonetic": "ほうかつ · hōkatsu",
+    "meaning": "bao hàm, toàn diện",
+    "detail": "(ex.) **包括**的なサポート体制を整える。(Thiết lập hệ thống hỗ trợ toàn diện.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "顕在化",
+    "phonetic": "けんざいか · kenzaika",
+    "meaning": "bộc lộ rõ rệt",
+    "detail": "(ex.) 潜在的なリスクが**顕在化**した。(Rủi ro tiềm ẩn đã bộc lộ rõ rệt.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "抜本的",
+    "phonetic": "ばっぽんてき · bapponteki",
+    "meaning": "triệt để, tận gốc",
+    "detail": "(ex.) **抜本的**な業務改革に取り組む。(Bắt tay vào cải cách nghiệp vụ triệt để.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "債権",
+    "phonetic": "さいけん · saiken",
+    "meaning": "quyền đòi nợ, trái quyền",
+    "detail": "(ex.) **債権**の回収を適切に行う。(Thực hiện thu hồi công nợ một cách phù hợp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "債務",
+    "phonetic": "さいむ · saimu",
+    "meaning": "nghĩa vụ nợ, khoản nợ",
+    "detail": "(ex.) **債務**を期限通りに履行する。(Thực hiện nghĩa vụ nợ đúng kỳ hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "金利",
+    "phonetic": "きんり · kinri",
+    "meaning": "lãi suất",
+    "detail": "(ex.) 低い**金利**で資金を調達する。(Huy động vốn với lãi suất thấp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "元金",
+    "phonetic": "がんきん · gankin",
+    "meaning": "tiền gốc",
+    "detail": "(ex.) 毎月**元金**と利息を返済する。(Hàng tháng hoàn trả cả tiền gốc lẫn lãi.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "延滞",
+    "phonetic": "えんたい · entai",
+    "meaning": "quá hạn thanh toán",
+    "detail": "(ex.) 支払いの**延滞**を防ぐために通知を送る。(Gửi thông báo để phòng ngừa quá hạn thanh toán.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "返済",
+    "phonetic": "へんさい · hensai",
+    "meaning": "hoàn trả, trả nợ",
+    "detail": "(ex.) 分割**返済**の計画を立てる。(Lập kế hoạch trả nợ theo từng kỳ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "分割",
+    "phonetic": "ぶんかつ · bunkatsu",
+    "meaning": "chia nhỏ, trả góp",
+    "detail": "(ex.) 十二回の**分割**払いで購入する。(Mua theo hình thức trả góp 12 kỳ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "与信",
+    "phonetic": "よしん · yoshin",
+    "meaning": "cấp tín dụng, thẩm định tín dụng",
+    "detail": "(ex.) **与信**審査の基準を見直す。(Xem xét lại tiêu chuẩn thẩm định tín dụng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "破綻",
+    "phonetic": "はたん · hatan",
+    "meaning": "phá sản, đổ vỡ",
+    "detail": "(ex.) 資金繰りが悪化し経営が**破綻**する。(Dòng tiền xấu đi khiến kinh doanh đổ vỡ.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "相殺",
+    "phonetic": "そうさい · sōsai",
+    "meaning": "bù trừ, khấu trừ lẫn nhau",
+    "detail": "(ex.) 利益と損失を**相殺**する。(Bù trừ lợi nhuận và tổn thất.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "徴収",
+    "phonetic": "ちょうしゅう · chōshū",
+    "meaning": "thu (phí, thuế, nợ)",
+    "detail": "(ex.) 手数料を自動的に**徴収**する。(Tự động thu phí dịch vụ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "免除",
+    "phonetic": "めんじょ · menjo",
+    "meaning": "miễn trừ, miễn giảm",
+    "detail": "(ex.) 初回の手数料が**免除**される。(Được miễn phí dịch vụ lần đầu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "締結",
+    "phonetic": "ていけつ · teiketsu",
+    "meaning": "ký kết (hiệp ước, hợp đồng)",
+    "detail": "(ex.) 新たな業務提携を**締結**する。(Ký kết hợp tác nghiệp vụ mới.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "履行",
+    "phonetic": "りこう · rikō",
+    "meaning": "thi hành, thực hiện nghĩa vụ",
+    "detail": "(ex.) 契約内容を誠実に**履行**する。(Thực hiện trung thực nội dung hợp đồng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "不履行",
+    "phonetic": "ふりこう · furikō",
+    "meaning": "không thực hiện nghĩa vụ, vỡ nợ",
+    "detail": "(ex.) 債務**不履行**のリスクを評価する。(Đánh giá rủi ro vỡ nợ.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "暗号化",
+    "phonetic": "あんごうか · angōka",
+    "meaning": "mã hóa",
+    "detail": "(ex.) 通信データをすべて**暗号化**する。(Mã hóa toàn bộ dữ liệu truyền tải.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "認証",
+    "phonetic": "にんしょう · ninshō",
+    "meaning": "xác thực",
+    "detail": "(ex.) 二段階**認証**を有効にする。(Kích hoạt xác thực hai bước.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "冗長性",
+    "phonetic": "じょうちょうせい · jōchōsei",
+    "meaning": "tính dự phòng (hệ thống)",
+    "detail": "(ex.) サーバーの**冗長性**を確保する。(Đảm bảo tính dự phòng cho máy chủ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "脆弱性",
+    "phonetic": "ぜいじゃくせい · zeijakusei",
+    "meaning": "lỗ hổng bảo mật",
+    "detail": "(ex.) システムの**脆弱性**を修正する。(Vá lỗ hổng bảo mật của hệ thống.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "最適化",
+    "phonetic": "さいてきか · saitekika",
+    "meaning": "tối ưu hóa",
+    "detail": "(ex.) データベースのクエリを**最適化**する。(Tối ưu hóa truy vấn cơ sở dữ liệu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "償却",
+    "phonetic": "しょうきゃく · shōkyaku",
+    "meaning": "khấu hao, hoàn trả dần",
+    "detail": "(ex.) 設備投資の費用を数年かけて**償却**する。(Khấu hao chi phí đầu tư thiết bị trong vài năm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "差押え",
+    "phonetic": "さしおさえ · sashiosae",
+    "meaning": "kê biên, tịch thu tài sản",
+    "detail": "(ex.) 裁判所の命令で資産の**差押え**を行う。(Thực hiện kê biên tài sản theo lệnh của tòa án.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "抵当権",
+    "phonetic": "ていとうけん · teitōken",
+    "meaning": "quyền thế chấp",
+    "detail": "(ex.) 不動産に**抵当権**を設定する。(Thiết lập quyền thế chấp đối với bất động sản.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "連帯保証",
+    "phonetic": "れんたいほしょう · rentai hoshō",
+    "meaning": "bảo lãnh liên đới",
+    "detail": "(ex.) 契約時に**連帯保証**人を立てる必要がある。(Cần có người bảo lãnh liên đới khi ký hợp đồng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "督促",
+    "phonetic": "とくそく · tokusoku",
+    "meaning": "đôn đốc, nhắc nợ",
+    "detail": "(ex.) 期限を過ぎた顧客に**督促**メールを送る。(Gửi email nhắc thanh toán cho khách hàng quá hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "猶予",
+    "phonetic": "ゆうよ · yūyo",
+    "meaning": "gia hạn, ân hạn",
+    "detail": "(ex.) 支払いの**猶予**期間を三日間設ける。(Thiết lập thời gian ân hạn thanh toán 3 ngày.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "充当",
+    "phonetic": "じゅうとう · jūtō",
+    "meaning": "phân bổ, khấu trừ vào",
+    "detail": "(ex.) 保証金を未払い分に**充当**する。(Khấu trừ tiền đặt cọc vào khoản chưa thanh toán.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "精算",
+    "phonetic": "せいさん · seisan",
+    "meaning": "thanh toán dứt điểm, quyết toán",
+    "detail": "(ex.) 出張経費を月末にまとめて**精算**する。(Quyết toán gộp chi phí công tác vào cuối tháng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "監査",
+    "phonetic": "かんさ · kansa",
+    "meaning": "kiểm toán",
+    "detail": "(ex.) 外部機関による会計**監査**を受ける。(Tiếp nhận kiểm toán kế toán từ đơn vị độc lập.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "統制",
+    "phonetic": "とうせい · tōsei",
+    "meaning": "kiểm soát, điều tiết",
+    "detail": "(ex.) 内部**統制**を強化して不正を防ぐ。(Tăng cường kiểm soát nội bộ để ngăn ngừa gian lận.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "改ざん",
+    "phonetic": "かいざん · kaizan",
+    "meaning": "làm giả, sửa đổi trái phép",
+    "detail": "(ex.) データの**改ざん**を検知する仕組み。(Cơ chế phát hiện hành vi sửa đổi dữ liệu trái phép.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "隠蔽",
+    "phonetic": "いんぺい · inpei",
+    "meaning": "che giấu, bưng bít",
+    "detail": "(ex.) ミスの**隠蔽**は信頼を大きく損なう。(Việc che giấu sai sót làm tổn hại nghiêm trọng uy tín.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "摘発",
+    "phonetic": "てきはつ · tekihatsu",
+    "meaning": "phanh phui, phát hiện xử lý",
+    "detail": "(ex.) 不正アクセスを早期に**摘発**する。(Phát hiện sớm hành vi truy cập trái phép.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "処分",
+    "phonetic": "しょぶん · shobun",
+    "meaning": "xử lý, định đoạt",
+    "detail": "(ex.) 規約違反者に対して厳正な**処分**を下す。(Đưa ra hình thức xử lý nghiêm khắc với người vi phạm.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "制裁",
+    "phonetic": "せいさい · seisai",
+    "meaning": "chế tài, trừng phạt",
+    "detail": "(ex.) 経済**制裁**の影響を慎重に分析する。(Phân tích thận trọng tác động của các lệnh trừng phạt.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "暫定",
+    "phonetic": "ざんてい · zantei",
+    "meaning": "tạm thời, lâm thời",
+    "detail": "(ex.) **暫定**的な措置として制限を適用する。(Áp dụng hạn chế như một biện pháp tạm thời.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "恒久",
+    "phonetic": "こうきゅう · kōkyū",
+    "meaning": "vĩnh viễn, lâu dài",
+    "detail": "(ex.) **恒久**的なセキュリティ対策を講じる。(Triển khai các biện pháp bảo mật lâu dài.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "抜粋",
+    "phonetic": "ばっすい · bassui",
+    "meaning": "trích lục, đoạn trích",
+    "detail": "(ex.) 重要箇所を**抜粋**してカードにまとめる。(Trích lục các điểm quan trọng để tổng hợp vào thẻ.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "網羅的",
+    "phonetic": "もうらてき · mōrateki",
+    "meaning": "mang tính bao quát toàn diện",
+    "detail": "(ex.) **網羅的**な単語リストをSQLiteに格納する。(Lưu trữ danh sách từ vựng bao quát toàn diện vào SQLite.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "飛躍的",
+    "phonetic": "ひやくてき · hiyakuteki",
+    "meaning": "nhảy vọt, vượt bậc",
+    "detail": "(ex.) 記憶の定着率が**飛躍的**に高まった。(Tỷ lệ ghi nhớ tăng lên một cách vượt bậc.)",
+    "category": "Học thuật"
   }
 ]

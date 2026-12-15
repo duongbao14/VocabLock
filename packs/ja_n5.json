@@ -173,5 +173,705 @@
     "meaning": "thời tiết",
     "detail": "(ex.) いい**天気**ですね。(Thời tiết đẹp nhỉ.)",
     "category": "Giao tiếp"
+  },
+  {
+    "word": "読む",
+    "phonetic": "よむ · yomu",
+    "meaning": "đọc",
+    "detail": "(ex.) 毎朝新聞を**読む**。(Mỗi sáng tôi đều đọc báo.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "書く",
+    "phonetic": "かく · kaku",
+    "meaning": "viết",
+    "detail": "(ex.) ノートに新しい言葉を**書く**。(Viết từ mới vào vở.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "寝る",
+    "phonetic": "ねる · neru",
+    "meaning": "ngủ",
+    "detail": "(ex.) 夜は十一時に**寝る**。(Buổi tối ngủ lúc 11 giờ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "起きる",
+    "phonetic": "おきる · okiru",
+    "meaning": "thức dậy",
+    "detail": "(ex.) 毎朝六時に**起きる**。(Mỗi sáng thức dậy lúc 6 giờ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "働く",
+    "phonetic": "はたらく · hataraku",
+    "meaning": "làm việc",
+    "detail": "(ex.) 東京の会社で**働く**。(Làm việc tại một công ty ở Tokyo.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "遊ぶ",
+    "phonetic": "あそぶ · asobu",
+    "meaning": "vui chơi",
+    "detail": "(ex.) 休みの日に友達と**遊ぶ**。(Ngày nghỉ đi chơi với bạn bè.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "作る",
+    "phonetic": "つくる · tsukuru",
+    "meaning": "làm, chế tạo, nấu",
+    "detail": "(ex.) 晩ごはんを**作る**。(Nấu bữa tối.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "使う",
+    "phonetic": "つかう · tsukau",
+    "meaning": "sử dụng, dùng",
+    "detail": "(ex.) パソコンを**使う**。(Sử dụng máy tính.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "教える",
+    "phonetic": "おしえる · oshieru",
+    "meaning": "dạy, chỉ bảo",
+    "detail": "(ex.) 日本語を**教える**。(Dạy tiếng Nhật.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "習う",
+    "phonetic": "ならう · narau",
+    "meaning": "học hỏi (từ ai đó)",
+    "detail": "(ex.) 先生に漢字を**習う**。(Học chữ Hán từ thầy giáo.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "忘れる",
+    "phonetic": "わすれる · wasureru",
+    "meaning": "quên",
+    "detail": "(ex.) パスワードを**忘れる**。(Quên mật khẩu.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "覚える",
+    "phonetic": "おぼえる · oboeru",
+    "meaning": "nhớ, ghi nhớ",
+    "detail": "(ex.) 毎日二十個の単語を**覚える**。(Mỗi ngày nhớ 20 từ vựng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "高い",
+    "phonetic": "たかい · takai",
+    "meaning": "cao, đắt",
+    "detail": "(ex.) このスマホはとても**高い**。(Chiếc điện thoại này rất đắt.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "安い",
+    "phonetic": "やすい · yasui",
+    "meaning": "rẻ",
+    "detail": "(ex.) スーパーの野菜は**安い**。(Rau ở siêu thị thì rẻ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "大きい",
+    "phonetic": "おおきい · ōkii",
+    "meaning": "to, lớn",
+    "detail": "(ex.) **大きい**声で話す。(Nói bằng giọng lớn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "小さい",
+    "phonetic": "ちいさい · chiisai",
+    "meaning": "nhỏ, bé",
+    "detail": "(ex.) **小さい**ミスに気をつける。(Cẩn thận với những lỗi nhỏ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "多い",
+    "phonetic": "おおい · ōi",
+    "meaning": "nhiều",
+    "detail": "(ex.) 今日は仕事が**多い**です。(Hôm nay có nhiều việc.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "少ない",
+    "phonetic": "すくない · sukunai",
+    "meaning": "ít",
+    "detail": "(ex.) まだ時間が**少ない**。(Thời gian còn ít.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "早い",
+    "phonetic": "はやい · hayai",
+    "meaning": "sớm, nhanh",
+    "detail": "(ex.) 朝**早い**電車に乗る。(Đi chuyến tàu sớm buổi sáng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "遅い",
+    "phonetic": "おそい · osoi",
+    "meaning": "muộn, chậm",
+    "detail": "(ex.) 昨日は夜**遅い**時間に帰った。(Hôm qua tôi về nhà lúc đêm muộn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "走る",
+    "phonetic": "はしる · hashiru",
+    "meaning": "chạy",
+    "detail": "(ex.) 毎朝公園を**走る**。(Mỗi sáng tôi chạy bộ trong công viên.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "歩く",
+    "phonetic": "あるく · aruku",
+    "meaning": "đi bộ",
+    "detail": "(ex.) 駅から家まで**歩く**。(Đi bộ từ nhà ga về nhà.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "泳ぐ",
+    "phonetic": "およぐ · oyogu",
+    "meaning": "bơi lội",
+    "detail": "(ex.) 夏に海で**泳ぐ**。(Mùa hè bơi ở biển.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "乗る",
+    "phonetic": "のる · noru",
+    "meaning": "lên (xe, tàu)",
+    "detail": "(ex.) バスに**乗る**。(Lên xe buýt.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "降りる",
+    "phonetic": "おりる · oriru",
+    "meaning": "xuống (xe, tàu)",
+    "detail": "(ex.) 次の駅で**降りる**。(Xuống ở ga tiếp theo.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "入る",
+    "phonetic": "はいる · hairu",
+    "meaning": "vào",
+    "detail": "(ex.) 部屋に**入る**。(Bước vào phòng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "出る",
+    "phonetic": "でる · deru",
+    "meaning": "ra, rời khỏi",
+    "detail": "(ex.) 朝七時に家を**出る**。(Rời khỏi nhà lúc 7 giờ sáng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "開ける",
+    "phonetic": "あける · akeru",
+    "meaning": "mở",
+    "detail": "(ex.) ドアを**開ける**。(Mở cửa ra.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "閉める",
+    "phonetic": "しめる · shimeru",
+    "meaning": "đóng",
+    "detail": "(ex.) 窓を**閉める**。(Đóng cửa sổ lại.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "持つ",
+    "phonetic": "もつ · motsu",
+    "meaning": "cầm, mang theo",
+    "detail": "(ex.) 傘を**持つ**。(Mang theo ô.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "待つ",
+    "phonetic": "まつ · matsu",
+    "meaning": "chờ đợi",
+    "detail": "(ex.) 駅の改札で**待つ**。(Chờ ở cửa soát vé nhà ga.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "帰る",
+    "phonetic": "かえる · kaeru",
+    "meaning": "về, trở về",
+    "detail": "(ex.) 仕事が終わってから家に**帰る**。(Sau khi xong việc thì về nhà.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "貸す",
+    "phonetic": "かす · kasu",
+    "meaning": "cho mượn",
+    "detail": "(ex.) 友達に本を**貸す**。(Cho bạn mượn sách.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "借りる",
+    "phonetic": "かりる · kariru",
+    "meaning": "mượn, vay",
+    "detail": "(ex.) 図書館で本を**借りる**。(Mượn sách ở thư viện.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "送る",
+    "phonetic": "おくる · okuru",
+    "meaning": "gửi, tiễn",
+    "detail": "(ex.) メールを**送る**。(Gửi email.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "届ける",
+    "phonetic": "とどける · todokeru",
+    "meaning": "giao tới, chuyển tới",
+    "detail": "(ex.) 荷物を家に**届ける**。(Giao hành lý tới tận nhà.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "近い",
+    "phonetic": "ちかい · chikai",
+    "meaning": "gần",
+    "detail": "(ex.) 会社は駅から**近い**です。(Công ty ở gần nhà ga.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "遠い",
+    "phonetic": "とおい · tōi",
+    "meaning": "xa",
+    "detail": "(ex.) 空港までちょっと**遠い**です。(Tới sân bay hơi xa một chút.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "暑い",
+    "phonetic": "あつい · atsui",
+    "meaning": "nóng (thời tiết)",
+    "detail": "(ex.) 今日はとても**暑い**ですね。(Hôm nay trời nóng quá nhỉ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "寒い",
+    "phonetic": "さむい · samui",
+    "meaning": "lạnh (thời tiết)",
+    "detail": "(ex.) 冬はとても**寒い**です。(Mùa đông trời rất lạnh.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "立つ",
+    "phonetic": "たつ · tatsu",
+    "meaning": "đứng",
+    "detail": "(ex.) 駅のホームで電車を待って**立つ**。(Đứng chờ tàu trên sân ga.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "座る",
+    "phonetic": "すわる · suwaru",
+    "meaning": "ngồi",
+    "detail": "(ex.) 空いている席に**座る**。(Ngồi vào chiếc ghế còn trống.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "止まる",
+    "phonetic": "とまる · tomaru",
+    "meaning": "dừng lại",
+    "detail": "(ex.) 赤信号で車が**止まる**。(Xe dừng lại ở đèn đỏ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "曲がる",
+    "phonetic": "まがる · magaru",
+    "meaning": "rẽ, quẹo",
+    "detail": "(ex.) 次の角を右へ**曲がる**。(Rẽ phải ở góc đường tiếp theo.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "渡る",
+    "phonetic": "わたる · wataru",
+    "meaning": "băng qua (đường, cầu)",
+    "detail": "(ex.) 横断歩道を**渡る**。(Băng qua vạch sang đường.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "登る",
+    "phonetic": "のぼる · noboru",
+    "meaning": "leo, trèo (núi, cầu thang)",
+    "detail": "(ex.) 休みに富士山に**登る**。(Ngày nghỉ leo núi Phú Sĩ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "洗う",
+    "phonetic": "あらう · arau",
+    "meaning": "rửa, giặt",
+    "detail": "(ex.) 食事の前に手を**洗う**。(Rửa tay trước khi ăn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "掃除する",
+    "phonetic": "そうじする · sōji suru",
+    "meaning": "dọn dẹp, quét dọn",
+    "detail": "(ex.) 毎週日曜日に部屋を**掃除する**。(Mỗi chủ nhật dọn dẹp phòng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "洗濯する",
+    "phonetic": "せんたくする · sentaku suru",
+    "meaning": "giặt giũ",
+    "detail": "(ex.) 天気がいい日に服を**洗濯する**。(Giặt quần áo vào ngày thời tiết đẹp.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "料理する",
+    "phonetic": "りょうりする · ryōri suru",
+    "meaning": "nấu ăn",
+    "detail": "(ex.) 晩ごはんを自分で**料理する**。(Tự mình nấu bữa tối.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "練習する",
+    "phonetic": "れんしゅうする · renshū suru",
+    "meaning": "luyện tập",
+    "detail": "(ex.) 毎日発音を**練習する**。(Luyện tập phát âm mỗi ngày.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "質問する",
+    "phonetic": "しつもんする · shitsumon suru",
+    "meaning": "đặt câu hỏi",
+    "detail": "(ex.) 分からない時は先生に**質問する**。(Khi không hiểu thì hỏi thầy giáo.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "答える",
+    "phonetic": "こたえる · kotaeru",
+    "meaning": "trả lời",
+    "detail": "(ex.) クイズに素早く**答える**。(Trả lời nhanh câu đố.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "始まる",
+    "phonetic": "はじまる · hajimaru",
+    "meaning": "bắt đầu (tự động từ)",
+    "detail": "(ex.) 授業は九時に**始まる**。(Tiết học bắt đầu lúc 9 giờ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "終わる",
+    "phonetic": "おわる · owaru",
+    "meaning": "kết thúc",
+    "detail": "(ex.) 仕事が六時に**終わる**。(Công việc kết thúc lúc 6 giờ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "楽しい",
+    "phonetic": "たのしい · tanoshii",
+    "meaning": "vui vẻ, thú vị",
+    "detail": "(ex.) ゲームで学ぶのはとても**楽しい**。(Học qua trò chơi thật sự rất vui.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "忙しい",
+    "phonetic": "いそがしい · isogashii",
+    "meaning": "bận rộn",
+    "detail": "(ex.) 月曜日はいつも**忙しい**です。(Thứ hai lúc nào cũng bận rộn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "静か",
+    "phonetic": "しずか · shizuka",
+    "meaning": "yên tĩnh",
+    "detail": "(ex.) 図書館の中はとても**静か**です。(Bên trong thư viện rất yên tĩnh.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "賑やか",
+    "phonetic": "にぎやか · nigiyaka",
+    "meaning": "náo nhiệt, nhộn nhịp",
+    "detail": "(ex.) 駅前の通りはいつも**賑やか**だ。(Con phố trước nhà ga lúc nào cũng nhộn nhịp.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "元気",
+    "phonetic": "げんき · genki",
+    "meaning": "khỏe mạnh, tràn đầy năng lượng",
+    "detail": "(ex.) 毎日**元気**に働いています。(Mỗi ngày đều làm việc tràn đầy năng lượng.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "会う",
+    "phonetic": "あう · au",
+    "meaning": "gặp gỡ",
+    "detail": "(ex.) 明日駅の前で友達に**会う**。(Ngày mai gặp bạn ở trước nhà ga.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "売る",
+    "phonetic": "うる · uru",
+    "meaning": "bán",
+    "detail": "(ex.) 古いスマホをネットで**売る**。(Bán điện thoại cũ trên mạng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "知る",
+    "phonetic": "しる · shiru",
+    "meaning": "biết",
+    "detail": "(ex.) 日本の文化をもっと**知る**。(Biết thêm nhiều về văn hóa Nhật Bản.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "住む",
+    "phonetic": "すむ · sumu",
+    "meaning": "sinh sống, cư trú",
+    "detail": "(ex.) 家族とハノイに**住む**。(Sinh sống cùng gia đình ở Hà Nội.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "切る",
+    "phonetic": "きる · kiru",
+    "meaning": "cắt",
+    "detail": "(ex.) ナイフでりんごを**切る**。(Cắt táo bằng dao.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "貼る",
+    "phonetic": "はる · haru",
+    "meaning": "dán",
+    "detail": "(ex.) ノートにメモを**貼る**。(Dán giấy ghi chú vào vở.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "押す",
+    "phonetic": "おす · osu",
+    "meaning": "ấn, đẩy",
+    "detail": "(ex.) スタートボタンを**押す**。(Ấn nút bắt đầu.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "引く",
+    "phonetic": "ひく · hiku",
+    "meaning": "kéo",
+    "detail": "(ex.) ドアを手前に**引く**。(Kéo cánh cửa về phía mình.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "消す",
+    "phonetic": "けす · kesu",
+    "meaning": "tắt (đèn, điện), xóa",
+    "detail": "(ex.) 寝る前に部屋の電気を**消す**。(Tắt đèn phòng trước khi ngủ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "つける",
+    "phonetic": "tsukeru",
+    "meaning": "bật (đèn, điều hòa)",
+    "detail": "(ex.) 部屋に入ってエアコンを**つける**。(Vào phòng và bật điều hòa.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "急ぐ",
+    "phonetic": "いそぐ · isogu",
+    "meaning": "vội vàng, gấp rút",
+    "detail": "(ex.) 時間がないから**急ぐ**。(Vì không có thời gian nên phải vội.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "休む",
+    "phonetic": "やすむ · yasumu",
+    "meaning": "nghỉ ngơi, nghỉ làm",
+    "detail": "(ex.) 疲れた時は少し**休む**。(Lúc mệt thì nghỉ ngơi một chút.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "呼ぶ",
+    "phonetic": "よぶ · yobu",
+    "meaning": "gọi",
+    "detail": "(ex.) タクシーを**呼ぶ**。(Gọi xe taxi.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "見せる",
+    "phonetic": "みせる · miseru",
+    "meaning": "cho xem, trình ra",
+    "detail": "(ex.) 画面を友達に**見せる**。(Cho bạn xem màn hình.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "着る",
+    "phonetic": "きる · kiru",
+    "meaning": "mặc (áo)",
+    "detail": "(ex.) 寒いのでコートを**着る**。(Vì lạnh nên mặc áo khoác.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "脱ぐ",
+    "phonetic": "ぬぐ · nugu",
+    "meaning": "cởi (quần áo, giày)",
+    "detail": "(ex.) 玄関で靴を**脱ぐ**。(Cởi giày ở lối vào cửa.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "重い",
+    "phonetic": "おもい · omoi",
+    "meaning": "nặng",
+    "detail": "(ex.) この荷物はとても**重い**です。(Hành lý này rất nặng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "軽い",
+    "phonetic": "かるい · karui",
+    "meaning": "nhẹ",
+    "detail": "(ex.) 新しいノートパソコンは**軽い**。(Chiếc laptop mới rất nhẹ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "広い",
+    "phonetic": "ひろい · hiroi",
+    "meaning": "rộng rãi",
+    "detail": "(ex.) 公園はとても**広い**です。(Công viên rất rộng rãi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "狭い",
+    "phonetic": "せまい · semai",
+    "meaning": "chật, hẹp",
+    "detail": "(ex.) この道は少し**狭い**。(Con đường này hơi hẹp một chút.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "歌う",
+    "phonetic": "うたう · utau",
+    "meaning": "hát",
+    "detail": "(ex.) カラオケで日本の歌を**歌う**。(Hát bài hát tiếng Nhật ở quán karaoke.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "踊る",
+    "phonetic": "おどる · odoru",
+    "meaning": "nhảy, khiêu vũ",
+    "detail": "(ex.) お祭りでみんなと一緒に**踊る**。(Nhảy múa cùng mọi người ở lễ hội.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "弾く",
+    "phonetic": "ひく · hiku",
+    "meaning": "chơi (nhạc cụ dây/phím)",
+    "detail": "(ex.) 休みの日にギターを**弾く**。(Ngày nghỉ chơi đàn guitar.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "描く",
+    "phonetic": "かく · kaku",
+    "meaning": "vẽ",
+    "detail": "(ex.) ノートに可愛い絵を**描く**。(Vẽ bức tranh dễ thương vào vở.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "撮る",
+    "phonetic": "とる · toru",
+    "meaning": "chụp (ảnh), quay (phim)",
+    "detail": "(ex.) スマホで綺麗な写真を**撮る**。(Chụp ảnh đẹp bằng điện thoại.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "探す",
+    "phonetic": "さがす · sagasu",
+    "meaning": "tìm kiếm",
+    "detail": "(ex.) 辞書で新しい言葉を**探す**。(Tìm từ mới trong từ điển.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "見つける",
+    "phonetic": "みつける · mitsukeru",
+    "meaning": "tìm thấy",
+    "detail": "(ex.) 駅の前でいいカフェを**見つける**。(Tìm thấy quán cà phê đẹp trước nhà ga.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "失くす",
+    "phonetic": "なくす · nakusu",
+    "meaning": "làm mất",
+    "detail": "(ex.) 部屋の鍵を**失くす**。(Làm mất chìa khóa phòng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "壊す",
+    "phonetic": "こわす · kowasu",
+    "meaning": "làm hỏng, phá vỡ",
+    "detail": "(ex.) うっかりグラスを落として**壊す**。(Vô ý làm rơi vỡ chiếc cốc.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "直す",
+    "phonetic": "なおす · naosu",
+    "meaning": "sửa chữa, chỉnh sửa",
+    "detail": "(ex.) 間違いをすぐに**直す**。(Sửa ngay lỗi sai.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "並べる",
+    "phonetic": "ならべる · naraberu",
+    "meaning": "xếp hàng, bày biện",
+    "detail": "(ex.) テーブルの上にお皿を**並べる**。(Bày đĩa lên trên bàn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "片付ける",
+    "phonetic": "かたづける · katazukeru",
+    "meaning": "dọn dẹp, sắp xếp gọn",
+    "detail": "(ex.) 勉強したあと机を**片付ける**。(Dọn dẹp bàn gọn gàng sau khi học.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "運ぶ",
+    "phonetic": "はこぶ · hakobu",
+    "meaning": "vận chuyển, mang vác",
+    "detail": "(ex.) 重い荷物を部屋まで**運ぶ**。(Mang hành lý nặng tới tận phòng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "届く",
+    "phonetic": "とどく · todoku",
+    "meaning": "được giao tới, đến nơi",
+    "detail": "(ex.) 注文した本が今日**届く**。(Cuốn sách đã đặt được giao tới hôm nay.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "変わる",
+    "phonetic": "かわる · kawaru",
+    "meaning": "thay đổi",
+    "detail": "(ex.) 季節が春から夏へ**変わる**。(Mùa thay đổi từ xuân sang hạ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "暖める",
+    "phonetic": "あたためる · atatameru",
+    "meaning": "làm ấm, hâm nóng",
+    "detail": "(ex.) 電子レンジでお弁当を**暖める**。(Hâm nóng hộp cơm bằng lò vi sóng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "冷やす",
+    "phonetic": "ひやす · hiyasu",
+    "meaning": "làm lạnh, ướp lạnh",
+    "detail": "(ex.) 冷蔵庫で飲み物を**冷やす**。(Làm lạnh đồ uống trong tủ lạnh.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "明るい",
+    "phonetic": "あかるい · akarui",
+    "meaning": "sáng sủa, vui vẻ",
+    "detail": "(ex.) この部屋は窓が大きくて**明るい**。(Căn phòng này cửa sổ lớn nên rất sáng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "暗い",
+    "phonetic": "くらい · kurai",
+    "meaning": "tối tăm",
+    "detail": "(ex.) 夜道は**暗い**ので気をつける。(Đường ban đêm tối nên hãy cẩn thận.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "甘い",
+    "phonetic": "あまい · amai",
+    "meaning": "ngọt",
+    "detail": "(ex.) このケーキはとても**甘い**です。(Chiếc bánh ngọt này rất ngọt.)",
+    "category": "Giao tiếp"
   }
 ]

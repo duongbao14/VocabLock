@@ -173,5 +173,705 @@
     "meaning": "vui vẻ, hạnh phúc",
     "detail": "(ex.) 祝你每天都**快乐**！(Chúc bạn mỗi ngày đều vui vẻ!)",
     "category": "Giao tiếp"
+  },
+  {
+    "word": "吃饭",
+    "phonetic": "chīfàn",
+    "meaning": "ăn cơm",
+    "detail": "(ex.) 中午十二点一起去**吃饭**。(12 giờ trưa cùng nhau đi ăn cơm.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "喝水",
+    "phonetic": "hēshuǐ",
+    "meaning": "uống nước",
+    "detail": "(ex.) 每天要多**喝水**。(Mỗi ngày cần uống nhiều nước.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "睡觉",
+    "phonetic": "shuìjiào",
+    "meaning": "đi ngủ",
+    "detail": "(ex.) 晚上十一点准时**睡觉**。(11 giờ tối đi ngủ đúng giờ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "起床",
+    "phonetic": "qǐchuáng",
+    "meaning": "thức dậy",
+    "detail": "(ex.) 早上六点半**起床**。(6 rưỡi sáng thức dậy.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "看书",
+    "phonetic": "kànshū",
+    "meaning": "đọc sách",
+    "detail": "(ex.) 他喜欢在图书馆**看书**。(Anh ấy thích đọc sách ở thư viện.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "说话",
+    "phonetic": "shuōhuà",
+    "meaning": "nói chuyện",
+    "detail": "(ex.) 请大家小声**说话**。(Xin mọi người nói chuyện nhỏ tiếng.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "写字",
+    "phonetic": "xiězì",
+    "meaning": "viết chữ",
+    "detail": "(ex.) 练习用毛笔**写字**。(Luyện tập viết chữ bằng bút lông.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "认识",
+    "phonetic": "rènshi",
+    "meaning": "quen biết",
+    "detail": "(ex.) 很高兴**认识**你！(Rất vui được quen biết bạn!)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "知道",
+    "phonetic": "zhīdào",
+    "meaning": "biết",
+    "detail": "(ex.) 我**知道**怎么操作这个软件。(Tôi biết cách thao tác phần mềm này.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "觉得",
+    "phonetic": "juéde",
+    "meaning": "cảm thấy, cho rằng",
+    "detail": "(ex.) 你**觉得**这个方案怎么样？(Bạn thấy phương án này thế nào?)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "希望",
+    "phonetic": "xīwàng",
+    "meaning": "hy vọng",
+    "detail": "(ex.) **希望**一切顺利！(Hy vọng mọi việc thuận lợi!)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "需要",
+    "phonetic": "xūyào",
+    "meaning": "cần, cần thiết",
+    "detail": "(ex.) 我们**需要**更多的数据支持。(Chúng tôi cần thêm dữ liệu hỗ trợ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "高兴",
+    "phonetic": "gāoxìng",
+    "meaning": "vui vẻ, mừng rỡ",
+    "detail": "(ex.) 听到这个消息我非常**高兴**。(Nghe tin này tôi vô cùng vui mừng.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "忙",
+    "phonetic": "máng",
+    "meaning": "bận rộn",
+    "detail": "(ex.) 最近工作很**忙**。(Dạo này công việc rất bận.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "累",
+    "phonetic": "lèi",
+    "meaning": "mệt mỏi",
+    "detail": "(ex.) 忙了一天有点**累**了。(Bận cả ngày hơi mệt rồi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "好吃",
+    "phonetic": "hǎochī",
+    "meaning": "ngon miệng",
+    "detail": "(ex.) 这家店的菜真**好吃**。(Món ăn của quán này thật ngon.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "好看",
+    "phonetic": "hǎokàn",
+    "meaning": "đẹp mắt, hay",
+    "detail": "(ex.) 这个深色主题非常**好看**。(Giao diện tối này rất đẹp mắt.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "没关系",
+    "phonetic": "méi guānxi",
+    "meaning": "không sao đâu",
+    "detail": "(ex.) **没关系**，下次注意就好。(Không sao đâu, lần sau chú ý là được.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "大家",
+    "phonetic": "dàjiā",
+    "meaning": "mọi người",
+    "detail": "(ex.) **大家**早上好！(Chào buổi sáng mọi người!)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "一起",
+    "phonetic": "yìqǐ",
+    "meaning": "cùng nhau",
+    "detail": "(ex.) 我们**一起**努力吧！(Chúng ta cùng nhau cố gắng nhé!)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "走路",
+    "phonetic": "zǒulù",
+    "meaning": "đi bộ",
+    "detail": "(ex.) 我每天早上**走路**去上班。(Mỗi sáng tôi đi bộ đi làm.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "跑步",
+    "phonetic": "pǎobù",
+    "meaning": "chạy bộ",
+    "detail": "(ex.) 他喜欢在公园里**跑步**。(Anh ấy thích chạy bộ trong công viên.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "坐车",
+    "phonetic": "zuòchē",
+    "meaning": "đi xe, ngồi xe",
+    "detail": "(ex.) 从这里**坐车**到机场要半小时。(Từ đây đi xe tới sân bay mất nửa tiếng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "买东西",
+    "phonetic": "mǎi dōngxi",
+    "meaning": "mua đồ, mua sắm",
+    "detail": "(ex.) 周末去超市**买东西**。(Cuối tuần đi siêu thị mua đồ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "喝茶",
+    "phonetic": "hēchá",
+    "meaning": "uống trà",
+    "detail": "(ex.) 请坐下来一起**喝茶**吧。(Mời ngồi xuống cùng uống trà nhé.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "听音乐",
+    "phonetic": "tīng yīnyuè",
+    "meaning": "nghe nhạc",
+    "detail": "(ex.) 休息的时候我喜欢**听音乐**。(Lúc nghỉ ngơi tôi thích nghe nhạc.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "看电影",
+    "phonetic": "kàn diànyǐng",
+    "meaning": "xem phim",
+    "detail": "(ex.) 晚上我们去看**电影**吧。(Tối nay chúng ta đi xem phim nhé.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "打电话",
+    "phonetic": "dǎ diànhuà",
+    "meaning": "gọi điện thoại",
+    "detail": "(ex.) 有急事请给我**打电话**。(Có việc gấp xin hãy gọi điện cho tôi.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "发短信",
+    "phonetic": "fā duǎnxìn",
+    "meaning": "gửi tin nhắn",
+    "detail": "(ex.) 系统已经给你**发短信**了。(Hệ thống đã gửi tin nhắn cho bạn rồi.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "忘记",
+    "phonetic": "wàngjì",
+    "meaning": "quên",
+    "detail": "(ex.) 别**忘记**每天复习十个单词。(Đừng quên ôn tập 10 từ vựng mỗi ngày.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "记得",
+    "phonetic": "jìde",
+    "meaning": "nhớ",
+    "detail": "(ex.) 我还**记得**我们第一次见面的地方。(Tôi vẫn nhớ nơi lần đầu chúng ta gặp nhau.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "告诉",
+    "phonetic": "gàosu",
+    "meaning": "nói cho biết, báo cho",
+    "detail": "(ex.) 请**告诉**我你的决定。(Xin hãy cho tôi biết quyết định của bạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "回答",
+    "phonetic": "huídá",
+    "meaning": "trả lời",
+    "detail": "(ex.) 请认真**回答**这个问题。(Xin hãy trả lời nghiêm túc câu hỏi này.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "介绍",
+    "phonetic": "jièshào",
+    "meaning": "giới thiệu",
+    "detail": "(ex.) 我来给大家**介绍**一下新功能。(Tôi xin giới thiệu với mọi người tính năng mới.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "欢迎",
+    "phonetic": "huānyíng",
+    "meaning": "hoan nghênh, chào đón",
+    "detail": "(ex.) **欢迎**使用我们的学习软件！(Chào mừng sử dụng phần mềm học tập của chúng tôi!)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "快",
+    "phonetic": "kuài",
+    "meaning": "nhanh",
+    "detail": "(ex.) 这个软件运行速度非常**快**。(Phần mềm này chạy tốc độ rất nhanh.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "慢",
+    "phonetic": "màn",
+    "meaning": "chậm",
+    "detail": "(ex.) 请说**慢**一点，我听不太懂。(Xin hãy nói chậm một chút, tôi nghe chưa rõ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "近",
+    "phonetic": "jìn",
+    "meaning": "gần",
+    "detail": "(ex.) 地铁站离我家很**近**。(Ga tàu điện ngầm rất gần nhà tôi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "远",
+    "phonetic": "yuǎn",
+    "meaning": "xa",
+    "detail": "(ex.) 机场离市中心有点**远**。(Sân bay hơi xa trung tâm thành phố một chút.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "干净",
+    "phonetic": "gānjìng",
+    "meaning": "sạch sẽ",
+    "detail": "(ex.) 界面设计非常**干净**整洁。(Thiết kế giao diện vô cùng sạch sẽ gọn gàng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "站",
+    "phonetic": "zhàn",
+    "meaning": "đứng / trạm, bến",
+    "detail": "(ex.) 请在公交车**站**等我一下。(Xin hãy đợi tôi một lát ở trạm xe buýt.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "坐",
+    "phonetic": "zuò",
+    "meaning": "ngồi",
+    "detail": "(ex.) 请**坐**，喝杯水休息一下。(Mời ngồi, uống cốc nước nghỉ ngơi một chút.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "停",
+    "phonetic": "tíng",
+    "meaning": "dừng lại",
+    "detail": "(ex.) 车在门口**停**了下来。(Xe dừng lại ngay trước cửa.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "过马路",
+    "phonetic": "guò mǎlù",
+    "meaning": "qua đường",
+    "detail": "(ex.) **过马路**的时候要注意看车。(Lúc qua đường cần chú ý nhìn xe.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "洗手",
+    "phonetic": "xǐshǒu",
+    "meaning": "rửa tay",
+    "detail": "(ex.) 吃饭以前要记得**洗手**。(Trước khi ăn cơm phải nhớ rửa tay.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "打扫",
+    "phonetic": "dǎsǎo",
+    "meaning": "quét dọn, dọn dẹp",
+    "detail": "(ex.) 周末我们在家一起**打扫**房间。(Cuối tuần chúng tôi ở nhà cùng dọn dẹp phòng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "洗衣服",
+    "phonetic": "xǐ yīfu",
+    "meaning": "giặt quần áo",
+    "detail": "(ex.) 今天阳光很好，适合**洗衣服**。(Hôm nay nắng rất đẹp, thích hợp giặt quần áo.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "做饭",
+    "phonetic": "zuòfàn",
+    "meaning": "nấu cơm, nấu ăn",
+    "detail": "(ex.) 妈妈每天晚上都会按时**做饭**。(Mỗi tối mẹ đều nấu cơm đúng giờ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "练习",
+    "phonetic": "liànxí",
+    "meaning": "luyện tập",
+    "detail": "(ex.) 每天坚持**练习**听力和口语。(Mỗi ngày kiên trì luyện tập nghe và nói.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "提问",
+    "phonetic": "tíwèn",
+    "meaning": "đặt câu hỏi",
+    "detail": "(ex.) 课堂上欢迎大家随时**提问**。(Trong lớp học hoan nghênh mọi người đặt câu hỏi bất cứ lúc nào.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "结束",
+    "phonetic": "jiéshù",
+    "meaning": "kết thúc",
+    "detail": "(ex.) 会议将在下午五点准时**结束**。(Cuộc họp sẽ kết thúc đúng 5 giờ chiều.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "开心",
+    "phonetic": "kāixīn",
+    "meaning": "vui vẻ",
+    "detail": "(ex.) 看到学习进步心里特别**开心**。(Thấy việc học tiến bộ trong lòng đặc biệt vui vẻ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "安静",
+    "phonetic": "ānjìng",
+    "meaning": "yên tĩnh",
+    "detail": "(ex.) 晚上这里非常**安静**，适合看书。(Buổi tối ở đây rất yên tĩnh, thích hợp đọc sách.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "热闹",
+    "phonetic": "rènao",
+    "meaning": "náo nhiệt, đông vui",
+    "detail": "(ex.) 节日的街道上非常**热闹**。(Trên đường phố ngày lễ vô cùng náo nhiệt.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "热情",
+    "phonetic": "rèqíng",
+    "meaning": "nhiệt tình",
+    "detail": "(ex.) 当地人对游客非常**热情**。(Người dân địa phương rất nhiệt tình với du khách.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "容易",
+    "phonetic": "róngyì",
+    "meaning": "dễ dàng",
+    "detail": "(ex.) 用卡片记忆单词非常**容易**。(Ghi nhớ từ vựng bằng thẻ rất dễ dàng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "难",
+    "phonetic": "nán",
+    "meaning": "khó",
+    "detail": "(ex.) 只要肯学，再**难**也能学会。(Chỉ cần chịu học thì khó mấy cũng học được.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "晴天",
+    "phonetic": "qíngtiān",
+    "meaning": "trời nắng đẹp",
+    "detail": "(ex.) 明天是个适合出门的**晴天**。(Ngày mai là một ngày nắng đẹp thích hợp ra ngoài.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "下雨",
+    "phonetic": "xiàyǔ",
+    "meaning": "trời mưa",
+    "detail": "(ex.) 外面**下雨**了，记得带雨伞。(Bên ngoài trời mưa rồi, nhớ mang theo ô.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "身体",
+    "phonetic": "shēntǐ",
+    "meaning": "sức khỏe, cơ thể",
+    "detail": "(ex.) 工作再忙也要注意保护**身体**。(Công việc bận mấy cũng phải chú ý giữ gìn sức khỏe.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "见面",
+    "phonetic": "jiànmiàn",
+    "meaning": "gặp mặt",
+    "detail": "(ex.) 我们明天下午在咖啡店**见面**吧。(Chiều mai chúng ta gặp mặt ở quán cà phê nhé.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "卖",
+    "phonetic": "mài",
+    "meaning": "bán",
+    "detail": "(ex.) 这家店专门**卖**最新款的手机。(Cửa hàng này chuyên bán điện thoại mẫu mới nhất.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "住",
+    "phonetic": "zhù",
+    "meaning": "ở, sinh sống",
+    "detail": "(ex.) 我和家人一起**住**在河内。(Tôi sống cùng gia đình ở Hà Nội.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "切",
+    "phonetic": "qiē",
+    "meaning": "cắt, thái",
+    "detail": "(ex.) 用刀把苹果**切**成小块。(Dùng dao cắt táo thành từng miếng nhỏ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "贴",
+    "phonetic": "tiē",
+    "meaning": "dán",
+    "detail": "(ex.) 把学习计划**贴**在书桌前面。(Dán kế hoạch học tập ở trước bàn học.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "按",
+    "phonetic": "àn",
+    "meaning": "ấn, bấm",
+    "detail": "(ex.) **按**一下这个按钮就能开始游戏。(Bấm một cái vào nút này là có thể bắt đầu trò chơi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "拉",
+    "phonetic": "lā",
+    "meaning": "kéo",
+    "detail": "(ex.) 向下**拉**动屏幕刷新数据。(Kéo màn hình xuống dưới để làm mới dữ liệu.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "关灯",
+    "phonetic": "guāndēng",
+    "meaning": "tắt đèn",
+    "detail": "(ex.) 睡觉之前记得把房间**关灯**。(Trước khi đi ngủ nhớ tắt đèn phòng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "开灯",
+    "phonetic": "kāidēng",
+    "meaning": "bật đèn",
+    "detail": "(ex.) 屋里太暗了，请帮忙**开灯**。(Trong phòng tối quá, xin hãy bật đèn giúp.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "着急",
+    "phonetic": "zháojí",
+    "meaning": "vội vàng, lo lắng",
+    "detail": "(ex.) 别**着急**，慢慢来一定能学会。(Đừng vội, cứ từ từ nhất định sẽ học được.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "休息",
+    "phonetic": "xiūxi",
+    "meaning": "nghỉ ngơi",
+    "detail": "(ex.) 学习半小时后起来**休息**五分钟。(Sau khi học nửa tiếng thì đứng dậy nghỉ ngơi 5 phút.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "叫",
+    "phonetic": "jiào",
+    "meaning": "gọi, tên là",
+    "detail": "(ex.) 这个学习软件**叫** VocabLock。(Phần mềm học tập này tên là VocabLock.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "展示",
+    "phonetic": "zhǎnshì",
+    "meaning": "hiển thị, trưng bày",
+    "detail": "(ex.) 锁屏组件会自动**展示**新单词。(Widget màn hình khóa sẽ tự động hiển thị từ mới.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "穿",
+    "phonetic": "chuān",
+    "meaning": "mặc (quần áo), đi (giày)",
+    "detail": "(ex.) 今天有点冷，多**穿**一件衣服。(Hôm nay hơi lạnh, mặc thêm một chiếc áo nhé.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "脱",
+    "phonetic": "tuō",
+    "meaning": "cởi (quần áo, giày)",
+    "detail": "(ex.) 进门前请先**脱**鞋。(Trước khi vào cửa xin hãy cởi giày.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "重",
+    "phonetic": "zhòng",
+    "meaning": "nặng",
+    "detail": "(ex.) 这个箱子非常**重**，我搬不动。(Chiếc hộp này rất nặng, tôi bê không nổi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "轻",
+    "phonetic": "qīng",
+    "meaning": "nhẹ",
+    "detail": "(ex.) 这台新笔记本电脑非常**轻**。(Chiếc laptop mới này vô cùng nhẹ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "宽",
+    "phonetic": "kuān",
+    "meaning": "rộng",
+    "detail": "(ex.) 这条马路又**宽**又干净。(Con đường này vừa rộng vừa sạch sẽ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "窄",
+    "phonetic": "zhǎi",
+    "meaning": "hẹp, chật",
+    "detail": "(ex.) 这条小巷子有点**窄**。(Con ngõ nhỏ này hơi hẹp một chút.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "生病",
+    "phonetic": "shēngbìng",
+    "meaning": "bị ốm",
+    "detail": "(ex.) 注意天气变化，千万别**生病**了。(Chú ý thời tiết thay đổi, đừng để bị ốm nhé.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "唱歌",
+    "phonetic": "chànggē",
+    "meaning": "hát",
+    "detail": "(ex.) 她很喜欢和朋友们一起**唱歌**。(Cô ấy rất thích cùng bạn bè ca hát.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "跳舞",
+    "phonetic": "tiàowǔ",
+    "meaning": "nhảy, khiêu vũ",
+    "detail": "(ex.) 周末晚会上大家开心地**跳舞**。(Trong buổi tiệc cuối tuần mọi người vui vẻ khiêu vũ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "画画",
+    "phonetic": "huàhuà",
+    "meaning": "vẽ tranh",
+    "detail": "(ex.) 弟弟正在用平板电脑**画画**。(Em trai đang dùng máy tính bảng vẽ tranh.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "拍照",
+    "phonetic": "pāizhào",
+    "meaning": "chụp ảnh",
+    "detail": "(ex.) 用手机**拍照**保存重要资料。(Dùng điện thoại chụp ảnh lưu lại tài liệu quan trọng.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "找",
+    "phonetic": "zhǎo",
+    "meaning": "tìm, tìm kiếm",
+    "detail": "(ex.) 我正在**找**一本好用的外语词典。(Tôi đang tìm một cuốn từ điển ngoại ngữ dễ dùng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "坏",
+    "phonetic": "huài",
+    "meaning": "hỏng, xấu",
+    "detail": "(ex.) 旧手机的电池已经**坏**了。(Pin của chiếc điện thoại cũ đã hỏng rồi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "换",
+    "phonetic": "huàn",
+    "meaning": "đổi, thay thế",
+    "detail": "(ex.) 你可以随时在设置里**换**一个语言。(Bạn có thể đổi sang ngôn ngữ khác bất cứ lúc nào trong cài đặt.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "亮",
+    "phonetic": "liàng",
+    "meaning": "sáng",
+    "detail": "(ex.) 白天阳光照进来，房间非常**亮**。(Ban ngày ánh nắng chiếu vào, căn phòng rất sáng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "黑",
+    "phonetic": "hēi",
+    "meaning": "tối, màu đen",
+    "detail": "(ex.) 晚上开启**黑**色主题更加保护眼睛。(Buổi tối bật giao diện tối giúp bảo vệ mắt hơn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "甜",
+    "phonetic": "tián",
+    "meaning": "ngọt",
+    "detail": "(ex.) 这个西瓜又新鲜又**甜**。(Quả dưa hấu này vừa tươi vừa ngọt.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "辣",
+    "phonetic": "là",
+    "meaning": "cay",
+    "detail": "(ex.) 四川菜通常比较**辣**，但是很香。(Món ăn Tứ Xuyên thường khá cay nhưng rất thơm.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "咸",
+    "phonetic": "xián",
+    "meaning": "mặn",
+    "detail": "(ex.) 今天的汤稍微有点**咸**。(Món canh hôm nay hơi mặn một chút.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "热",
+    "phonetic": "rè",
+    "meaning": "nóng",
+    "detail": "(ex.) 夏天中午外面特别**热**。(Buổi trưa mùa hè bên ngoài đặc biệt nóng.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "冷",
+    "phonetic": "lěng",
+    "meaning": "lạnh",
+    "detail": "(ex.) 冬天早上起床感觉有点**冷**。(Sáng mùa đông thức dậy cảm thấy hơi lạnh.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "暖和",
+    "phonetic": "nuǎnhuo",
+    "meaning": "ấm áp",
+    "detail": "(ex.) 春天来了，天气渐渐变得**暖和**起来。(Mùa xuân tới rồi, thời tiết dần trở nên ấm áp.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "凉快",
+    "phonetic": "liángkuai",
+    "meaning": "mát mẻ",
+    "detail": "(ex.) 晚上吹着微风非常**凉快**。(Buổi tối gió thổi nhẹ vô cùng mát mẻ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "饿",
+    "phonetic": "è",
+    "meaning": "đói bụng",
+    "detail": "(ex.) 忙到下午两点才觉得有点**饿**。(Bận tới 2 giờ chiều mới thấy hơi đói bụng.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "渴",
+    "phonetic": "kě",
+    "meaning": "khát nước",
+    "detail": "(ex.) 跑完步之后特别**渴**，想喝冰水。(Sau khi chạy bộ xong đặc biệt khát nước, muốn uống nước đá.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "聪明",
+    "phonetic": "cōngming",
+    "meaning": "thông minh",
+    "detail": "(ex.) 用碎片时间背单词是一个**聪明**的方法。(Dùng thời gian rảnh rỗi học từ vựng là một cách thông minh.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "认真",
+    "phonetic": "rènzhēn",
+    "meaning": "nghiêm túc, chăm chỉ",
+    "detail": "(ex.) 他对待每一项工作都非常**认真**。(Anh ấy đối với mỗi công việc đều vô cùng nghiêm túc.)",
+    "category": "Cơ bản"
   }
 ]

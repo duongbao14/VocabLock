@@ -23,3 +23,103 @@
 협력하다 | hyeomnyeokhada | hợp tác | (ex.) 두 팀이 서로 **협력하다**。(Hai nhóm hợp tác lẫn nhau.) | Công việc
 달성하다 | dalseonghada | đạt được | (ex.) 일일 학습 목표를 **달성하다**。(Đạt được mục tiêu học tập hàng ngày.) | Công việc
 추천하다 | chucheonhada | gợi ý, đề cử | (ex.) 이 앱을 친구에게 **추천하다**。(Giới thiệu ứng dụng này cho bạn bè.) | Giao tiếp
+면접 | myeonjeop | buổi phỏng vấn | (ex.) 내일 오전 열 시에 **면접**이 있어요。(10 giờ sáng mai có buổi phỏng vấn.) | Công việc
+이력서 | iryeokseo | sơ yếu lý lịch, CV | (ex.) **이력서**를 온라인으로 제출하다。(Nộp CV trực tuyến.) | Công việc
+월급 | wolgeup | lương tháng | (ex.) 매달 이십오 일에 **월급**을 받다。(Nhận lương tháng vào ngày 25 hàng tháng.) | Công việc
+출장 | chuljang | đi công tác | (ex.) 다음 주에 부산으로 **출장**을 가다。(Tuần tới đi công tác Busan.) | Công việc
+야근 | yageun | làm đêm, tăng ca | (ex.) 마감일 때문에 오늘 **야근**을 해요。(Vì hạn chót nên hôm nay tăng ca.) | Công việc
+부서 | buseo | phòng ban, bộ phận | (ex.) 다른 **부서**와 긴밀히 협력하다。(Hợp tác chặt chẽ với phòng ban khác.) | Công việc
+직장 | jikjang | nơi làm việc, công sở | (ex.) **직장** 분위기가 아주 좋습니다。(Bầu không khí nơi làm việc rất tốt.) | Công việc
+동료 | dongnyo | đồng nghiệp | (ex.) **동료**들과 점심을 함께 먹다。(Ăn trưa cùng các đồng nghiệp.) | Công việc
+상사 | sangsa | cấp trên | (ex.) **상사**에게 업무 결과를 보고하다。(Báo cáo kết quả công việc cho cấp trên.) | Công việc
+고객 | gogaek | khách hàng | (ex.) **고객** 문의에 친절하게 답하다。(Trả lời thắc mắc của khách hàng niềm nở.) | Công việc
+주문 | jumun | đơn đặt hàng | (ex.) 새 **주문**이 들어왔습니다。(Có đơn đặt hàng mới gửi tới.) | Công việc
+배송 | baesong | giao hàng, vận chuyển | (ex.) 당일 **배송** 서비스를 제공하다。(Cung cấp dịch vụ giao hàng trong ngày.) | Công việc
+환불 | hwanbul | hoàn tiền | (ex.) 조건에 따라 전액 **환불**이 가능하다。(Có thể hoàn tiền toàn bộ theo điều kiện.) | Công việc
+교환 | gyohwan | đổi trả, trao đổi | (ex.) 새 제품으로 **교환**해 드리겠습니다。(Chúng tôi sẽ đổi sang sản phẩm mới cho bạn.) | Công việc
+할인 | harin | giảm giá, chiết khấu | (ex.) 회원에게 십 퍼센트 **할인**을 해주다。(Giảm giá 10% cho hội viên.) | Giao tiếp
+예약 | yeyak | đặt trước | (ex.) 식당 자리를 미리 **예약**하다。(Đặt trước chỗ ở nhà hàng.) | Giao tiếp
+취소 | chwiso | hủy bỏ | (ex.) 일정을 갑자기 **취소**하다。(Đột ngột hủy bỏ lịch trình.) | Giao tiếp
+변경 | byeongyeong | thay đổi | (ex.) 비밀번호를 주기적으로 **변경**하다。(Thay đổi mật khẩu định kỳ.) | Công việc
+집중하다 | jipjunghada | tập trung | (ex.) 한 가지 일에 깊이 **집중하다**。(Tập trung sâu vào một công việc.) | Học thuật
+포기하다 | pogihada | từ bỏ | (ex.) 끝까지 절대 **포기하다** 말아요。(Tuyệt đối đừng từ bỏ cho đến phút cuối.) | Cơ bản
+영수증 | yeongsujeung | hóa đơn, biên lai | (ex.) 계산 후 **영수증**을 꼭 챙기세요。(Sau khi thanh toán hãy giữ lại hóa đơn.) | Công việc
+계좌 | gyejwa | tài khoản ngân hàng | (ex.) 은행 **계좌** 번호를 확인하다。(Kiểm tra số tài khoản ngân hàng.) | Công việc
+이체 | iche | chuyển khoản | (ex.) 모바일로 즉시 **이체**가 가능하다。(Có thể chuyển khoản ngay lập tức bằng điện thoại.) | Công việc
+잔액 | janaek | số dư tài khoản | (ex.) 통장 **잔액**을 조회하다。(Tra cứu số dư sổ tài khoản.) | Công việc
+입금 | ipgeum | nộp tiền, tiền vào | (ex.) **입금** 확인 후 바로 발송합니다。(Gửi hàng ngay sau khi xác nhận tiền vào.) | Công việc
+출금 | chulgeum | rút tiền, tiền ra | (ex.) 현금 인출기에서 **출금**하다。(Rút tiền tại cây ATM.) | Công việc
+비용 | biyong | chi phí | (ex.) 서버 운영 **비용**을 절감하다。(Cắt giảm chi phí vận hành máy chủ.) | Công việc
+예산 | yesan | ngân sách | (ex.) 올해 마케팅 **예산**을 배정하다。(Phân bổ ngân sách tiếp thị năm nay.) | Công việc
+이익 | iik | lợi ích, lợi nhuận | (ex.) 회사의 순**이익**이 증가했다。(Lợi nhuận ròng của công ty đã tăng.) | Công việc
+손해 | sonhae | thiệt hại, thua lỗ | (ex.) 큰 **손해**를 입지 않도록 주의하다。(Chú ý để không chịu thiệt hại lớn.) | Công việc
+규칙 | gyuchik | quy tắc | (ex.) 기본 **규칙**을 잘 지키다。(Tuân thủ tốt các quy tắc cơ bản.) | Cơ bản
+조건 | jogeon | điều kiện | (ex.) 계약 **조건**을 꼼꼼히 살피다。(Xem xét kỹ lưỡng điều kiện hợp đồng.) | Công việc
+서비스 | seobiseu | dịch vụ | (ex.) 고객 **서비스** 품질을 높이다。(Nâng cao chất lượng dịch vụ khách hàng.) | Công việc
+기술 | gisul | kỹ thuật, công nghệ | (ex.) 최신 IT **기술**을 배우다。(Học công nghệ thông tin mới nhất.) | Học thuật
+개발 | gaebal | phát triển (phần mềm) | (ex.) 새로운 앱을 **개발**하고 있어요。(Tôi đang phát triển một ứng dụng mới.) | Công việc
+디자인 | dijain | thiết kế | (ex.) 화면 **디자인**이 깔끔하고 보기 좋다。(Thiết kế màn hình gọn gàng và dễ nhìn.) | Công việc
+품질 | pumjil | chất lượng | (ex.) **품질** 관리에 최선을 다하다。(Dốc hết sức vào quản lý chất lượng.) | Công việc
+만족하다 | manjokhada | hài lòng | (ex.) 결과에 매우 **만족하다**。(Rất hài lòng với kết quả.) | Giao tiếp
+부족하다 | bujokhada | thiếu, chưa đủ | (ex.) 시간이 조금 **부족하다**。(Thời gian hơi thiếu một chút.) | Cơ bản
+충분하다 | chungbunhada | đầy đủ, dư dả | (ex.) 준비할 시간이 **충분하다**。(Thời gian chuẩn bị rất đầy đủ.) | Cơ bản
+안내하다 | annaehada | hướng dẫn, chỉ dẫn | (ex.) 고객에게 이용 방법을 **안내하다**。(Hướng dẫn cách sử dụng cho khách hàng.) | Công việc
+소개하다 | sogaehada | giới thiệu | (ex.) 새로운 기능을 팀원들에게 **소개하다**。(Giới thiệu tính năng mới cho các thành viên.) | Giao tiếp
+초대하다 | chodaehada | mời | (ex.) 집들이에 동료를 **초대하다**。(Mời đồng nghiệp tới dự tiệc tân gia.) | Giao tiếp
+응원하다 | eungwonhada | cổ vũ, ủng hộ | (ex.) 새로운 도전을 진심으로 **응원하다**。(Chân thành ủng hộ thử thách mới.) | Giao tiếp
+사과하다 | sagwahada | xin lỗi | (ex.) 실수에 대해 정중히 **사과하다**。(Trịnh trọng xin lỗi về sai sót.) | Giao tiếp
+허락하다 | heorakhada | cho phép | (ex.) 관리자가 접근 권한을 **허락하다**。(Quản lý cho phép quyền truy cập.) | Công việc
+금지하다 | geumjihada | nghiêm cấm | (ex.) 무단 복제를 엄격히 **금지하다**。(Nghiêm cấm nghiêm ngặt việc sao chép trái phép.) | Công việc
+주의하다 | juuihada | chú ý, cẩn trọng | (ex.) 비밀번호 입력 시 오타에 **주의하다**。(Cẩn trọng tránh gõ nhầm khi nhập mật khẩu.) | Cơ bản
+경고하다 | gyeonggohada | cảnh báo | (ex.) 만기일 전에 알림으로 **경고하다**。(Cảnh báo bằng thông báo trước ngày đến hạn.) | Công việc
+고장 | gojang | sự hỏng hóc | (ex.) 기기 **고장** 시 즉시 점검해 드립니다。(Kiểm tra ngay lập tức khi thiết bị hỏng hóc.) | Công việc
+수리하다 | surihada | sửa chữa | (ex.) 액정을 빠르게 **수리하다**。(Sửa chữa màn hình nhanh chóng.) | Công việc
+저장하다 | jeojanghada | lưu trữ | (ex.) 모든 단어를 데이터베이스에 **저장하다**。(Lưu trữ toàn bộ từ vựng vào cơ sở dữ liệu.) | Công việc
+삭제하다 | sakjehada | xóa bỏ | (ex.) 필요 없는 항목을 **삭제하다**。(Xóa bỏ mục không cần thiết.) | Công việc
+업데이트 | eopdeiteu | cập nhật | (ex.) 최신 버전으로 앱을 **업데이트**하다。(Cập nhật ứng dụng lên phiên bản mới nhất.) | Công việc
+등록하다 | deungnokhada | đăng ký | (ex.) 새 단어를 직접 **등록하다**。(Trực tiếp đăng ký từ vựng mới.) | Công việc
+설정하다 | seoljeonghada | cài đặt, thiết lập | (ex.) 알림 시간을 원하는 대로 **설정하다**。(Cài đặt giờ thông báo theo ý muốn.) | Công việc
+비교하다 | bigyohada | so sánh | (ex.) 여러 조건을 꼼꼼히 **비교하다**。(So sánh kỹ lưỡng nhiều điều kiện.) | Học thuật
+평가하다 | pyeonggahada | đánh giá | (ex.) 학습 성취도를 스스로 **평가하다**。(Tự đánh giá mức độ hoàn thành học tập.) | Học thuật
+유지하다 | yujihada | duy trì | (ex.) 연속 학습 기록을 꾸준히 **유지하다**。(Duy trì đều đặn chuỗi ngày học liên tục.) | Cơ bản
+개선하다 | gaeseonhada | cải thiện | (ex.) 사용자 피드백을 반영해 **개선하다**。(Cải thiện dựa trên phản hồi của người dùng.) | Công việc
+접수하다 | jeopsuhada | tiếp nhận (hồ sơ, đơn) | (ex.) 온라인으로 신청서를 **접수하다**。(Tiếp nhận đơn đăng ký trực tuyến.) | Công việc
+절차 | jeolcha | thủ tục, quy trình | (ex.) 가입 **절차**가 매우 간단합니다。(Thủ tục đăng ký vô cùng đơn giản.) | Công việc
+서류 | seoryu | tài liệu, giấy tờ | (ex.) 필요한 **서류**를 미리 준비하다。(Chuẩn bị trước các giấy tờ cần thiết.) | Công việc
+제출하다 | jechulhada | nộp, đệ trình | (ex.) 마감일 전에 보고서를 **제출하다**。(Nộp báo cáo trước hạn chót.) | Công việc
+기한 | gihan | thời hạn, hạn chót | (ex.) 납부 **기한**을 꼭 지켜 주세요。(Xin hãy giữ đúng thời hạn thanh toán.) | Công việc
+연장하다 | yeonjanghada | gia hạn, kéo dài | (ex.) 계약 기간을 일 년 **연장하다**。(Gia hạn thời hạn hợp đồng thêm 1 năm.) | Công việc
+해지하다 | haejihada | hủy hợp đồng / dịch vụ | (ex.) 사용하지 않는 구독을 **해지하다**。(Hủy gói đăng ký không sử dụng.) | Công việc
+보증서 | bojeungseo | phiếu bảo hành | (ex.) 제품 **보증서**를 잘 보관하다。(Bảo quản kỹ phiếu bảo hành sản phẩm.) | Công việc
+재고 | jaego | hàng tồn kho | (ex.) 창고 **재고** 수량을 실시간으로 확인하다。(Kiểm tra số lượng tồn kho theo thời gian thực.) | Công việc
+발송하다 | balsonghada | gửi đi, xuất hàng | (ex.) 확인 후 즉시 알림을 **발송하다**。(Gửi thông báo ngay sau khi xác nhận.) | Công việc
+연결하다 | yeongyeolhada | kết nối | (ex.) 서버와 데이터베이스를 **연결하다**。(Kết nối máy chủ với cơ sở dữ liệu.) | Công việc
+해제하다 | haejehada | gỡ bỏ, mở khóa | (ex.) 잠금 상태를 원격으로 **해제하다**。(Mở khóa trạng thái từ xa.) | Công việc
+제한하다 | jehanhada | giới hạn, hạn chế | (ex.) 무단 접근을 철저히 **제한하다**。(Hạn chế triệt để truy cập trái phép.) | Công việc
+검색하다 | geomsaekhada | tìm kiếm, tra cứu | (ex.) 원하는 단어를 빠르게 **검색하다**。(Tìm kiếm nhanh từ vựng mong muốn.) | Công việc
+표시하다 | pyosihada | hiển thị, biểu thị | (ex.) 잠금 화면에 오늘의 단어를 **표시하다**。(Hiển thị từ vựng hôm nay trên màn hình khóa.) | Công việc
+공유하다 | gongyuhada | chia sẻ | (ex.) 팀원들과 작업 진행 상황을 **공유하다**。(Chia sẻ tiến độ công việc với thành viên nhóm.) | Công việc
+기록하다 | girokhada | ghi chép, lưu lại | (ex.) 모든 입출금 내역을 **기록하다**。(Ghi chép lại toàn bộ lịch sử thu chi.) | Công việc
+자동 | jadong | tự động | (ex.) 백업이 매일 **자동**으로 실행된다。(Sao lưu được chạy tự động mỗi ngày.) | Công việc
+수동 | sudong | thủ công | (ex.) 필요할 때는 **수동**으로도 동기화할 수 있다。(Khi cần cũng có thể đồng bộ thủ công.) | Công việc
+확인서 | hwaginseo | giấy xác nhận | (ex.) 이체 **확인서**를 파일로 저장하다。(Lưu giấy xác nhận chuyển khoản thành tệp.) | Công việc
+지점 | jijeom | chi nhánh | (ex.) 다음 달에 새 **지점**을 오픈할 예정입니다。(Dự kiến tháng tới sẽ khai trương chi nhánh mới.) | Công việc
+본사 | bonsa | trụ sở chính | (ex.) **본사**에서 중요한 공지사항이 내려왔다。(Thông báo quan trọng được gửi xuống từ trụ sở chính.) | Công việc
+영업 | yeongeom | kinh doanh, bán hàng | (ex.) **영업**팀이 이번 달 목표를 초과 달성했다。(Đội kinh doanh đã vượt chỉ tiêu tháng này.) | Công việc
+경리 | gyeongni | kế toán | (ex.) **경리** 부서에서 매일 입금 내역을 정산한다。(Bộ phận kế toán đối soát lịch sử tiền vào mỗi ngày.) | Công việc
+인사 | insa | nhân sự, chào hỏi | (ex.) **인사**팀에서 신입 사원 면접을 진행한다。(Phòng nhân sự tiến hành phỏng vấn nhân viên mới.) | Công việc
+채용 | chaeyong | tuyển dụng | (ex.) 능력 있는 개발자를 상시 **채용**하고 있다。(Đang tuyển dụng thường xuyên các lập trình viên giỏi.) | Công việc
+연수 | yeonsu | đào tạo, tu nghiệp | (ex.) 신입 직원들은 일주일간 직무 **연수**를 받는다。(Nhân viên mới tham gia khóa đào tạo nghiệp vụ 1 tuần.) | Công việc
+승진 | seungjin | thăng chức | (ex.) 업무 성과를 인정받아 팀장으로 **승진**했다。(Được ghi nhận thành tích nên đã thăng chức trưởng nhóm.) | Công việc
+퇴직 | toejik | nghỉ việc, nghỉ hưu | (ex.) 개인 사업 준비를 위해 회사를 **퇴직**하다。(Nghỉ việc ở công ty để chuẩn bị kinh doanh riêng.) | Công việc
+휴가 | hyuga | kỳ nghỉ phép | (ex.) 여름 **휴가**를 내고 가족과 여행을 다녀왔다。(Xin nghỉ phép hè và đi du lịch cùng gia đình.) | Công việc
+지각 | jigak | đi muộn | (ex.) 교통 체증 때문에 회사에 **지각**하지 않도록 일찍 출발하다。(Xuất phát sớm để không đi làm muộn vì tắc đường.) | Công việc
+조퇴 | jotoe | về sớm | (ex.) 병원 진료 때문에 오후에 **조퇴**를 신청하다。(Xin về sớm buổi chiều vì đi khám bệnh.) | Công việc
+결석 | gyeolseok | vắng mặt | (ex.) 사유 없이 수업에 **결석**하면 안 된다。(Không được vắng mặt buổi học mà không có lý do.) | Học thuật
+출석 | chulseok | có mặt, điểm danh | (ex.) 매일 앱에 접속해 **출석** 체크를 완료하다。(Mỗi ngày vào ứng dụng hoàn thành điểm danh.) | Cơ bản
+회의록 | hoeuirok | biên bản cuộc họp | (ex.) 회의가 끝나자마자 **회의록**을 정리해 공유하다。(Ngay khi họp xong liền tổng hợp biên bản để chia sẻ.) | Công việc
+견적서 | gyeonjeokseo | bảng báo giá | (ex.) 고객 요청에 맞춰 상세 **견적서**를 발송하다。(Gửi bảng báo giá chi tiết theo yêu cầu khách hàng.) | Công việc
+납품서 | nappumseo | phiếu giao hàng | (ex.) 물품 전달 시 **납품서**에 확인 서명을 받다。(Nhận chữ ký xác nhận trên phiếu giao hàng khi bàn giao.) | Công việc
+거래처 | georaecheo | đối tác, khách hàng giao dịch | (ex.) 주요 **거래처**와 장기 공급 계약을 맺다。(Ký hợp đồng cung ứng dài hạn với đối tác chính.) | Công việc
+매출 | maechul | doanh thu, doanh số | (ex.) 자동화 도입 이후 월 **매출**이 크게 늘었다。(Sau khi áp dụng tự động hóa, doanh thu tháng tăng mạnh.) | Công việc
+지출 | jichul | chi tiêu, khoản chi | (ex.) 불필요한 고정 **지출**을 줄여 수익성을 높이다。(Cắt giảm chi tiêu cố định không cần thiết để tăng lợi nhuận.) | Công việc

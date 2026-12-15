@@ -173,5 +173,698 @@
     "meaning": "đóng góp, cống hiến",
     "detail": "(ex.) 회사 발전에 크게 **기여하다**。(Đóng góp lớn cho sự phát triển của công ty.)",
     "category": "Công việc"
+  },
+  {
+    "word": "자산",
+    "phonetic": "jasan",
+    "meaning": "tài sản",
+    "detail": "(ex.) 디지털 **자산**을 안전하게 보호하다。(Bảo vệ tài sản số an toàn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "부채",
+    "phonetic": "buchae",
+    "meaning": "khoản nợ, nợ phải trả",
+    "detail": "(ex.) 기업의 **부채** 비율을 낮추다。(Giảm tỷ lệ nợ của doanh nghiệp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "담보",
+    "phonetic": "dambo",
+    "meaning": "tài sản thế chấp",
+    "detail": "(ex.) 기기를 **담보**로 대출을 진행하다。(Tiến hành cho vay thế chấp bằng thiết bị.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "대출",
+    "phonetic": "daechul",
+    "meaning": "khoản vay, cho vay",
+    "detail": "(ex.) 온라인 **대출** 신청을 승인하다。(Phê duyệt đơn đăng ký vay trực tuyến.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "심사",
+    "phonetic": "simsa",
+    "meaning": "thẩm định, xét duyệt",
+    "detail": "(ex.) 서류 **심사**가 신속하게 완료되었다。(Thẩm định hồ sơ đã hoàn tất nhanh chóng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "연체",
+    "phonetic": "yeonche",
+    "meaning": "quá hạn thanh toán",
+    "detail": "(ex.) **연체** 없이 매달 제때 납부하다。(Thanh toán đúng hạn hàng tháng không quá hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "상환",
+    "phonetic": "sanghwan",
+    "meaning": "hoàn trả, trả nợ",
+    "detail": "(ex.) 분할 **상환** 계획을 세우다。(Lập kế hoạch trả góp từng kỳ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "수수료",
+    "phonetic": "susuryo",
+    "meaning": "phí dịch vụ, hoa hồng",
+    "detail": "(ex.) 이체 **수수료**가 완전히 무료입니다。(Phí chuyển khoản hoàn toàn miễn phí.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "투명성",
+    "phonetic": "tumyeongseong",
+    "meaning": "tính minh bạch",
+    "detail": "(ex.) 거래의 **투명성**을 확보하다。(Đảm bảo tính minh bạch của giao dịch.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "규정",
+    "phonetic": "gyujeong",
+    "meaning": "quy định",
+    "detail": "(ex.) 내부 보안 **규정**을 철저히 지키다。(Tuân thủ nghiêm ngặt quy định bảo mật nội bộ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "준수하다",
+    "phonetic": "junsuhada",
+    "meaning": "tuân thủ",
+    "detail": "(ex.) 관련 법규를 엄격히 **준수하다**。(Tuân thủ nghiêm chỉnh pháp luật liên quan.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "위반하다",
+    "phonetic": "wibanhada",
+    "meaning": "vi phạm",
+    "detail": "(ex.) 계약 조건을 **위반하다**。(Vi phạm điều khoản hợp đồng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "의무",
+    "phonetic": "uimu",
+    "meaning": "nghĩa vụ",
+    "detail": "(ex.) 법적 **의무**를 성실히 이행하다。(Thực hiện đầy đủ nghĩa vụ pháp lý.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "권리",
+    "phonetic": "gwolli",
+    "meaning": "quyền lợi",
+    "detail": "(ex.) 이용자의 **권리**를 존중하다。(Tôn trọng quyền lợi của người dùng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "타협하다",
+    "phonetic": "tahyeophada",
+    "meaning": "thỏa hiệp",
+    "detail": "(ex.) 원칙과는 절대 **타협하다** 않는다。(Tuyệt đối không thỏa hiệp với nguyên tắc.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "갈등",
+    "phonetic": "galdeung",
+    "meaning": "xung đột, mâu thuẫn",
+    "detail": "(ex.) 대화로 **갈등**을 원만히 해결하다。(Giải quyết êm đẹp mâu thuẫn bằng đối thoại.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "예방하다",
+    "phonetic": "yebanghada",
+    "meaning": "phòng ngừa",
+    "detail": "(ex.) 사고를 사전에 **예방하다**。(Phòng ngừa sự cố từ trước.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "도입하다",
+    "phonetic": "doiphada",
+    "meaning": "áp dụng, đưa vào",
+    "detail": "(ex.) 최신 기술을 시스템에 **도입하다**。(Áp dụng công nghệ mới nhất vào hệ thống.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "확립하다",
+    "phonetic": "hwangniphada",
+    "meaning": "thiết lập, xác lập",
+    "detail": "(ex.) 체계적인 운영 기준을 **확립하다**。(Thiết lập tiêu chuẩn vận hành có hệ thống.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "채권",
+    "phonetic": "chaegwon",
+    "meaning": "trái phiếu, quyền đòi nợ",
+    "detail": "(ex.) **채권** 회수 절차를 진행하다。(Tiến hành thủ tục thu hồi công nợ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "채무",
+    "phonetic": "chaemu",
+    "meaning": "nghĩa vụ nợ, khoản nợ",
+    "detail": "(ex.) **채무** 불이행 위험을 평가하다。(Đánh giá rủi ro vỡ nợ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "이자율",
+    "phonetic": "ijayul",
+    "meaning": "lãi suất",
+    "detail": "(ex.) 합리적인 **이자율**을 적용하다。(Áp dụng mức lãi suất hợp lý.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "원금",
+    "phonetic": "wongeum",
+    "meaning": "tiền gốc",
+    "detail": "(ex.) 매달 **원금**과 이자를 함께 갚다。(Hàng tháng trả cả tiền gốc lẫn lãi.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "신용도",
+    "phonetic": "sinyongdo",
+    "meaning": "mức độ tín nhiệm, điểm tín dụng",
+    "detail": "(ex.) 고객의 **신용도**를 정확히 심사하다。(Thẩm định chính xác độ tín nhiệm của khách hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "배상",
+    "phonetic": "baesang",
+    "meaning": "bồi thường",
+    "detail": "(ex.) 손해 **배상** 책임을 지다。(Chịu trách nhiệm bồi thường thiệt hại.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "소송",
+    "phonetic": "sosong",
+    "meaning": "kiện tụng",
+    "detail": "(ex.) 법적 **소송**을 사전에 예방하다。(Phòng ngừa trước kiện tụng pháp lý.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "분쟁",
+    "phonetic": "bunjaeng",
+    "meaning": "tranh chấp",
+    "detail": "(ex.) 계약 **분쟁**을 원만히 조정하다。(Hòa giải êm đẹp tranh chấp hợp đồng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "기밀",
+    "phonetic": "gimil",
+    "meaning": "cơ mật, bí mật",
+    "detail": "(ex.) 영업 **기밀**을 철저히 유지하다。(Giữ bí mật kinh doanh triệt để.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "유출",
+    "phonetic": "yuchul",
+    "meaning": "rò rỉ (thông tin)",
+    "detail": "(ex.) 데이터 **유출** 방지 시스템을 구축하다。(Xây dựng hệ thống chống rò rỉ dữ liệu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "규제",
+    "phonetic": "gyuje",
+    "meaning": "quy chế, sự kiểm soát",
+    "detail": "(ex.) 금융 **규제** 변화에 빠르게 대응하다。(Ứng phó nhanh với thay đổi quy chế tài chính.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "완화",
+    "phonetic": "wanhwa",
+    "meaning": "nới lỏng, giảm nhẹ",
+    "detail": "(ex.) 대출 **완화** 정책이 발표되었다。(Chính sách nới lỏng cho vay đã được công bố.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "통합",
+    "phonetic": "tonghap",
+    "meaning": "tích hợp, hợp nhất",
+    "detail": "(ex.) 여러 은행 계좌를 하나로 **통합**하다。(Hợp nhất nhiều tài khoản ngân hàng làm một.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "구축하다",
+    "phonetic": "guchukhada",
+    "meaning": "xây dựng, thiết lập (hệ thống)",
+    "detail": "(ex.) 자동 알림 봇을 직접 **구축하다**。(Tự tay xây dựng bot thông báo tự động.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "최적화",
+    "phonetic": "choejeokhwa",
+    "meaning": "tối ưu hóa",
+    "detail": "(ex.) 데이터베이스 성능을 **최적화**하다。(Tối ưu hóa hiệu năng cơ sở dữ liệu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "타당성",
+    "phonetic": "tadangseong",
+    "meaning": "tính hợp lý, tính khả thi",
+    "detail": "(ex.) 사업 **타당성**을 면밀히 검토하다。(Xem xét kỹ lưỡng tính khả thi của dự án.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "전망",
+    "phonetic": "jeonmang",
+    "meaning": "triển vọng",
+    "detail": "(ex.) 내년 시장 **전망**이 매우 밝다。(Triển vọng thị trường năm tới rất tươi sáng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "수요",
+    "phonetic": "suyo",
+    "meaning": "nhu cầu",
+    "detail": "(ex.) 모바일 결제 **수요**가 급증하고 있다。(Nhu cầu thanh toán di động đang tăng vọt.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "공급",
+    "phonetic": "gonggeup",
+    "meaning": "nguồn cung",
+    "detail": "(ex.) 안정적인 **공급**망을 확보하다。(Đảm bảo chuỗi cung ứng ổn định.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "격차",
+    "phonetic": "gyeokcha",
+    "meaning": "khoảng cách, sự chênh lệch",
+    "detail": "(ex.) 기술 **격차**를 빠르게 좁히다。(Thu hẹp nhanh chóng khoảng cách công nghệ.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "통찰력",
+    "phonetic": "tongchallyeok",
+    "meaning": "sự thấu hiểu sâu sắc, nhãn quan",
+    "detail": "(ex.) 시장을 읽는 뛰어난 **통찰력**을 갖추다。(Sở hữu nhãn quan sắc bén đọc vị thị trường.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "모색하다",
+    "phonetic": "mosaekhada",
+    "meaning": "tìm tòi, tìm kiếm giải pháp",
+    "detail": "(ex.) 새로운 성장 동력을 **모색하다**。(Tìm kiếm động lực tăng trưởng mới.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "타개하다",
+    "phonetic": "tagaehada",
+    "meaning": "tháo gỡ, đột phá bế tắc",
+    "detail": "(ex.) 난관을 **타개하다** 위해 전략을 수정하다。(Điều chỉnh chiến lược để tháo gỡ khó khăn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "수행하다",
+    "phonetic": "suhaenghada",
+    "meaning": "thực hiện, thi hành nhiệm vụ",
+    "detail": "(ex.) 맡은 역할을 완벽히 **수행하다**。(Hoàn thành trọn vẹn vai trò được giao.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "일탈",
+    "phonetic": "iltal",
+    "meaning": "sự đi chệch, lệch chuẩn",
+    "detail": "(ex.) 규정에서의 **일탈**을 사전에 방지하다。(Ngăn ngừa trước việc đi chệch khỏi quy định.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "망라하다",
+    "phonetic": "mangnahada",
+    "meaning": "bao quát toàn bộ",
+    "detail": "(ex.) 필수 어휘를 빠짐없이 **망라하다**。(Bao quát đầy đủ từ vựng thiết yếu không sót từ nào.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "추출하다",
+    "phonetic": "chuchulhada",
+    "meaning": "trích xuất",
+    "detail": "(ex.) 미암기 단어만 자동으로 **추출하다**。(Tự động trích xuất riêng những từ chưa thuộc.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "검증하다",
+    "phonetic": "geomjeunghada",
+    "meaning": "kiểm chứng, xác minh",
+    "detail": "(ex.) 데이터 정확성을 철저히 **검증하다**。(Xác minh triệt để tính chính xác của dữ liệu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "정밀하다",
+    "phonetic": "jeongmilhada",
+    "meaning": "tinh vi, chính xác cao",
+    "detail": "(ex.) **정밀하다** 분석으로 오차를 줄이다。(Giảm sai số nhờ phân tích chính xác cao.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "균형",
+    "phonetic": "gyunhyeong",
+    "meaning": "sự cân bằng",
+    "detail": "(ex.) 일과 학습의 **균형**을 잘 맞추다。(Giữ tốt sự cân bằng giữa công việc và học tập.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "정체",
+    "phonetic": "jeongche",
+    "meaning": "sự đình trệ, chững lại",
+    "detail": "(ex.) 실력 **정체**기를 극복하고 한 단계 도약하다。(Vượt qua giai đoạn chững lại để tiến thêm một bậc.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "도약",
+    "phonetic": "doyag",
+    "meaning": "bước nhảy vọt",
+    "detail": "(ex.) 글로벌 시장 진출로 새로운 **도약**을 이루다。(Tạo bước nhảy vọt mới nhờ tiến ra thị trường quốc tế.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "쇄신",
+    "phonetic": "swaesin",
+    "meaning": "sự đổi mới, cải tổ",
+    "detail": "(ex.) 조직 문화를 근본적으로 **쇄신**하다。(Cải tổ tận gốc văn hóa tổ chức.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "계승하다",
+    "phonetic": "gyeseunghada",
+    "meaning": "kế thừa",
+    "detail": "(ex.) 기존 시스템의 장점을 **계승하다**。(Kế thừa ưu điểm của hệ thống hiện có.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "옹호하다",
+    "phonetic": "onghohada",
+    "meaning": "bảo vệ, ủng hộ",
+    "detail": "(ex.) 소비자의 정당한 권익을 **옹호하다**。(Bảo vệ quyền lợi chính đáng của người tiêu dùng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "배타적",
+    "phonetic": "baetajeok",
+    "meaning": "độc quyền, bài trừ",
+    "detail": "(ex.) **배타적**인 구조를 벗어나 개방성을 높이다。(Thoát khỏi cấu trúc độc quyền để tăng tính mở.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "포괄적",
+    "phonetic": "pogwaljeok",
+    "meaning": "bao quát, toàn diện",
+    "detail": "(ex.) **포괄적**인 협약을 체결해 협력을 강화하다。(Ký kết thỏa thuận toàn diện để tăng cường hợp tác.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "가시화",
+    "phonetic": "gasihwa",
+    "meaning": "sự hiện thực hóa, lộ diện rõ",
+    "detail": "(ex.) 투자 성과가 점차 **가시화**되고 있다。(Thành quả đầu tư đang dần lộ diện rõ rệt.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "근본적",
+    "phonetic": "geunbonjeok",
+    "meaning": "căn bản, tận gốc",
+    "detail": "(ex.) **근본적**인 원인을 찾아 해결책을 세우다。(Tìm nguyên nhân tận gốc để đưa ra giải pháp.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "실용적",
+    "phonetic": "siryongjeok",
+    "meaning": "thực tế, thiết thực",
+    "detail": "(ex.) 가장 **실용적**인 기능부터 우선 구현하다。(Ưu tiên triển khai trước những tính năng thiết thực nhất.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "분할납부",
+    "phonetic": "bunhalnapbu",
+    "meaning": "thanh toán trả góp",
+    "detail": "(ex.) 무이자 **분할납부** 상품을 안내하다。(Tư vấn gói thanh toán trả góp lãi suất 0%.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "여신",
+    "phonetic": "yeosin",
+    "meaning": "cấp tín dụng",
+    "detail": "(ex.) **여신** 심사 기준을 체계적으로 정비하다。(Chỉnh đốn có hệ thống tiêu chuẩn thẩm định tín dụng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "파산",
+    "phonetic": "pasan",
+    "meaning": "phá sản",
+    "detail": "(ex.) 무리한 투자는 기업 **파산**으로 이어질 수 있다。(Đầu tư quá sức có thể dẫn tới phá sản doanh nghiệp.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "상계",
+    "phonetic": "sanggye",
+    "meaning": "bù trừ, khấu trừ",
+    "detail": "(ex.) 미수금과 보증금을 서로 **상계** 처리하다。(Xử lý bù trừ khoản phải thu và tiền đặt cọc.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "징수하다",
+    "phonetic": "jingsuhada",
+    "meaning": "thu hồi, thu (phí/nợ)",
+    "detail": "(ex.) 약정된 수수료를 투명하게 **징수하다**。(Thu phí dịch vụ đã thỏa thuận một cách minh bạch.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "면제하다",
+    "phonetic": "myeonjehada",
+    "meaning": "miễn trừ, miễn giảm",
+    "detail": "(ex.) 우수 고객에게 연회비를 **면제하다**。(Miễn phí thường niên cho khách hàng ưu tú.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "체결하다",
+    "phonetic": "chegyeolhada",
+    "meaning": "ký kết (hợp đồng)",
+    "detail": "(ex.) 정식 업무 협약을 **체결하다**。(Ký kết thỏa thuận hợp tác nghiệp vụ chính thức.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "이행하다",
+    "phonetic": "ihaenghada",
+    "meaning": "thi hành, thực hiện nghĩa vụ",
+    "detail": "(ex.) 계약상의 의무를 성실히 **이행하다**。(Thực hiện trung thực nghĩa vụ trên hợp đồng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "불이행",
+    "phonetic": "burihaeng",
+    "meaning": "không thực hiện nghĩa vụ, vỡ nợ",
+    "detail": "(ex.) 채무 **불이행** 발생 시 즉시 알림이 울린다。(Khi phát sinh vỡ nợ, cảnh báo sẽ kêu ngay lập tức.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "암호화",
+    "phonetic": "amhohwa",
+    "meaning": "mã hóa",
+    "detail": "(ex.) 모든 개인 데이터를 강력하게 **암호화**하다。(Mã hóa mạnh mẽ toàn bộ dữ liệu cá nhân.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "인증",
+    "phonetic": "injeung",
+    "meaning": "xác thực",
+    "detail": "(ex.) 생체 **인증**으로 보안을 강화하다。(Tăng cường bảo mật bằng xác thực sinh trắc học.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "이중화",
+    "phonetic": "ijunghwa",
+    "meaning": "dự phòng kép (hệ thống)",
+    "detail": "(ex.) 서버 **이중화**로 장애 없이 서비스를 운영하다。(Vận hành dịch vụ không gián đoạn nhờ dự phòng kép máy chủ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "취약점",
+    "phonetic": "chwiyakjeom",
+    "meaning": "lỗ hổng bảo mật",
+    "detail": "(ex.) 시스템 보안 **취약점**을 사전에 점검하다。(Kiểm tra trước lỗ hổng bảo mật của hệ thống.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "무결성",
+    "phonetic": "mugyeolseong",
+    "meaning": "tính toàn vẹn dữ liệu",
+    "detail": "(ex.) 데이터베이스의 **무결성**을 철저히 보장하다。(Đảm bảo triệt để tính toàn vẹn của cơ sở dữ liệu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "가용성",
+    "phonetic": "gayongseong",
+    "meaning": "tính sẵn sàng cao",
+    "detail": "(ex.) 고**가용성** 아키텍처를 설계하다。(Thiết kế kiến trúc có tính sẵn sàng cao.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "지연시간",
+    "phonetic": "jiyeonsigan",
+    "meaning": "độ trễ mạng",
+    "detail": "(ex.) 로컬 캐싱으로 응답 **지연시간**을 없애다。(Triệt tiêu độ trễ phản hồi nhờ lưu đệm cục bộ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "대역폭",
+    "phonetic": "daeyeokpok",
+    "meaning": "băng thông",
+    "detail": "(ex.) 네트워크 **대역폭** 사용량을 최적화하다。(Tối ưu hóa mức sử dụng băng thông mạng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "합의",
+    "phonetic": "habui",
+    "meaning": "sự thỏa thuận, nhất trí",
+    "detail": "(ex.) 양측의 원만한 **합의**로 조건을 확정하다。(Chốt điều kiện nhờ sự thỏa thuận êm đẹp của hai bên.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "조항",
+    "phonetic": "johang",
+    "meaning": "điều khoản",
+    "detail": "(ex.) 세부 약관 **조항**을 명확히 규정하다。(Quy định rõ ràng từng điều khoản chi tiết.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "효력",
+    "phonetic": "hyoryeok",
+    "meaning": "hiệu lực pháp lý",
+    "detail": "(ex.) 서명 즉시 계약의 법적 **효력**이 발생한다。(Hiệu lực pháp lý của hợp đồng phát sinh ngay khi ký.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "감가상각",
+    "phonetic": "gamgasanggak",
+    "meaning": "khấu hao tài sản",
+    "detail": "(ex.) 고정 자산의 **감가상각** 비용을 회계에 반영하다。(Phản ánh chi phí khấu hao tài sản cố định vào kế toán.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "압류",
+    "phonetic": "amnyu",
+    "meaning": "kê biên, tịch thu tài sản",
+    "detail": "(ex.) 법원 판결에 따라 채무자 자산을 **압류**하다。(Kê biên tài sản người nợ theo phán quyết của tòa án.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "저당권",
+    "phonetic": "jeodanggwon",
+    "meaning": "quyền thế chấp",
+    "detail": "(ex.) 담보 물건에 대해 법적 **저당권**을 설정하다。(Thiết lập quyền thế chấp pháp lý đối với tài sản bảo đảm.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "연대보증",
+    "phonetic": "yeondaebojeung",
+    "meaning": "bảo lãnh liên đới",
+    "detail": "(ex.) 대출 실행 시 **연대보증** 조건을 명확히 고지하다。(Thông báo rõ điều kiện bảo lãnh liên đới khi giải ngân.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "독촉",
+    "phonetic": "dokchok",
+    "meaning": "đôn đốc, thúc giục thanh toán",
+    "detail": "(ex.) 연체 고객에게 단계별 **독촉** 안내를 발송하다。(Gửi thông báo đôn đốc theo từng giai đoạn cho khách quá hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "유예",
+    "phonetic": "yuye",
+    "meaning": "gia hạn, hoãn lại",
+    "detail": "(ex.) 불가피한 사유가 인정되면 상환을 일시 **유예**하다。(Tạm hoãn trả nợ nếu lý do bất khả kháng được chấp nhận.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "충당",
+    "phonetic": "chungdang",
+    "meaning": "bù đắp, trích lập dự phòng",
+    "detail": "(ex.) 대손 **충당**금을 미리 확보해 리스크에 대비하다。(Trích lập sẵn quỹ dự phòng rủi ro nợ xấu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "정산",
+    "phonetic": "jeongsan",
+    "meaning": "quyết toán, thanh toán dứt điểm",
+    "detail": "(ex.) 매일 저녁 전 지점의 현금 흐름을 **정산**하다。(Quyết toán dòng tiền toàn bộ chi nhánh mỗi tối.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "감사",
+    "phonetic": "gamsa",
+    "meaning": "kiểm toán, thanh tra",
+    "detail": "(ex.) 정기 내부 **감사**를 통해 업무 투명성을 높이다。(Nâng cao tính minh bạch nghiệp vụ qua kiểm toán nội bộ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "통제",
+    "phonetic": "tongje",
+    "meaning": "kiểm soát, khống chế",
+    "detail": "(ex.) 접근 권한을 중앙에서 엄격하게 **통제**하다。(Kiểm soát nghiêm ngặt quyền truy cập từ trung tâm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "위조",
+    "phonetic": "wijo",
+    "meaning": "làm giả",
+    "detail": "(ex.) 신분증 **위조** 여부를 AI로 자동 판별하다。(Tự động nhận diện giấy tờ giả mạo bằng AI.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "은폐",
+    "phonetic": "eunpye",
+    "meaning": "che giấu, bưng bít",
+    "detail": "(ex.) 오류를 **은폐**하지 않고 즉시 보고하는 문화를 만들다。(Xây dựng văn hóa báo cáo ngay chứ không che giấu lỗi.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "적발",
+    "phonetic": "jeokbal",
+    "meaning": "phát giác, phanh phui",
+    "detail": "(ex.) 비정상 거래 패턴을 실시간으로 **적발**하다。(Phát giác theo thời gian thực các giao dịch bất thường.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "처분",
+    "phonetic": "cheobun",
+    "meaning": "xử lý, thanh lý",
+    "detail": "(ex.) 회수된 담보 기기를 적법한 절차로 **처분**하다。(Thanh lý thiết bị thế chấp thu hồi theo đúng thủ tục.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "제재",
+    "phonetic": "jejae",
+    "meaning": "chế tài, xử phạt",
+    "detail": "(ex.) 규정 위반 계정에 대해 즉각적인 **제재**를 가하다。(Áp dụng chế tài ngay lập tức với tài khoản vi phạm.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "잠정적",
+    "phonetic": "jamjeongjeok",
+    "meaning": "mang tính tạm thời",
+    "detail": "(ex.) **잠정적**인 합의안을 바탕으로 세부 조율을 이어가다。(Tiếp tục điều chỉnh chi tiết dựa trên thỏa thuận tạm thời.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "항구적",
+    "phonetic": "hanggujeok",
+    "meaning": "lâu dài, vĩnh viễn",
+    "detail": "(ex.) 일시적 처방이 아닌 **항구적**인 해결책을 마련하다。(Chuẩn bị giải pháp lâu dài thay vì đối phó tạm thời.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "발췌",
+    "phonetic": "balchwe",
+    "meaning": "trích lục, trích dẫn",
+    "detail": "(ex.) 핵심 예문만 **발췌**하여 학습 카드에 수록하다。(Chỉ trích lục các câu ví dụ cốt lõi đưa vào thẻ học.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "획기적",
+    "phonetic": "hoekgijeok",
+    "meaning": "mang tính bước ngoặt, đột phá",
+    "detail": "(ex.) **획기적**인 자동화 도입으로 처리 시간을 단축했다。(Rút ngắn thời gian xử lý nhờ áp dụng tự động hóa đột phá.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "일관성",
+    "phonetic": "ilgwanseong",
+    "meaning": "tính nhất quán",
+    "detail": "(ex.) 데이터베이스 설계의 **일관성**을 끝까지 유지하다。(Duy trì tính nhất quán của thiết kế cơ sở dữ liệu đến cùng.)",
+    "category": "Học thuật"
   }
 ]

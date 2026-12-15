@@ -173,5 +173,705 @@
     "meaning": "giá cả",
     "detail": "(ex.) 这个**价格**非常合理。(Mức giá này vô cùng hợp lý.)",
     "category": "Công việc"
+  },
+  {
+    "word": "面试",
+    "phonetic": "miànshì",
+    "meaning": "phỏng vấn",
+    "detail": "(ex.) 明天上午九点参加**面试**。(9 giờ sáng mai tham gia phỏng vấn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "简历",
+    "phonetic": "jiǎnlì",
+    "meaning": "sơ yếu lý lịch, CV",
+    "detail": "(ex.) 请把您的个人**简历**发给我。(Vui lòng gửi CV cá nhân của bạn cho tôi.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "工资",
+    "phonetic": "gōngzī",
+    "meaning": "tiền lương",
+    "detail": "(ex.) 公司按时发放**工资**。(Công ty phát lương đúng hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "加班",
+    "phonetic": "jiābān",
+    "meaning": "tăng ca, làm thêm giờ",
+    "detail": "(ex.) 项目上线前需要临时**加班**。(Trước khi ra mắt dự án cần tăng ca tạm thời.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "出差",
+    "phonetic": "chūchāi",
+    "meaning": "đi công tác",
+    "detail": "(ex.) 经理下周要去国外**出差**。(Giám đốc tuần tới phải đi công tác nước ngoài.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "同事",
+    "phonetic": "tóngshì",
+    "meaning": "đồng nghiệp",
+    "detail": "(ex.) **同事**们都很热情友好。(Các đồng nghiệp đều rất nhiệt tình thân thiện.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "经理",
+    "phonetic": "jīnglǐ",
+    "meaning": "giám đốc, quản lý",
+    "detail": "(ex.) **经理**正在审阅这份报告。(Quản lý đang xem xét bản báo cáo này.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "客户",
+    "phonetic": "kèhù",
+    "meaning": "khách hàng",
+    "detail": "(ex.) 第一时间回复**客户**的消息。(Trả lời tin nhắn của khách hàng ngay lập tức.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "订单",
+    "phonetic": "dìngdān",
+    "meaning": "đơn đặt hàng",
+    "detail": "(ex.) 系统刚刚收到一笔新**订单**。(Hệ thống vừa nhận được một đơn hàng mới.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "发货",
+    "phonetic": "fāhuò",
+    "meaning": "giao hàng, xuất hàng",
+    "detail": "(ex.) 付款后二十四小时内**发货**。(Xuất hàng trong vòng 24 giờ sau khi thanh toán.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "退款",
+    "phonetic": "tuìkuǎn",
+    "meaning": "hoàn tiền",
+    "detail": "(ex.) 申请**退款**已经原路返回。(Yêu cầu hoàn tiền đã được trả về tài khoản gốc.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "打折",
+    "phonetic": "dǎzhé",
+    "meaning": "giảm giá, chiết khấu",
+    "detail": "(ex.) 老客户续费可以享受**打折**优惠。(Khách cũ gia hạn được hưởng ưu đãi giảm giá.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "预订",
+    "phonetic": "yùdìng",
+    "meaning": "đặt trước",
+    "detail": "(ex.) 提前**预订**机票和酒店。(Đặt trước vé máy bay và khách sạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "取消",
+    "phonetic": "qǔxiāo",
+    "meaning": "hủy bỏ",
+    "detail": "(ex.) 临时有事不得不**取消**会议。(Có việc đột xuất đành phải hủy cuộc họp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "修改",
+    "phonetic": "xiūgǎi",
+    "meaning": "chỉnh sửa",
+    "detail": "(ex.) 已经按照要求**修改**了代码。(Đã chỉnh sửa mã nguồn theo đúng yêu cầu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "保证",
+    "phonetic": "bǎozhèng",
+    "meaning": "bảo đảm, cam kết",
+    "detail": "(ex.) 我**保证**按时完成任务。(Tôi cam kết hoàn thành nhiệm vụ đúng hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "要求",
+    "phonetic": "yāoqiú",
+    "meaning": "yêu cầu",
+    "detail": "(ex.) 严格按照标准**要求**执行。(Thực hiện nghiêm túc theo yêu cầu tiêu chuẩn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "条件",
+    "phonetic": "tiáojiàn",
+    "meaning": "điều kiện",
+    "detail": "(ex.) 符合申请**条件**即可办理。(Đáp ứng đủ điều kiện đăng ký là có thể làm thủ tục.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "提供",
+    "phonetic": "tígōng",
+    "meaning": "cung cấp",
+    "detail": "(ex.) 我们为客户**提供**全天候服务。(Chúng tôi cung cấp dịch vụ 24/7 cho khách hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "支持",
+    "phonetic": "zhīchí",
+    "meaning": "ủng hộ, hỗ trợ",
+    "detail": "(ex.) 感谢大家一直以来的**支持**。(Cảm ơn sự ủng hộ của mọi người suốt thời gian qua.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "发票",
+    "phonetic": "fāpiào",
+    "meaning": "hóa đơn",
+    "detail": "(ex.) 请帮我开一张电子**发票**。(Vui lòng xuất giúp tôi một hóa đơn điện tử.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "收据",
+    "phonetic": "shōujù",
+    "meaning": "biên lai, phiếu thu",
+    "detail": "(ex.) 请保留好付款**收据**。(Vui lòng giữ kỹ biên lai thanh toán.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "账户",
+    "phonetic": "zhànghù",
+    "meaning": "tài khoản",
+    "detail": "(ex.) 登录您的个人**账户**查看详情。(Đăng nhập tài khoản cá nhân để xem chi tiết.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "转账",
+    "phonetic": "zhuǎnzhàng",
+    "meaning": "chuyển khoản",
+    "detail": "(ex.) 手机银行**转账**秒到账。(Chuyển khoản ngân hàng di động nhận ngay lập tức.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "余额",
+    "phonetic": "yú'é",
+    "meaning": "số dư",
+    "detail": "(ex.) 随时查询银行卡**余额**。(Tra cứu số dư thẻ ngân hàng bất cứ lúc nào.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "存款",
+    "phonetic": "cúnkuǎn",
+    "meaning": "tiền gửi, gửi tiền",
+    "detail": "(ex.) 保持充足的备用**存款**。(Duy trì khoản tiền gửi dự phòng đầy đủ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "费用",
+    "phonetic": "fèiyòng",
+    "meaning": "chi phí",
+    "detail": "(ex.) 降低服务器维护**费用**。(Giảm chi phí bảo trì máy chủ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "预算",
+    "phonetic": "yùsuàn",
+    "meaning": "ngân sách",
+    "detail": "(ex.) 严格控制项目开发**预算**。(Kiểm soát chặt chẽ ngân sách phát triển dự án.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "收入",
+    "phonetic": "shōurù",
+    "meaning": "thu nhập, doanh thu",
+    "detail": "(ex.) 每月**收入**都有详细记录。(Thu nhập hàng tháng đều có ghi chép chi tiết.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "成本",
+    "phonetic": "chéngběn",
+    "meaning": "giá thành, chi phí vốn",
+    "detail": "(ex.) 优化运营**成本**结构。(Tối ưu cơ cấu chi phí vận hành.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "规则",
+    "phonetic": "guīzé",
+    "meaning": "quy tắc",
+    "detail": "(ex.) 熟悉并遵守游戏**规则**。(Nắm rõ và tuân thủ quy tắc trò chơi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "质量",
+    "phonetic": "zhìliàng",
+    "meaning": "chất lượng",
+    "detail": "(ex.) 我们非常重视产品**质量**。(Chúng tôi rất coi trọng chất lượng sản phẩm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "技术",
+    "phonetic": "jìshù",
+    "meaning": "kỹ thuật, công nghệ",
+    "detail": "(ex.) 掌握最新的编程**技术**。(Nắm vững kỹ thuật lập trình mới nhất.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "开发",
+    "phonetic": "kāifā",
+    "meaning": "phát triển (phần mềm)",
+    "detail": "(ex.) 独立**开发**完成这款应用。(Tự mình phát triển hoàn thiện ứng dụng này.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "设计",
+    "phonetic": "shèjì",
+    "meaning": "thiết kế",
+    "detail": "(ex.) 精心**设计**每一个交互细节。(Thiết kế tỉ mỉ từng chi tiết tương tác.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "信息",
+    "phonetic": "xìnxī",
+    "meaning": "thông tin",
+    "detail": "(ex.) 保护好用户的个人**信息**。(Bảo vệ tốt thông tin cá nhân của người dùng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "数据",
+    "phonetic": "shùjù",
+    "meaning": "dữ liệu",
+    "detail": "(ex.) 所有词库**数据**都保存在本地。(Toàn bộ dữ liệu từ vựng đều lưu cục bộ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "满意",
+    "phonetic": "mǎnyì",
+    "meaning": "hài lòng",
+    "detail": "(ex.) 客户对我们的效率非常**满意**。(Khách hàng rất hài lòng với hiệu suất của chúng tôi.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "足够",
+    "phonetic": "zúgòu",
+    "meaning": "đầy đủ, đủ dùng",
+    "detail": "(ex.) 准备了**足够**的复习资料。(Đã chuẩn bị đầy đủ tài liệu ôn tập.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "缺少",
+    "phonetic": "quēshǎo",
+    "meaning": "thiếu, thiếu hụt",
+    "detail": "(ex.) 不能**缺少**任何一个关键步骤。(Không thể thiếu bất kỳ bước then chốt nào.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "引导",
+    "phonetic": "yǐndǎo",
+    "meaning": "hướng dẫn, dẫn dắt",
+    "detail": "(ex.) 新手**引导**页面非常清晰易懂。(Trang hướng dẫn người mới vô cùng rõ ràng dễ hiểu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "推荐",
+    "phonetic": "tuījiàn",
+    "meaning": "giới thiệu, đề xuất",
+    "detail": "(ex.) 系统智能**推荐**最需要复习的词。(Hệ thống thông minh đề xuất những từ cần ôn nhất.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "邀请",
+    "phonetic": "yāoqǐng",
+    "meaning": "mời",
+    "detail": "(ex.) **邀请**好友一起参加打卡挑战。(Mời bạn bè cùng tham gia thử thách điểm danh học tập.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "鼓励",
+    "phonetic": "gǔlì",
+    "meaning": "khuyến khích, động viên",
+    "detail": "(ex.) 连续打卡徽章能够**鼓励**用户坚持。(Huy hiệu chuỗi ngày học giúp động viên người dùng kiên trì.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "道歉",
+    "phonetic": "dàoqiàn",
+    "meaning": "xin lỗi",
+    "detail": "(ex.) 为系统维护造成的不便向大家**道歉**。(Xin lỗi mọi người vì sự bất tiện do bảo trì hệ thống.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "允许",
+    "phonetic": "yǔnxǔ",
+    "meaning": "cho phép",
+    "detail": "(ex.) **允许**应用发送每日学习提醒通知。(Cho phép ứng dụng gửi thông báo nhắc học hàng ngày.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "禁止",
+    "phonetic": "jìnzhǐ",
+    "meaning": "nghiêm cấm",
+    "detail": "(ex.) **禁止**在未授权的情况下导出数据。(Nghiêm cấm xuất dữ liệu khi chưa được cấp quyền.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "注意",
+    "phonetic": "zhùyì",
+    "meaning": "chú ý",
+    "detail": "(ex.) 请**注意**查收最新的课程更新。(Xin hãy chú ý kiểm tra bản cập nhật giáo trình mới nhất.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "警告",
+    "phonetic": "jǐnggào",
+    "meaning": "cảnh báo",
+    "detail": "(ex.) 账单即将到期时发送**警告**提醒。(Gửi nhắc nhở cảnh báo khi hóa đơn sắp đến hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "故障",
+    "phonetic": "gùzhàng",
+    "meaning": "sự cố, hỏng hóc",
+    "detail": "(ex.) 技术团队迅速排除了服务器**故障**。(Đội ngũ kỹ thuật nhanh chóng khắc phục sự cố máy chủ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "修理",
+    "phonetic": "xiūlǐ",
+    "meaning": "sửa chữa",
+    "detail": "(ex.) 预约上门**修理**损坏的设备。(Đặt lịch sửa chữa tận nơi thiết bị bị hỏng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "保存",
+    "phonetic": "bǎocún",
+    "meaning": "lưu giữ, bảo quản",
+    "detail": "(ex.) 点击按钮即可**保存**当前设置。(Bấm nút là có thể lưu cài đặt hiện tại.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "删除",
+    "phonetic": "shānchú",
+    "meaning": "xóa bỏ",
+    "detail": "(ex.) 左滑或点击图标即可**删除**旧单词。(Vuốt trái hoặc bấm biểu tượng để xóa từ cũ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "更新",
+    "phonetic": "gēngxīn",
+    "meaning": "cập nhật",
+    "detail": "(ex.) 在线**更新**词库无需重新安装软件。(Cập nhật kho từ trực tuyến không cần cài lại phần mềm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "注册",
+    "phonetic": "zhùcè",
+    "meaning": "đăng ký",
+    "detail": "(ex.) 使用手机号快速**注册**新账号。(Dùng số điện thoại đăng ký nhanh tài khoản mới.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "设置",
+    "phonetic": "shèzhì",
+    "meaning": "cài đặt, thiết lập",
+    "detail": "(ex.) 在**设置**中心切换深色或浅色主题。(Chuyển đổi giao diện tối hoặc sáng trong trung tâm cài đặt.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "比较",
+    "phonetic": "bǐjiào",
+    "meaning": "so sánh",
+    "detail": "(ex.) **比较**不同方案的优缺点再做决定。(So sánh ưu nhược điểm các phương án rồi mới quyết định.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "评价",
+    "phonetic": "píngjià",
+    "meaning": "đánh giá",
+    "detail": "(ex.) 用户对新版小游戏给予了高度**评价**。(Người dùng đánh giá rất cao phiên bản mini-game mới.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "维持",
+    "phonetic": "wéichí",
+    "meaning": "duy trì",
+    "detail": "(ex.) 每天十分钟就能**维持**良好的语感。(Mỗi ngày 10 phút là có thể duy trì cảm giác ngôn ngữ tốt.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "改进",
+    "phonetic": "gǎijìn",
+    "meaning": "cải tiến",
+    "detail": "(ex.) 根据使用体验不断**改进**功能细节。(Không ngừng cải tiến chi tiết tính năng dựa trên trải nghiệm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "受理",
+    "phonetic": "shòulǐ",
+    "meaning": "tiếp nhận xử lý (hồ sơ)",
+    "detail": "(ex.) 客服中心已经正式**受理**您的申请。(Trung tâm CSKH đã chính thức tiếp nhận hồ sơ của bạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "手续",
+    "phonetic": "shǒuxù`",
+    "meaning": "thủ tục",
+    "detail": "(ex.) 办理分期付款的**手续**非常简单。(Thủ tục làm trả góp vô cùng đơn giản.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "文件",
+    "phonetic": "wénjiàn",
+    "meaning": "tài liệu, tệp tin",
+    "detail": "(ex.) 把词库导出成标准 JSON **文件**。(Xuất kho từ thành tệp JSON tiêu chuẩn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "提交",
+    "phonetic": "tíjiāo",
+    "meaning": "nộp, gửi lên",
+    "detail": "(ex.) 确认信息无误后点击**提交**。(Sau khi xác nhận thông tin chính xác thì bấm nộp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "期限",
+    "phonetic": "qīxiàn",
+    "meaning": "thời hạn, hạn chót",
+    "detail": "(ex.) 请在规定**期限**内完成还款。(Vui lòng hoàn tất thanh toán trong thời hạn quy định.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "延长",
+    "phonetic": "yáncháng",
+    "meaning": "gia hạn, kéo dài",
+    "detail": "(ex.) 答对五题可以**延长**两秒倒计时。(Trả lời đúng 5 câu có thể kéo dài thêm 2 giây đếm ngược.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "解约",
+    "phonetic": "jiěyuē",
+    "meaning": "hủy hợp đồng",
+    "detail": "(ex.) 提前**解约**需要按照条款办理。(Hủy hợp đồng trước hạn cần làm theo đúng điều khoản.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "保修卡",
+    "phonetic": "bǎoxiūkǎ",
+    "meaning": "thẻ bảo hành",
+    "detail": "(ex.) 请妥善保管好电子**保修卡**。(Vui lòng bảo quản kỹ thẻ bảo hành điện tử.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "库存",
+    "phonetic": "kùcún",
+    "meaning": "hàng tồn kho",
+    "detail": "(ex.) 实时同步各个门店的**库存**数量。(Đồng bộ theo thời gian thực số lượng tồn kho các cửa hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "到达",
+    "phonetic": "dàodá",
+    "meaning": "đến nơi",
+    "detail": "(ex.) 航班已经准时**到达**目的地。(Chuyến bay đã đến nơi đúng giờ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "连接",
+    "phonetic": "liánjiē",
+    "meaning": "kết nối",
+    "detail": "(ex.) 正在**连接**远程服务器下载词库。(Đang kết nối máy chủ từ xa để tải kho từ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "解锁",
+    "phonetic": "jiěsuǒ",
+    "meaning": "mở khóa",
+    "detail": "(ex.) 付清尾款后系统自动远程**解锁**。(Sau khi thanh toán nốt phần còn lại, hệ thống tự động mở khóa từ xa.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "限制",
+    "phonetic": "xiànzhì",
+    "meaning": "giới hạn, hạn chế",
+    "detail": "(ex.) 升级专业版即可解除数量**限制**。(Nâng cấp bản Pro là có thể gỡ bỏ giới hạn số lượng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "搜索",
+    "phonetic": "sōusuǒ",
+    "meaning": "tìm kiếm, tra cứu",
+    "detail": "(ex.) 输入拼音或汉字快速**搜索**单词。(Nhập Pinyin hoặc chữ Hán để tìm kiếm nhanh từ vựng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "显示",
+    "phonetic": "xiǎnshì",
+    "meaning": "hiển thị",
+    "detail": "(ex.) 顶部徽章会实时**显示**连续学习天数。(Huy hiệu phía trên hiển thị theo thời gian thực số ngày học liên tục.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "分享",
+    "phonetic": "fēnxiǎng",
+    "meaning": "chia sẻ",
+    "detail": "(ex.) 一键**分享**你的最高连击纪录。(Chia sẻ chỉ với một chạm kỷ lục combo cao nhất của bạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "记录",
+    "phonetic": "jìlù",
+    "meaning": "ghi chép, bản ghi",
+    "detail": "(ex.) 系统完整保留每一笔交易**记录**。(Hệ thống lưu giữ trọn vẹn từng bản ghi giao dịch.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "自动",
+    "phonetic": "zìdòng",
+    "meaning": "tự động",
+    "detail": "(ex.) 新词每隔十五分钟**自动**轮换一次。(Từ mới tự động luân phiên mỗi 15 phút một lần.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "手动",
+    "phonetic": "shǒudòng",
+    "meaning": "thủ công",
+    "detail": "(ex.) 也可以点击按钮**手动**推送到桌面。(Cũng có thể bấm nút để đẩy thủ công ra màn hình chính.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "证明",
+    "phonetic": "zhèngmíng",
+    "meaning": "giấy chứng nhận, chứng minh",
+    "detail": "(ex.) 上传收入**证明**可以提高审批额度。(Tải lên giấy chứng nhận thu nhập có thể nâng hạn mức duyệt.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "分公司",
+    "phonetic": "fēngōngsī",
+    "meaning": "chi nhánh công ty",
+    "detail": "(ex.) 我们计划明年在河内设立新的**分公司**。(Chúng tôi dự định năm tới thành lập chi nhánh mới ở Hà Nội.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "总部",
+    "phonetic": "zǒngbù",
+    "meaning": "trụ sở chính",
+    "detail": "(ex.) **总部**技术团队负责维护核心服务器。(Đội ngũ kỹ thuật trụ sở chính phụ trách bảo trì máy chủ lõi.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "业务",
+    "phonetic": "yèwù",
+    "meaning": "nghiệp vụ, kinh doanh",
+    "detail": "(ex.) 公司今年拓展了多项海外**业务**。(Công ty năm nay mở rộng nhiều nghiệp vụ nước ngoài.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "财务",
+    "phonetic": "cáiwù",
+    "meaning": "tài chính, kế toán",
+    "detail": "(ex.) **财务**系统自动核对每一笔银行转账。(Hệ thống tài chính tự động đối soát từng giao dịch chuyển khoản.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "人事",
+    "phonetic": "rénshì",
+    "meaning": "nhân sự",
+    "detail": "(ex.) **人事**部门正在安排下周的新员工培训。(Phòng nhân sự đang sắp xếp đào tạo nhân viên mới tuần tới.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "招聘",
+    "phonetic": "zhāopìn",
+    "meaning": "tuyển dụng",
+    "detail": "(ex.) 我们正在**招聘**有经验的客服专员。(Chúng tôi đang tuyển dụng chuyên viên CSKH có kinh nghiệm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "培训",
+    "phonetic": "péixùn",
+    "meaning": "đào tạo, tập huấn",
+    "detail": "(ex.) 新入职员工需要参加三天系统操作**培训**。(Nhân viên mới cần tham gia đào tạo thao tác hệ thống 3 ngày.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "升职",
+    "phonetic": "shēngzhí",
+    "meaning": "thăng chức",
+    "detail": "(ex.) 业绩突出让他很快获得了**升职**机会。(Thành tích nổi bật giúp anh ấy nhanh chóng có cơ hội thăng chức.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "辞职",
+    "phonetic": "cízhí",
+    "meaning": "nghỉ việc, từ chức",
+    "detail": "(ex.) 他决定**辞职**创业，打造自己的软件产品。(Anh ấy quyết định nghỉ việc khởi nghiệp, tự tạo sản phẩm phần mềm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "休假",
+    "phonetic": "xiūjià",
+    "meaning": "nghỉ phép",
+    "detail": "(ex.) 忙完这个季度就可以申请带薪**休假**。(Xong quý này là có thể xin nghỉ phép có hưởng lương.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "迟到",
+    "phonetic": "chídào",
+    "meaning": "đến muộn",
+    "detail": "(ex.) 提前十分钟出门以免上班**迟到**。(Ra khỏi nhà sớm 10 phút để tránh đi làm muộn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "早退",
+    "phonetic": "zǎotuì",
+    "meaning": "về sớm",
+    "detail": "(ex.) 家里有急事向主管请假提前**早退**。(Nhà có việc gấp nên xin phép quản lý về sớm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "缺席",
+    "phonetic": "quēxí",
+    "meaning": "vắng mặt",
+    "detail": "(ex.) 重要项目评审会尽量不要**缺席**。(Cuộc họp thẩm định dự án quan trọng cố gắng đừng vắng mặt.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "出席",
+    "phonetic": "chūxí",
+    "meaning": "có mặt, tham dự",
+    "detail": "(ex.) 全体核心成员准时**出席**了本次会议。(Toàn thể thành viên cốt lõi đã có mặt đúng giờ trong cuộc họp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "会议纪要",
+    "phonetic": "huìyì jìyào",
+    "meaning": "biên bản cuộc họp",
+    "detail": "(ex.) 会后及时发送**会议纪要**并明确分工。(Sau họp gửi ngay biên bản cuộc họp và phân công rõ ràng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "报价单",
+    "phonetic": "bàojiàdān",
+    "meaning": "bảng báo giá",
+    "detail": "(ex.) 客户确认**报价单**后立即安排发货。(Sau khi khách xác nhận bảng báo giá liền sắp xếp giao hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "客户群",
+    "phonetic": "kèhùqún",
+    "meaning": "nhóm khách hàng, tệp khách hàng",
+    "detail": "(ex.) 针对不同**客户群**制定差异化分期方案。(Xây dựng gói trả góp khác biệt cho từng tệp khách hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "营业额",
+    "phonetic": "yíngyè'é",
+    "meaning": "doanh thu, doanh số",
+    "detail": "(ex.) 本月**营业额**比上个月增长了百分之三十。(Doanh thu tháng này tăng 30% so với tháng trước.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "支出",
+    "phonetic": "zhīchū",
+    "meaning": "chi tiêu, khoản chi",
+    "detail": "(ex.) 合理控制日常运营**支出**，提升净利润。(Kiểm soát hợp lý chi tiêu vận hành hàng ngày để tăng lợi nhuận ròng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "报销",
+    "phonetic": "bàoxiāo",
+    "meaning": "thanh toán hoàn ứng chi phí",
+    "detail": "(ex.) 保留好发票方便月底统一申请**报销**。(Giữ kỹ hóa đơn để tiện cuối tháng nộp xin hoàn ứng chi phí.)",
+    "category": "Công việc"
   }
 ]
