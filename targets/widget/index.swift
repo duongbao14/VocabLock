@@ -1,9 +1,7 @@
 import WidgetKit
 import SwiftUI
 
-let APP_GROUP = "group.com.baro.vocablock"
-
-struct VocabItem: Codable {
+struct VocabItem: Codable, Identifiable {
     let id: String
     let word: String
     let meaning: String
@@ -12,106 +10,163 @@ struct VocabItem: Codable {
 
 struct VocabEntry: TimelineEntry {
     let date: Date
-    let item: VocabItem
+    let wordItem: VocabItem
+    let streakDays: Int
+    let todayProgress: String
 }
 
-struct VocabProvider: TimelineProvider {
-    let slotOffset: Int // 0 = ô trái (từ chẵn), 1 = ô phải (từ lẻ)
+struct Provider: TimelineProvider {
+    private let appGroup = "group.com.baro.vocablock"
 
-    let fallbackList: [VocabItem] = [
-        VocabItem(id: "1", word: "close", meaning: "đóng", detail: "(đg.) Ngừng mở hoặc sử dụng chương trình, cửa sổ hay tập tin."),
-        VocabItem(id: "2", word: "kind", meaning: "tử tế", detail: "(ex.) It was **kind** of you to help your neighbor."),
-        VocabItem(id: "3", word: "resilient", meaning: "kiên cường", detail: "(ex.) She remained **resilient** despite the setbacks."),
-        VocabItem(id: "4", word: "pragmatic", meaning: "thực tế", detail: "(tt.) Giải quyết vấn đề dựa trên tình huống thực tiễn.")
-    ]
-
-    func loadWords() -> [VocabItem] {
-        guard let defaults = UserDefaults(suiteName: APP_GROUP),
-              let jsonString = defaults.string(forKey: "vocab_json"),
-              let data = jsonString.data(using: .utf8),
-              let list = try? JSONDecoder().decode([VocabItem].self, from: data),
-              !list.isEmpty else {
-            return fallbackList
-        }
-        return list
-    }
+    private let fallbackWord = VocabItem(
+        id: "default_1",
+        word: "resilient",
+        meaning: "kiên cường, bền bỉ",
+        detail: "(ex.) Small businesses proved remarkably resilient."
+    )
 
     func placeholder(in context: Context) -> VocabEntry {
-        VocabEntry(date: Date(), item: fallbackList[slotOffset % fallbackList.count])
+        VocabEntry(date: Date(), wordItem: fallbackWord, streakDays: 1, todayProgress: "0/10")
     }
 
     func getSnapshot(in context: Context, completion: @escaping (VocabEntry) -> Void) {
-        let words = loadWords()
-        completion(VocabEntry(date: Date(), item: words[slotOffset % words.count]))
+        let data = loadSharedData()
+        let first = data.words.first ?? fallbackWord
+        completion(VocabEntry(date: Date(), wordItem: first, streakDays: data.streak, todayProgress: data.progress))
     }
 
     func getTimeline(in context: Context, completion: @escaping (Timeline<VocabEntry>) -> Void) {
-        let words = loadWords()
-        var entries: [VocabEntry] = []
-        let now = Date()
+        let data = loadSharedData()
+        let words = data.words.isEmpty ? [fallbackWord] : data.words
+        let interval = [5, 15, 30, 60].contains(data.refreshMinutes) ? data.refreshMinutes : 15
 
-        // Lên lịch tự lật sang từ mới mỗi 30 phút trong 12 giờ tới
-        for step in 0..<24 {
-            let entryDate = Calendar.current.date(byAdding: .minute, value: step * 30, to: now)!
-            let index = (step * 2 + slotOffset) % words.count
-            entries.append(VocabEntry(date: entryDate, item: words[index]))
+        var entries: [VocabEntry] = []
+        let currentDate = Date()
+
+        for index in 0..<words.count {
+            let entryDate = Calendar.current.date(byAdding: .minute, value: index * interval, to: currentDate) ?? currentDate
+            entries.append(
+                VocabEntry(
+                    date: entryDate,
+                    wordItem: words[index],
+                    streakDays: data.streak,
+                    todayProgress: data.progress
+                )
+            )
         }
 
-        completion(Timeline(entries: entries, policy: .atEnd))
+        let timeline = Timeline(entries: entries, policy: .atEnd)
+        completion(timeline)
+    }
+
+    private func loadSharedData() -> (words: [VocabItem], streak: Int, progress: String, refreshMinutes: Int) {
+        guard let defaults = UserDefaults(suiteName: appGroup) else {
+            return ([fallbackWord], 1, "0/10", 15)
+        }
+
+        let streak = Int(defaults.string(forKey: "streak_days") ?? "1") ?? 1
+        let progress = defaults.string(forKey: "today_progress") ?? "0/10"
+        let refreshMinutes = Int(defaults.string(forKey: "widget_refresh_minutes") ?? "15") ?? 15
+
+        var decodedWords: [VocabItem] = []
+        if let jsonString = defaults.string(forKey: "vocab_json"),
+           let jsonData = jsonString.data(using: .utf8),
+           let items = try? JSONDecoder().decode([VocabItem].self, from: jsonData) {
+            decodedWords = items
+        }
+
+        return (decodedWords, streak, progress, refreshMinutes)
     }
 }
 
-struct VocabLockScreenView: View {
-    var entry: VocabEntry
+struct VocabLockWidgetEntryView: View {
+    var entry: Provider.Entry
+    @Environment(\.widgetFamily) var family
+
+    private var cleanDetail: String {
+        entry.wordItem.detail.replacingOccurrences(of: "**", with: "")
+    }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 1) {
-            Text(entry.item.word)
-                .font(.system(size: 16, weight: .bold, design: .serif))
-                .lineLimit(1)
+        switch family {
+        case .accessoryRectangular:
+            // Giao diện Widget chữ nhật ngoài Màn hình khóa iPhone
+            VStack(alignment: .leading, spacing: 2) {
+                HStack(spacing: 4) {
+                    Text(entry.wordItem.word)
+                        .font(.headline)
+                        .lineLimit(1)
+                    Spacer(minLength: 4)
+                    Text("🔥\(entry.streakDays)d")
+                        .font(.caption2.bold())
+                }
 
-            Text(entry.item.meaning)
-                .font(.system(size: 13, weight: .semibold))
-                .lineLimit(1)
+                Text(entry.wordItem.meaning)
+                    .font(.subheadline.weight(.semibold))
+                    .lineLimit(1)
 
-            Text(LocalizedStringKey(entry.item.detail))
-                .font(.system(size: 10.5))
-                .lineLimit(2)
-                .opacity(0.9)
+                Text(cleanDetail)
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .widgetBackgroundCompat()
+
+        default:
+            // Giao diện Widget trên Màn hình chính iPhone
+            VStack(alignment: .leading, spacing: 6) {
+                HStack {
+                    Text("VocabLock")
+                        .font(.caption2.bold())
+                        .foregroundStyle(.secondary)
+                    Spacer()
+                    Text("🔥 \(entry.streakDays) ngày · \(entry.todayProgress)")
+                        .font(.caption2.bold())
+                        .foregroundStyle(.orange)
+                }
+
+                Text(entry.wordItem.word)
+                    .font(.title3.bold())
+                    .lineLimit(1)
+
+                Text(entry.wordItem.meaning)
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(.blue)
+                    .lineLimit(1)
+
+                Text(cleanDetail)
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(2)
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+            .widgetBackgroundCompat()
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-        .containerBackground(.clear, for: .widget)
     }
 }
 
-struct VocabWidgetLeft: Widget {
-    let kind: String = "VocabWidgetLeft"
-    var body: some WidgetConfiguration {
-        StaticConfiguration(kind: kind, provider: VocabProvider(slotOffset: 0)) { entry in
-            VocabLockScreenView(entry: entry)
+extension View {
+    @ViewBuilder
+    func widgetBackgroundCompat() -> some View {
+        if #available(iOS 17.0, *) {
+            self.containerBackground(.fill.tertiary, for: .widget)
+        } else {
+            self.padding(8)
         }
-        .configurationDisplayName("Từ vựng (Ô trái)")
-        .description("Tự đổi từ vựng mỗi 30 phút.")
-        .supportedFamilies([.accessoryRectangular])
-    }
-}
-
-struct VocabWidgetRight: Widget {
-    let kind: String = "VocabWidgetRight"
-    var body: some WidgetConfiguration {
-        StaticConfiguration(kind: kind, provider: VocabProvider(slotOffset: 1)) { entry in
-            VocabLockScreenView(entry: entry)
-        }
-        .configurationDisplayName("Từ vựng (Ô phải)")
-        .description("Đặt cạnh ô trái để học 2 từ cùng lúc không trùng.")
-        .supportedFamilies([.accessoryRectangular])
     }
 }
 
 @main
-struct VocabWidgetBundle: WidgetBundle {
-    var body: some Widget {
-        VocabWidgetLeft()
-        VocabWidgetRight()
+struct VocabLockWidget: Widget {
+    let kind: String = "VocabLockWidget"
+
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: kind, provider: Provider()) { entry in
+            VocabLockWidgetEntryView(entry: entry)
+        }
+        .configurationDisplayName("VocabLock Từ Vựng")
+        .description("Học từ vựng và theo dõi chuỗi ngày học ngay ngoài màn hình khóa.")
+        .supportedFamilies([.accessoryRectangular, .systemSmall, .systemMedium])
     }
 }

@@ -13,6 +13,9 @@
         ]
       }
     },
-    "plugins": ["@bacons/apple-targets"]
+    "plugins": [
+      "@bacons/apple-targets",
+      "expo-sqlite"
+    ]
   }
 }

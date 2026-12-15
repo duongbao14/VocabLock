@@ -1,0 +1,10 @@
+let userDefaults = UserDefaults(suiteName: "group.com.baro.vocablock")
+let savedMinutes = Int(userDefaults?.string(forKey: "widget_refresh_minutes") ?? "15") ?? 15
+let intervalMinutes = [5, 15, 30, 60].contains(savedMinutes) ? savedMinutes : 15
+
+for index in 0..<words.count {
+    let entryDate = Calendar.current.date(byAdding: .minute, value: index * intervalMinutes, to: currentDate)!
+    let entry = VocabEntry(date: entryDate, wordItem: words[index])
+    entries.append(entry)
+}
+let timeline = Timeline(entries: entries, policy: .atEnd)
