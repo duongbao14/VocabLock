@@ -54,5 +54,124 @@
     "meaning": "cố lên",
     "detail": "(ex.) 今天的任务也要**加油**哦！(Nhiệm vụ hôm nay cũng phải cố lên nhé!)",
     "category": "Giao tiếp"
+  },
+  {
+    "word": "谢谢",
+    "phonetic": "xièxie",
+    "meaning": "cảm ơn",
+    "detail": "(ex.) 非常**谢谢**你的帮助。(Vô cùng cảm ơn sự giúp đỡ của bạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "不客气",
+    "phonetic": "bú kèqi",
+    "meaning": "đừng khách sáo",
+    "detail": "(ex.) **不客气**，这是我应该做的。(Đừng khách sáo, đây là việc tôi nên làm.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "问题",
+    "phonetic": "wèntí",
+    "meaning": "vấn đề, câu hỏi",
+    "detail": "(ex.) 没**问题**，交给我吧。(Không thành vấn đề, cứ giao cho tôi.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "帮助",
+    "phonetic": "bāngzhù",
+    "meaning": "giúp đỡ",
+    "detail": "(ex.) 谢谢你一直**帮助**我。(Cảm ơn bạn đã luôn giúp đỡ tôi.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "开始",
+    "phonetic": "kāishǐ",
+    "meaning": "bắt đầu",
+    "detail": "(ex.) 我们现在就**开始**吧。(Chúng ta bắt đầu ngay bây giờ nhé.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "方便",
+    "phonetic": "fāngbiàn",
+    "meaning": "thuận tiện, tiện lợi",
+    "detail": "(ex.) 手机支付非常**方便**。(Thanh toán qua điện thoại rất tiện lợi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "相信",
+    "phonetic": "xiāngxìn",
+    "meaning": "tin tưởng",
+    "detail": "(ex.) 我**相信**你一定可以。(Tôi tin tưởng bạn nhất định làm được.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "选择",
+    "phonetic": "xuǎnzé",
+    "meaning": "lựa chọn",
+    "detail": "(ex.) 做出正确的**选择**。(Đưa ra sự lựa chọn đúng đắn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "喜欢",
+    "phonetic": "xǐhuan",
+    "meaning": "thích",
+    "detail": "(ex.) 我很**喜欢**用这个软件。(Tôi rất thích dùng phần mềm này.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "朋友",
+    "phonetic": "péngyou",
+    "meaning": "bạn bè",
+    "detail": "(ex.) 他是我的好**朋友**。(Anh ấy là bạn tốt của tôi.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "今天",
+    "phonetic": "jīntiān",
+    "meaning": "hôm nay",
+    "detail": "(ex.) **今天**的天气真好。(Thời tiết hôm nay thật đẹp.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "明天",
+    "phonetic": "míngtiān",
+    "meaning": "ngày mai",
+    "detail": "(ex.) 我们**明天**见吧。(Chúng ta hẹn gặp ngày mai nhé.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "电话",
+    "phonetic": "diànhuà",
+    "meaning": "điện thoại",
+    "detail": "(ex.) 我待会儿给你打**电话**。(Lát nữa tôi sẽ gọi điện cho bạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "手机",
+    "phonetic": "shǒujī",
+    "meaning": "điện thoại di động",
+    "detail": "(ex.) 我的**手机**里装了学习软件。(Trong điện thoại của tôi có cài ứng dụng học tập.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "便宜",
+    "phonetic": "piányi",
+    "meaning": "rẻ",
+    "detail": "(ex.) 这家店的东西很**便宜**。(Đồ của cửa hàng này rất rẻ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "漂亮",
+    "phonetic": "piàoliang",
+    "meaning": "đẹp, xinh đẹp",
+    "detail": "(ex.) 这个界面设计很**漂亮**。(Thiết kế giao diện này rất đẹp.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "快乐",
+    "phonetic": "kuàilè",
+    "meaning": "vui vẻ, hạnh phúc",
+    "detail": "(ex.) 祝你每天都**快乐**！(Chúc bạn mỗi ngày đều vui vẻ!)",
+    "category": "Giao tiếp"
   }
 ]

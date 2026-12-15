@@ -1,0 +1,25 @@
+契約 | けいやく · keiyaku | hợp đồng | (ex.) 正式に**契約**を結ぶ。(Chính thức ký kết hợp đồng.) | Công việc
+承認 | しょうにん · shōnin | phê duyệt, chấp thuận | (ex.) 部長の**承認**を得る。(Nhận được sự phê duyệt của trưởng phòng.) | Công việc
+効率 | こうりつ · kōritsu | hiệu suất, hiệu quả | (ex.) 業務の**効率**を高める。(Nâng cao hiệu suất công việc.) | Công việc
+戦略 | せんりゃく · senryaku | chiến lược | (ex.) 新しい販売**戦略**を立てる。(Xây dựng chiến lược bán hàng mới.) | Công việc
+交渉 | こうしょう · kōshō | đàm phán, thương lượng | (ex.) 価格について**交渉**する。(Đàm phán về giá cả.) | Công việc
+維持 | いじ · iji | duy trì | (ex.) 品質を**維持**するのは難しい。(Duy trì chất lượng là điều khó khăn.) | Học thuật
+改善 | かいぜん · kaizen | cải thiện, cải tiến | (ex.) システムを常に**改善**する。(Luôn cải tiến hệ thống.) | Công việc
+把握 | はあく · haaku | nắm bắt | (ex.) 現状を正確に**把握**する。(Nắm bắt chính xác tình hình hiện tại.) | Học thuật
+検討 | けんとう · kentō | xem xét, cân nhắc | (ex.) 前向きに**検討**いたします。(Chúng tôi sẽ cân nhắc tích cực.) | Công việc
+提案 | ていあん · teian | đề xuất, kiến nghị | (ex.) 新規事業を**提案**する。(Đề xuất dự án kinh doanh mới.) | Công việc
+責任 | せきにん · sekinin | trách nhiệm | (ex.) 最後まで**責任**を持つ。(Chịu trách nhiệm đến cùng.) | Công việc
+信頼 | しんらい · shinrai | tin cậy, tín nhiệm | (ex.) 顧客との**信頼**関係を築く。(Xây dựng quan hệ tin cậy với khách hàng.) | Công việc
+傾向 | けいこう · keikō | khuynh hướng, xu hướng | (ex.) 最近の市場の**傾向**を分析する。(Phân tích xu hướng thị trường gần đây.) | Học thuật
+現象 | げんしょう · genshō | hiện tượng | (ex.) 興味深い**現象**が起きている。(Một hiện tượng thú vị đang xảy ra.) | Học thuật
+根拠 | こんきょ · konkyo | căn cứ, cơ sở | (ex.) **根拠**のあるデータを示す。(Đưa ra dữ liệu có căn cứ.) | Học thuật
+柔軟 | じゅうなん · jūnan | linh hoạt, mềm dẻo | (ex.) 状況に応じて**柔軟**に対応する。(Ứng phó linh hoạt tùy theo tình huống.) | Học thuật
+徹底 | てってい · tettei | triệt để | (ex.) 情報管理を**徹底**する。(Quản lý thông tin một cách triệt để.) | Công việc
+普及 | ふきゅう · fukyū | phổ cập, lan rộng | (ex.) キャッシュレス決済が**普及**した。(Thanh toán không tiền mặt đã phổ cập.) | Học thuật
+規模 | きぼ · kibo | quy mô | (ex.) 事業の**規模**を拡大する。(Mở rộng quy mô kinh doanh.) | Công việc
+利益 | りえき · rieki | lợi nhuận | (ex.) 今期の**利益**が大幅に増えた。(Lợi nhuận kỳ này tăng mạnh.) | Công việc
+投資 | とうし · tōshi | đầu tư | (ex.) 将来のために**投資**する。(Đầu tư cho tương lai.) | Công việc
+保証 | ほしょう · hoshō | bảo đảm, bảo hành | (ex.) 品質を**保証**する。(Bảo đảm chất lượng.) | Công việc
+迅速 | じんそく · jinsoku | nhanh chóng, kịp thời | (ex.) **迅速**な対応に感謝します。(Cảm ơn sự phản hồi nhanh chóng.) | Công việc
+貢献 | こうけん · kōken | cống hiến, đóng góp | (ex.) 社会に**貢献**する企業を目指す。(Hướng tới doanh nghiệp cống hiến cho xã hội.) | Học thuật
+達成 | たっせい · tassei | đạt được, hoàn thành | (ex.) 目標を**達成**した。(Đã đạt được mục tiêu.) | Công việc

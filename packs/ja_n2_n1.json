@@ -1,1 +1,177 @@
-[]
+[
+  {
+    "word": "契約",
+    "phonetic": "けいやく · keiyaku",
+    "meaning": "hợp đồng",
+    "detail": "(ex.) 正式に**契約**を結ぶ。(Chính thức ký kết hợp đồng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "承認",
+    "phonetic": "しょうにん · shōnin",
+    "meaning": "phê duyệt, chấp thuận",
+    "detail": "(ex.) 部長の**承認**を得る。(Nhận được sự phê duyệt của trưởng phòng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "効率",
+    "phonetic": "こうりつ · kōritsu",
+    "meaning": "hiệu suất, hiệu quả",
+    "detail": "(ex.) 業務の**効率**を高める。(Nâng cao hiệu suất công việc.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "戦略",
+    "phonetic": "せんりゃく · senryaku",
+    "meaning": "chiến lược",
+    "detail": "(ex.) 新しい販売**戦略**を立てる。(Xây dựng chiến lược bán hàng mới.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "交渉",
+    "phonetic": "こうしょう · kōshō",
+    "meaning": "đàm phán, thương lượng",
+    "detail": "(ex.) 価格について**交渉**する。(Đàm phán về giá cả.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "維持",
+    "phonetic": "いじ · iji",
+    "meaning": "duy trì",
+    "detail": "(ex.) 品質を**維持**するのは難しい。(Duy trì chất lượng là điều khó khăn.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "改善",
+    "phonetic": "かいぜん · kaizen",
+    "meaning": "cải thiện, cải tiến",
+    "detail": "(ex.) システムを常に**改善**する。(Luôn cải tiến hệ thống.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "把握",
+    "phonetic": "はあく · haaku",
+    "meaning": "nắm bắt",
+    "detail": "(ex.) 現状を正確に**把握**する。(Nắm bắt chính xác tình hình hiện tại.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "検討",
+    "phonetic": "けんとう · kentō",
+    "meaning": "xem xét, cân nhắc",
+    "detail": "(ex.) 前向きに**検討**いたします。(Chúng tôi sẽ cân nhắc tích cực.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "提案",
+    "phonetic": "ていあん · teian",
+    "meaning": "đề xuất, kiến nghị",
+    "detail": "(ex.) 新規事業を**提案**する。(Đề xuất dự án kinh doanh mới.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "責任",
+    "phonetic": "せきにん · sekinin",
+    "meaning": "trách nhiệm",
+    "detail": "(ex.) 最後まで**責任**を持つ。(Chịu trách nhiệm đến cùng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "信頼",
+    "phonetic": "しんらい · shinrai",
+    "meaning": "tin cậy, tín nhiệm",
+    "detail": "(ex.) 顧客との**信頼**関係を築く。(Xây dựng quan hệ tin cậy với khách hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "傾向",
+    "phonetic": "けいこう · keikō",
+    "meaning": "khuynh hướng, xu hướng",
+    "detail": "(ex.) 最近の市場の**傾向**を分析する。(Phân tích xu hướng thị trường gần đây.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "現象",
+    "phonetic": "げんしょう · genshō",
+    "meaning": "hiện tượng",
+    "detail": "(ex.) 興味深い**現象**が起きている。(Một hiện tượng thú vị đang xảy ra.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "根拠",
+    "phonetic": "こんきょ · konkyo",
+    "meaning": "căn cứ, cơ sở",
+    "detail": "(ex.) **根拠**のあるデータを示す。(Đưa ra dữ liệu có căn cứ.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "柔軟",
+    "phonetic": "じゅうなん · jūnan",
+    "meaning": "linh hoạt, mềm dẻo",
+    "detail": "(ex.) 状況に応じて**柔軟**に対応する。(Ứng phó linh hoạt tùy theo tình huống.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "徹底",
+    "phonetic": "てってい · tettei",
+    "meaning": "triệt để",
+    "detail": "(ex.) 情報管理を**徹底**する。(Quản lý thông tin một cách triệt để.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "普及",
+    "phonetic": "ふきゅう · fukyū",
+    "meaning": "phổ cập, lan rộng",
+    "detail": "(ex.) キャッシュレス決済が**普及**した。(Thanh toán không tiền mặt đã phổ cập.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "規模",
+    "phonetic": "きぼ · kibo",
+    "meaning": "quy mô",
+    "detail": "(ex.) 事業の**規模**を拡大する。(Mở rộng quy mô kinh doanh.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "利益",
+    "phonetic": "りえき · rieki",
+    "meaning": "lợi nhuận",
+    "detail": "(ex.) 今期の**利益**が大幅に増えた。(Lợi nhuận kỳ này tăng mạnh.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "投資",
+    "phonetic": "とうし · tōshi",
+    "meaning": "đầu tư",
+    "detail": "(ex.) 将来のために**投資**する。(Đầu tư cho tương lai.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "保証",
+    "phonetic": "ほしょう · hoshō",
+    "meaning": "bảo đảm, bảo hành",
+    "detail": "(ex.) 品質を**保証**する。(Bảo đảm chất lượng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "迅速",
+    "phonetic": "じんそく · jinsoku",
+    "meaning": "nhanh chóng, kịp thời",
+    "detail": "(ex.) **迅速**な対応に感謝します。(Cảm ơn sự phản hồi nhanh chóng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "貢献",
+    "phonetic": "こうけん · kōken",
+    "meaning": "cống hiến, đóng góp",
+    "detail": "(ex.) 社会に**貢献**する企業を目指す。(Hướng tới doanh nghiệp cống hiến cho xã hội.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "達成",
+    "phonetic": "たっせい · tassei",
+    "meaning": "đạt được, hoàn thành",
+    "detail": "(ex.) 目標を**達成**した。(Đã đạt được mục tiêu.)",
+    "category": "Công việc"
+  }
+]

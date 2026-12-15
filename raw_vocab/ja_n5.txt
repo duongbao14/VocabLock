@@ -2,7 +2,24 @@
 食べる | たべる · taberu | ăn | (ex.) 朝ごはんを**食べる**。(Ăn bữa sáng.) | Cơ bản
 飲む | のむ · nomu | uống | (ex.) コーヒーを**飲む**。(Uống cà phê.) | Cơ bản
 行く | いく · iku | đi | (ex.) 明日東京へ**行く**。(Ngày mai đi Tokyo.) | Cơ bản
+来る | くる · kuru | đến | (ex.) 友達が家に**来る**。(Bạn đến nhà chơi.) | Cơ bản
+見る | みる · miru | xem, nhìn | (ex.) 週末に映画を**見る**。(Cuối tuần xem phim.) | Cơ bản
+聞く | きく · kiku | nghe / hỏi | (ex.) 音楽を**聞く**のが好きです。(Tôi thích nghe nhạc.) | Cơ bản
+話す | はなす · hanasu | nói chuyện | (ex.) 日本語で**話す**。(Nói chuyện bằng tiếng Nhật.) | Giao tiếp
+買う | かう · kau | mua | (ex.) 新しいスマホを**買う**。(Mua điện thoại mới.) | Cơ bản
 時間 | じかん · jikan | thời gian | (ex.) 今、**時間**がありますか。(Bây giờ bạn có thời gian không?) | Cơ bản
+今日 | きょう · kyō | hôm nay | (ex.) **今日**はとてもいい天気です。(Hôm nay thời tiết rất đẹp.) | Cơ bản
+明日 | あした · ashita | ngày mai | (ex.) また**明日**会いましょう。(Hẹn gặp lại ngày mai nhé.) | Giao tiếp
+お金 | おかね · okane | tiền bạc | (ex.) **お金**を節約する。(Tiết kiệm tiền.) | Cơ bản
+電車 | でんしゃ · densha | tàu điện | (ex.) **電車**で駅まで行きます。(Đi tàu điện tới nhà ga.) | Cơ bản
 新しい | あたらしい · atarashii | mới | (ex.) **新しい**アプリを使う。(Dùng ứng dụng mới.) | Cơ bản
+難しい | むずかしい · muzukashii | khó | (ex.) 漢字は少し**難しい**です。(Chữ Hán hơi khó một chút.) | Học thuật
+美味しい | おいしい · oishii | ngon | (ex.) この料理はとても**美味しい**。(Món ăn này rất ngon.) | Giao tiếp
+大切 | たいせつ · taisetsu | quan trọng, quý giá | (ex.) 健康が一番**大切**です。(Sức khỏe là quan trọng nhất.) | Cơ bản
 約束 | やくそく · yakusoku | lời hứa, cuộc hẹn | (ex.) **約束**の時間を守る。(Giữ đúng giờ hẹn.) | Giao tiếp
+ありがとう | arigatō | cảm ơn | (ex.) いつも手伝ってくれて**ありがとう**。(Cảm ơn vì luôn giúp đỡ.) | Giao tiếp
 頑張る | がんばる · ganbaru | cố gắng, nỗ lực | (ex.) 目標に向かって**頑張る**。(Cố gắng hướng tới mục tiêu.) | Giao tiếp
+名前 | なまえ · namae | tên | (ex.) お**名前**は何ですか。(Tên bạn là gì?) | Giao tiếp
+電話 | でんわ · denwa | điện thoại | (ex.) 後で**電話**をかけます。(Lát nữa tôi sẽ gọi điện.) | Giao tiếp
+休み | やすみ · yasumi | ngày nghỉ, nghỉ ngơi | (ex.) 日曜日は**休み**です。(Chủ nhật là ngày nghỉ.) | Cơ bản
+天気 | てんき · tenki | thời tiết | (ex.) いい**天気**ですね。(Thời tiết đẹp nhỉ.) | Giao tiếp

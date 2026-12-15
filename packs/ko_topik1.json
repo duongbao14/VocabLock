@@ -7,6 +7,13 @@
     "category": "Giao tiếp"
   },
   {
+    "word": "죄송합니다",
+    "phonetic": "joesonghamnida",
+    "meaning": "xin lỗi (trang trọng)",
+    "detail": "(ex.) 늦어서 정말 **죄송합니다**。(Thành thật xin lỗi vì đã đến muộn.)",
+    "category": "Giao tiếp"
+  },
+  {
     "word": "공부하다",
     "phonetic": "gongbuhada",
     "meaning": "học tập",
@@ -28,6 +35,34 @@
     "category": "Giao tiếp"
   },
   {
+    "word": "시간",
+    "phonetic": "sigan",
+    "meaning": "thời gian",
+    "detail": "(ex.) 주말에 **시간**이 있을 때 만나요。(Cuối tuần khi có thời gian thì gặp nhau nhé.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "중요하다",
+    "phonetic": "jungyohada",
+    "meaning": "quan trọng",
+    "detail": "(ex.) 안전이 가장 **중요하다**。(An toàn là quan trọng nhất.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "필요하다",
+    "phonetic": "piryohada",
+    "meaning": "cần thiết",
+    "detail": "(ex.) 지금 도움이 **필요하다**。(Bây giờ tôi cần sự giúp đỡ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "이해하다",
+    "phonetic": "ihaehada",
+    "meaning": "hiểu, thông cảm",
+    "detail": "(ex.) 설명을 듣고 잘 **이해하다**。(Nghe giải thích và hiểu rõ.)",
+    "category": "Giao tiếp"
+  },
+  {
     "word": "봉사 활동",
     "phonetic": "bongsa hwaldong",
     "meaning": "hoạt động tình nguyện",
@@ -35,10 +70,24 @@
     "category": "Giao tiếp"
   },
   {
-    "word": "중요하다",
-    "phonetic": "jungyohada",
-    "meaning": "quan trọng",
-    "detail": "(ex.) 안전이 가장 **중요하다**。(An toàn là quan trọng nhất.)",
+    "word": "행복하다",
+    "phonetic": "haengbokhada",
+    "meaning": "hạnh phúc",
+    "detail": "(ex.) 가족과 함께 있어서 **행복하다**。(Hạnh phúc vì được ở bên gia đình.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "건강",
+    "phonetic": "geongang",
+    "meaning": "sức khỏe",
+    "detail": "(ex.) 항상 **건강**을 잘 챙기세요。(Luôn chăm sóc tốt sức khỏe nhé.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "도착하다",
+    "phonetic": "dochakhada",
+    "meaning": "đến nơi",
+    "detail": "(ex.) 공항에 무사히 **도착하다**。(Đã đến sân bay an toàn.)",
     "category": "Cơ bản"
   },
   {
@@ -53,6 +102,76 @@
     "phonetic": "gihoe",
     "meaning": "cơ hội",
     "detail": "(ex.) 좋은 **기회**를 놓치지 마세요。(Đừng bỏ lỡ cơ hội tốt.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "먹다",
+    "phonetic": "meokda",
+    "meaning": "ăn",
+    "detail": "(ex.) 아침밥을 맛있게 **먹다**。(Ăn sáng ngon miệng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "마시다",
+    "phonetic": "masida",
+    "meaning": "uống",
+    "detail": "(ex.) 따뜻한 커피를 **마시다**。(Uống cà phê ấm.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "가다",
+    "phonetic": "gada",
+    "meaning": "đi",
+    "detail": "(ex.) 내일 서울에 **가다**。(Ngày mai đi Seoul.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "오다",
+    "phonetic": "oda",
+    "meaning": "đến",
+    "detail": "(ex.) 친구가 우리 집에 **오다**。(Bạn đến nhà tôi chơi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "사다",
+    "phonetic": "sada",
+    "meaning": "mua",
+    "detail": "(ex.) 새 휴대폰을 **사다**。(Mua điện thoại di động mới.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "전화하다",
+    "phonetic": "jeonhwahada",
+    "meaning": "gọi điện thoại",
+    "detail": "(ex.) 나중에 다시 **전화하다**。(Lát nữa gọi điện lại.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "기다리다",
+    "phonetic": "gidarida",
+    "meaning": "chờ đợi",
+    "detail": "(ex.) 앞에서 잠깐 **기다리다**。(Chờ một chút ở phía trước.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "배우다",
+    "phonetic": "baeuda",
+    "meaning": "học hỏi",
+    "detail": "(ex.) 새로운 기술을 **배우다**。(Học kỹ năng mới.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "좋아하다",
+    "phonetic": "joahada",
+    "meaning": "thích",
+    "detail": "(ex.) 한국 음식을 아주 **좋아하다**。(Rất thích món ăn Hàn Quốc.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "운동하다",
+    "phonetic": "undonghada",
+    "meaning": "tập thể dục, chơi thể thao",
+    "detail": "(ex.) 매일 저녁에 **운동하다**。(Mỗi tối đều tập thể dục.)",
     "category": "Cơ bản"
   }
 ]

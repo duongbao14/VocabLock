@@ -3,56 +3,175 @@
     "word": "ambiguous",
     "phonetic": "/æmˈbɪɡjuəs/",
     "meaning": "mơ hồ, đa nghĩa",
-    "detail": "(ex.) Avoid **ambiguous** terms in legal contracts.",
+    "detail": "(ex.) Avoid **ambiguous** clauses in binding agreements.",
     "category": "Học thuật"
   },
   {
     "word": "catalyst",
     "phonetic": "/ˈkætəlɪst/",
-    "meaning": "chất xúc tác, động lực thúc đẩy",
-    "detail": "(ex.) AI acted as a **catalyst** for rapid innovation.",
+    "meaning": "chất xúc tác, động lực",
+    "detail": "(ex.) Artificial intelligence acted as a **catalyst** for growth.",
     "category": "Học thuật"
   },
   {
     "word": "fluctuate",
     "phonetic": "/ˈflʌktʃueɪt/",
     "meaning": "biến động, dao động",
-    "detail": "(ex.) Crypto prices **fluctuate** wildly every hour.",
+    "detail": "(ex.) Market prices **fluctuate** rapidly during major news.",
     "category": "Học thuật"
   },
   {
     "word": "mitigate",
     "phonetic": "/ˈmɪtɪɡeɪt/",
     "meaning": "giảm thiểu, làm dịu bớt",
-    "detail": "(ex.) Risk controls help **mitigate** financial losses.",
+    "detail": "(ex.) Strict verification helps **mitigate** default risks.",
     "category": "Học thuật"
   },
   {
     "word": "paradigm",
     "phonetic": "/ˈpærədaɪm/",
-    "meaning": "mô hình, hệ tư tưởng chuẩn",
-    "detail": "(ex.) Cloud computing created a new **paradigm**.",
+    "meaning": "mô hình, hệ chuẩn mực",
+    "detail": "(ex.) Remote work created a completely new **paradigm**.",
     "category": "Học thuật"
   },
   {
     "word": "resilient",
     "phonetic": "/rɪˈzɪliənt/",
     "meaning": "kiên cường, bền bỉ",
-    "detail": "(ex.) Small businesses proved remarkably **resilient**.",
+    "detail": "(ex.) Small enterprises proved remarkably **resilient**.",
     "category": "Học thuật"
   },
   {
     "word": "substantiate",
     "phonetic": "/səbˈstænʃieɪt/",
     "meaning": "chứng minh bằng bằng chứng",
-    "detail": "(ex.) Please **substantiate** your claim with real metrics.",
+    "detail": "(ex.) Please **substantiate** your proposal with real metrics.",
     "category": "Học thuật"
   },
   {
     "word": "viable",
     "phonetic": "/ˈvaɪəbl/",
     "meaning": "khả thi, có thể tồn tại",
-    "detail": "(ex.) Subscription is a **viable** revenue model.",
+    "detail": "(ex.) Subscription is a **viable** long-term business model.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "accumulate",
+    "phonetic": "/əˈkjuːmjəleɪt/",
+    "meaning": "tích lũy",
+    "detail": "(ex.) Investors **accumulate** assets steadily over time.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "advocate",
+    "phonetic": "/ˈædvəkeɪt/",
+    "meaning": "ủng hộ, biện hộ",
+    "detail": "(ex.) Experts **advocate** transparent lending policies.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "coherent",
+    "phonetic": "/koʊˈhɪrənt/",
+    "meaning": "mạch lạc, chặt chẽ",
+    "detail": "(ex.) She presented a clear and **coherent** business strategy.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "comprehensive",
+    "phonetic": "/ˌkɑːmprɪˈhensɪv/",
+    "meaning": "toàn diện, bao quát",
+    "detail": "(ex.) The report offers a **comprehensive** risk analysis.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "consolidate",
+    "phonetic": "/kənˈsɑːlɪdeɪt/",
+    "meaning": "củng cố, hợp nhất",
+    "detail": "(ex.) The company plans to **consolidate** its regional branches.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "deteriorate",
+    "phonetic": "/dɪˈtɪriəreɪt/",
+    "meaning": "xấu đi, suy thoái",
+    "detail": "(ex.) Relations may **deteriorate** without honest communication.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "discrepancy",
+    "phonetic": "/dɪˈskrepənsi/",
+    "meaning": "sự chênh lệch, sai khác",
+    "detail": "(ex.) Auditors found a minor **discrepancy** in the ledger.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "empirical",
+    "phonetic": "/ɪmˈpɪrɪkl/",
+    "meaning": "thực nghiệm, dựa trên thực tế",
+    "detail": "(ex.) Our conclusions are backed by **empirical** evidence.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "exacerbate",
+    "phonetic": "/ɪɡˈzæsərbeɪt/",
+    "meaning": "làm trầm trọng thêm",
+    "detail": "(ex.) High interest rates can **exacerbate** borrower stress.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "feasible",
+    "phonetic": "/ˈfiːzəbl/",
+    "meaning": "khả thi, thực hiện được",
+    "detail": "(ex.) Expanding into Europe is financially **feasible** next year.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "hypothesis",
+    "phonetic": "/haɪˈpɑːθəsɪs/",
+    "meaning": "giả thuyết",
+    "detail": "(ex.) User testing confirmed our initial product **hypothesis**.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "inevitable",
+    "phonetic": "/ɪnˈevɪtəbl/",
+    "meaning": "không thể tránh khỏi",
+    "detail": "(ex.) Digital transformation is **inevitable** in banking.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "intrinsic",
+    "phonetic": "/ɪnˈtrɪnzɪk/",
+    "meaning": "nội tại, bản chất",
+    "detail": "(ex.) Gold holds **intrinsic** value across every century.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "lucrative",
+    "phonetic": "/ˈluːkrətɪv/",
+    "meaning": "sinh lời cao",
+    "detail": "(ex.) Enterprise software is a highly **lucrative** sector.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "predominant",
+    "phonetic": "/prɪˈdɑːmɪnənt/",
+    "meaning": "chiếm ưu thế, nổi trội",
+    "detail": "(ex.) Mobile payments are now **predominant** in Asia.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "scrutinize",
+    "phonetic": "/ˈskruːtənaɪz/",
+    "meaning": "xem xét kỹ lưỡng",
+    "detail": "(ex.) Regulators **scrutinize** every cross-border transfer.",
+    "category": "Học thuật"
+  },
+  {
+    "word": "ubiquitous",
+    "phonetic": "/juːˈbɪkwɪtəs/",
+    "meaning": "có mặt ở khắp nơi",
+    "detail": "(ex.) QR codes have become **ubiquitous** in retail stores.",
     "category": "Học thuật"
   }
 ]

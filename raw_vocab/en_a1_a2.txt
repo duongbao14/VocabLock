@@ -1,10 +1,25 @@
 schedule | /ˈskedʒuːl/ | lịch trình, thời khóa biểu | (ex.) Let me check my **schedule** for tomorrow. | Giao tiếp
 recommend | /ˌrekəˈmend/ | gợi ý, đề xuất | (ex.) Can you **recommend** a good local restaurant? | Giao tiếp
-available | /əˈveɪləbl/ | có sẵn, rảnh rỗi | (ex.) Are you **available** for a quick call? | Giao tiếp
-convenient | /kənˈviːniənt/ | thuận tiện, tiện lợi | (ex.) Online banking is very **convenient**. | Cơ bản
-receipt | /rɪˈsiːt/ | hóa đơn, biên lai | (ex.) Please keep your **receipt** for warranty. | Cơ bản
+available | /əˈveɪləbl/ | có sẵn, rảnh rỗi | (ex.) Are you **available** for a quick call today? | Giao tiếp
+convenient | /kənˈviːniənt/ | thuận tiện, tiện lợi | (ex.) Online banking is very **convenient** for everyone. | Cơ bản
+receipt | /rɪˈsiːt/ | hóa đơn, biên lai | (ex.) Please keep your **receipt** for the warranty. | Cơ bản
 confirm | /kənˈfɜːrm/ | xác nhận | (ex.) Please **confirm** once you receive the package. | Giao tiếp
-experience | /ɪkˈspɪriəns/ | kinh nghiệm, trải nghiệm | (ex.) Traveling abroad is a great **experience**. | Cơ bản
-improve | /ɪmˈpruːv/ | cải thiện, tiến bộ | (ex.) Daily practice will **improve** your memory. | Cơ bản
-prepare | /prɪˈper/ | chuẩn bị | (ex.) We need to **prepare** documents in advance. | Cơ bản
+experience | /ɪkˈspɪriəns/ | kinh nghiệm, trải nghiệm | (ex.) Traveling abroad is a wonderful **experience**. | Cơ bản
+improve | /ɪmˈpruːv/ | cải thiện, tiến bộ | (ex.) Daily practice will **improve** your vocabulary. | Cơ bản
+prepare | /prɪˈper/ | chuẩn bị | (ex.) We need to **prepare** our documents in advance. | Cơ bản
 solution | /səˈluːʃn/ | giải pháp | (ex.) That is a simple and smart **solution**. | Cơ bản
+afford | /əˈfɔːrd/ | đủ khả năng chi trả | (ex.) We cannot **afford** to waste any more time. | Cơ bản
+appreciate | /əˈpriːʃieɪt/ | trân trọng, cảm kích | (ex.) I really **appreciate** your help this morning. | Giao tiếp
+arrive | /əˈraɪv/ | đến nơi | (ex.) What time does your flight **arrive** in Hanoi? | Giao tiếp
+borrow | /ˈbɑːroʊ/ | mượn | (ex.) May I **borrow** your pen for a second? | Giao tiếp
+choose | /tʃuːz/ | lựa chọn | (ex.) You can **choose** whichever color you prefer. | Cơ bản
+customer | /ˈkʌstəmər/ | khách hàng | (ex.) Every **customer** deserves fast and polite service. | Công việc
+decide | /dɪˈsaɪd/ | quyết định | (ex.) We need to **decide** where to meet tonight. | Cơ bản
+deliver | /dɪˈlɪvər/ | giao hàng, chuyển phát | (ex.) The courier will **deliver** your order by noon. | Công việc
+describe | /dɪˈskraɪb/ | mô tả, miêu tả | (ex.) Can you **describe** what the bag looks like? | Giao tiếp
+explain | /ɪkˈspleɪn/ | giải thích | (ex.) Let me **explain** how this feature works. | Giao tiếp
+habit | /ˈhæbɪt/ | thói quen | (ex.) Reading every morning is a healthy **habit**. | Cơ bản
+invite | /ɪnˈvaɪt/ | mời | (ex.) Did you **invite** your colleagues to the party? | Giao tiếp
+opinion | /əˈpɪnjən/ | ý kiến, quan điểm | (ex.) In my **opinion**, this design looks much cleaner. | Giao tiếp
+promise | /ˈprɑːmɪs/ | lời hứa, hứa hẹn | (ex.) I **promise** to call you back after lunch. | Giao tiếp
+support | /səˈpɔːrt/ | hỗ trợ, ủng hộ | (ex.) Our team offers 24/7 customer **support**. | Công việc

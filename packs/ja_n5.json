@@ -28,10 +28,73 @@
     "category": "Cơ bản"
   },
   {
+    "word": "来る",
+    "phonetic": "くる · kuru",
+    "meaning": "đến",
+    "detail": "(ex.) 友達が家に**来る**。(Bạn đến nhà chơi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "見る",
+    "phonetic": "みる · miru",
+    "meaning": "xem, nhìn",
+    "detail": "(ex.) 週末に映画を**見る**。(Cuối tuần xem phim.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "聞く",
+    "phonetic": "きく · kiku",
+    "meaning": "nghe / hỏi",
+    "detail": "(ex.) 音楽を**聞く**のが好きです。(Tôi thích nghe nhạc.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "話す",
+    "phonetic": "はなす · hanasu",
+    "meaning": "nói chuyện",
+    "detail": "(ex.) 日本語で**話す**。(Nói chuyện bằng tiếng Nhật.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "買う",
+    "phonetic": "かう · kau",
+    "meaning": "mua",
+    "detail": "(ex.) 新しいスマホを**買う**。(Mua điện thoại mới.)",
+    "category": "Cơ bản"
+  },
+  {
     "word": "時間",
     "phonetic": "じかん · jikan",
     "meaning": "thời gian",
     "detail": "(ex.) 今、**時間**がありますか。(Bây giờ bạn có thời gian không?)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "今日",
+    "phonetic": "きょう · kyō",
+    "meaning": "hôm nay",
+    "detail": "(ex.) **今日**はとてもいい天気です。(Hôm nay thời tiết rất đẹp.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "明日",
+    "phonetic": "あした · ashita",
+    "meaning": "ngày mai",
+    "detail": "(ex.) また**明日**会いましょう。(Hẹn gặp lại ngày mai nhé.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "お金",
+    "phonetic": "おかね · okane",
+    "meaning": "tiền bạc",
+    "detail": "(ex.) **お金**を節約する。(Tiết kiệm tiền.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "電車",
+    "phonetic": "でんしゃ · densha",
+    "meaning": "tàu điện",
+    "detail": "(ex.) **電車**で駅まで行きます。(Đi tàu điện tới nhà ga.)",
     "category": "Cơ bản"
   },
   {
@@ -42,6 +105,27 @@
     "category": "Cơ bản"
   },
   {
+    "word": "難しい",
+    "phonetic": "むずかしい · muzukashii",
+    "meaning": "khó",
+    "detail": "(ex.) 漢字は少し**難しい**です。(Chữ Hán hơi khó một chút.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "美味しい",
+    "phonetic": "おいしい · oishii",
+    "meaning": "ngon",
+    "detail": "(ex.) この料理はとても**美味しい**。(Món ăn này rất ngon.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "大切",
+    "phonetic": "たいせつ · taisetsu",
+    "meaning": "quan trọng, quý giá",
+    "detail": "(ex.) 健康が一番**大切**です。(Sức khỏe là quan trọng nhất.)",
+    "category": "Cơ bản"
+  },
+  {
     "word": "約束",
     "phonetic": "やくそく · yakusoku",
     "meaning": "lời hứa, cuộc hẹn",
@@ -49,10 +133,45 @@
     "category": "Giao tiếp"
   },
   {
+    "word": "ありがとう",
+    "phonetic": "arigatō",
+    "meaning": "cảm ơn",
+    "detail": "(ex.) いつも手伝ってくれて**ありがとう**。(Cảm ơn vì luôn giúp đỡ.)",
+    "category": "Giao tiếp"
+  },
+  {
     "word": "頑張る",
     "phonetic": "がんばる · ganbaru",
     "meaning": "cố gắng, nỗ lực",
     "detail": "(ex.) 目標に向かって**頑張る**。(Cố gắng hướng tới mục tiêu.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "名前",
+    "phonetic": "なまえ · namae",
+    "meaning": "tên",
+    "detail": "(ex.) お**名前**は何ですか。(Tên bạn là gì?)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "電話",
+    "phonetic": "でんわ · denwa",
+    "meaning": "điện thoại",
+    "detail": "(ex.) 後で**電話**をかけます。(Lát nữa tôi sẽ gọi điện.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "休み",
+    "phonetic": "やすみ · yasumi",
+    "meaning": "ngày nghỉ, nghỉ ngơi",
+    "detail": "(ex.) 日曜日は**休み**です。(Chủ nhật là ngày nghỉ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "天気",
+    "phonetic": "てんき · tenki",
+    "meaning": "thời tiết",
+    "detail": "(ex.) いい**天気**ですね。(Thời tiết đẹp nhỉ.)",
     "category": "Giao tiếp"
   }
 ]

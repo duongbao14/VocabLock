@@ -17,21 +17,21 @@
     "word": "available",
     "phonetic": "/əˈveɪləbl/",
     "meaning": "có sẵn, rảnh rỗi",
-    "detail": "(ex.) Are you **available** for a quick call?",
+    "detail": "(ex.) Are you **available** for a quick call today?",
     "category": "Giao tiếp"
   },
   {
     "word": "convenient",
     "phonetic": "/kənˈviːniənt/",
     "meaning": "thuận tiện, tiện lợi",
-    "detail": "(ex.) Online banking is very **convenient**.",
+    "detail": "(ex.) Online banking is very **convenient** for everyone.",
     "category": "Cơ bản"
   },
   {
     "word": "receipt",
     "phonetic": "/rɪˈsiːt/",
     "meaning": "hóa đơn, biên lai",
-    "detail": "(ex.) Please keep your **receipt** for warranty.",
+    "detail": "(ex.) Please keep your **receipt** for the warranty.",
     "category": "Cơ bản"
   },
   {
@@ -45,21 +45,21 @@
     "word": "experience",
     "phonetic": "/ɪkˈspɪriəns/",
     "meaning": "kinh nghiệm, trải nghiệm",
-    "detail": "(ex.) Traveling abroad is a great **experience**.",
+    "detail": "(ex.) Traveling abroad is a wonderful **experience**.",
     "category": "Cơ bản"
   },
   {
     "word": "improve",
     "phonetic": "/ɪmˈpruːv/",
     "meaning": "cải thiện, tiến bộ",
-    "detail": "(ex.) Daily practice will **improve** your memory.",
+    "detail": "(ex.) Daily practice will **improve** your vocabulary.",
     "category": "Cơ bản"
   },
   {
     "word": "prepare",
     "phonetic": "/prɪˈper/",
     "meaning": "chuẩn bị",
-    "detail": "(ex.) We need to **prepare** documents in advance.",
+    "detail": "(ex.) We need to **prepare** our documents in advance.",
     "category": "Cơ bản"
   },
   {
@@ -68,5 +68,110 @@
     "meaning": "giải pháp",
     "detail": "(ex.) That is a simple and smart **solution**.",
     "category": "Cơ bản"
+  },
+  {
+    "word": "afford",
+    "phonetic": "/əˈfɔːrd/",
+    "meaning": "đủ khả năng chi trả",
+    "detail": "(ex.) We cannot **afford** to waste any more time.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "appreciate",
+    "phonetic": "/əˈpriːʃieɪt/",
+    "meaning": "trân trọng, cảm kích",
+    "detail": "(ex.) I really **appreciate** your help this morning.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "arrive",
+    "phonetic": "/əˈraɪv/",
+    "meaning": "đến nơi",
+    "detail": "(ex.) What time does your flight **arrive** in Hanoi?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "borrow",
+    "phonetic": "/ˈbɑːroʊ/",
+    "meaning": "mượn",
+    "detail": "(ex.) May I **borrow** your pen for a second?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "choose",
+    "phonetic": "/tʃuːz/",
+    "meaning": "lựa chọn",
+    "detail": "(ex.) You can **choose** whichever color you prefer.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "customer",
+    "phonetic": "/ˈkʌstəmər/",
+    "meaning": "khách hàng",
+    "detail": "(ex.) Every **customer** deserves fast and polite service.",
+    "category": "Công việc"
+  },
+  {
+    "word": "decide",
+    "phonetic": "/dɪˈsaɪd/",
+    "meaning": "quyết định",
+    "detail": "(ex.) We need to **decide** where to meet tonight.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "deliver",
+    "phonetic": "/dɪˈlɪvər/",
+    "meaning": "giao hàng, chuyển phát",
+    "detail": "(ex.) The courier will **deliver** your order by noon.",
+    "category": "Công việc"
+  },
+  {
+    "word": "describe",
+    "phonetic": "/dɪˈskraɪb/",
+    "meaning": "mô tả, miêu tả",
+    "detail": "(ex.) Can you **describe** what the bag looks like?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "explain",
+    "phonetic": "/ɪkˈspleɪn/",
+    "meaning": "giải thích",
+    "detail": "(ex.) Let me **explain** how this feature works.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "habit",
+    "phonetic": "/ˈhæbɪt/",
+    "meaning": "thói quen",
+    "detail": "(ex.) Reading every morning is a healthy **habit**.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "invite",
+    "phonetic": "/ɪnˈvaɪt/",
+    "meaning": "mời",
+    "detail": "(ex.) Did you **invite** your colleagues to the party?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "opinion",
+    "phonetic": "/əˈpɪnjən/",
+    "meaning": "ý kiến, quan điểm",
+    "detail": "(ex.) In my **opinion**, this design looks much cleaner.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "promise",
+    "phonetic": "/ˈprɑːmɪs/",
+    "meaning": "lời hứa, hứa hẹn",
+    "detail": "(ex.) I **promise** to call you back after lunch.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "support",
+    "phonetic": "/səˈpɔːrt/",
+    "meaning": "hỗ trợ, ủng hộ",
+    "detail": "(ex.) Our team offers 24/7 customer **support**.",
+    "category": "Công việc"
   }
 ]

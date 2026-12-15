@@ -29,7 +29,7 @@
   },
   {
     "word": "确认",
-    "phonetic": "quèren",
+    "phonetic": "quèrèn",
     "meaning": "xác nhận",
     "detail": "(ex.) 请再次**确认**订单信息。(Vui lòng xác nhận lại thông tin đơn hàng.)",
     "category": "Công việc"
@@ -39,6 +39,139 @@
     "phonetic": "xiàolǜ",
     "meaning": "hiệu suất, hiệu quả",
     "detail": "(ex.) 提高工作**效率**。(Nâng cao hiệu suất công việc.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "成功",
+    "phonetic": "chénggōng",
+    "meaning": "thành công",
+    "detail": "(ex.) 祝你的新项目**成功**！(Chúc dự án mới của bạn thành công!)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "目标",
+    "phonetic": "mùbiāo",
+    "meaning": "mục tiêu",
+    "detail": "(ex.) 设定清晰的学习**目标**。(Đặt ra mục tiêu học tập rõ ràng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "经验",
+    "phonetic": "jīngyàn",
+    "meaning": "kinh nghiệm",
+    "detail": "(ex.) 积累宝贵的**经验**。(Tích lũy kinh nghiệm quý báu.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "经济",
+    "phonetic": "jīngjì",
+    "meaning": "kinh tế",
+    "detail": "(ex.) 近年来**经济**发展很快。(Những năm gần đây kinh tế phát triển rất nhanh.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "计划",
+    "phonetic": "jìhuà",
+    "meaning": "kế hoạch",
+    "detail": "(ex.) 制定详细的**计划**。(Xây dựng kế hoạch chi tiết.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "解决",
+    "phonetic": "jiějué",
+    "meaning": "giải quyết",
+    "detail": "(ex.) 及时**解决**客户的问题。(Giải quyết kịp thời vấn đề của khách hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "联系",
+    "phonetic": "liánxì",
+    "meaning": "liên hệ, liên lạc",
+    "detail": "(ex.) 有事请随时**联系**我。(Có việc xin hãy liên hệ với tôi bất cứ lúc nào.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "解释",
+    "phonetic": "jiěshì",
+    "meaning": "giải thích",
+    "detail": "(ex.) 耐心地向客户**解释**。(Kiên nhẫn giải thích cho khách hàng.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "决定",
+    "phonetic": "juédìng",
+    "meaning": "quyết định",
+    "detail": "(ex.) 这是一个明智的**决定**。(Đây là một quyết định sáng suốt.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "管理",
+    "phonetic": "guǎnlǐ",
+    "meaning": "quản lý",
+    "detail": "(ex.) 科学地**管理**时间。(Quản lý thời gian một cách khoa học.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "申请",
+    "phonetic": "shēnqǐng",
+    "meaning": "đăng ký, nộp đơn",
+    "detail": "(ex.) 在线**申请**服务非常快。(Đăng ký dịch vụ trực tuyến rất nhanh.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "批准",
+    "phonetic": "pīzhǔn",
+    "meaning": "phê duyệt",
+    "detail": "(ex.) 经理已经**批准**了这个方案。(Giám đốc đã phê duyệt phương án này.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "结果",
+    "phonetic": "jiéguǒ",
+    "meaning": "kết quả",
+    "detail": "(ex.) 我们都在等待最终**结果**。(Chúng tôi đều đang chờ kết quả cuối cùng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "过程",
+    "phonetic": "guòchéng",
+    "meaning": "quá trình",
+    "detail": "(ex.) 享受学习和成长的**过程**。(Tận hưởng quá trình học tập và trưởng thành.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "合作",
+    "phonetic": "hézuò",
+    "meaning": "hợp tác",
+    "detail": "(ex.) 希望我们**合作**愉快。(Hy vọng chúng ta hợp tác vui vẻ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "发展",
+    "phonetic": "fāzhǎn",
+    "meaning": "phát triển",
+    "detail": "(ex.) 互联网行业**发展**迅速。(Ngành công nghiệp Internet phát triển nhanh chóng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "通知",
+    "phonetic": "tōngzhī",
+    "meaning": "thông báo",
+    "detail": "(ex.) 系统会自动发送**通知**。(Hệ thống sẽ tự động gửi thông báo.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "密码",
+    "phonetic": "mìmǎ",
+    "meaning": "mật khẩu",
+    "detail": "(ex.) 请保管好您的登录**密码**。(Vui lòng bảo quản kỹ mật khẩu đăng nhập của bạn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "价格",
+    "phonetic": "jiàgé",
+    "meaning": "giá cả",
+    "detail": "(ex.) 这个**价格**非常合理。(Mức giá này vô cùng hợp lý.)",
     "category": "Công việc"
   }
 ]

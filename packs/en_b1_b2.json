@@ -10,7 +10,7 @@
     "word": "collaborate",
     "phonetic": "/kəˈlæbəreɪt/",
     "meaning": "hợp tác, cộng tác",
-    "detail": "(ex.) Two teams will **collaborate** on this project.",
+    "detail": "(ex.) Two teams will **collaborate** on this mobile project.",
     "category": "Công việc"
   },
   {
@@ -38,35 +38,140 @@
     "word": "collateral",
     "phonetic": "/kəˈlætərəl/",
     "meaning": "tài sản thế chấp",
-    "detail": "(ex.) The bank asked for property as **collateral**.",
+    "detail": "(ex.) The lender requires property or devices as **collateral**.",
     "category": "Công việc"
   },
   {
     "word": "deploy",
     "phonetic": "/dɪˈplɔɪ/",
     "meaning": "triển khai lên máy chủ",
-    "detail": "(ex.) We will **deploy** the update tonight at midnight.",
+    "detail": "(ex.) We will **deploy** the new update tonight at midnight.",
     "category": "Công việc"
   },
   {
     "word": "installment",
     "phonetic": "/ɪnˈstɔːlmənt/",
     "meaning": "trả góp, kỳ thanh toán",
-    "detail": "(ex.) You can pay in twelve monthly **installment** plans.",
+    "detail": "(ex.) Customers can pay in twelve monthly **installment** plans.",
     "category": "Công việc"
   },
   {
     "word": "revenue",
     "phonetic": "/ˈrevənuː/",
     "meaning": "doanh thu",
-    "detail": "(ex.) Monthly **revenue** grew by twenty percent.",
+    "detail": "(ex.) Monthly **revenue** grew by twenty percent this quarter.",
     "category": "Công việc"
   },
   {
     "word": "transaction",
     "phonetic": "/trænˈzækʃn/",
     "meaning": "giao dịch",
-    "detail": "(ex.) Every **transaction** is logged with a timestamp.",
+    "detail": "(ex.) Every **transaction** is logged with an exact timestamp.",
+    "category": "Công việc"
+  },
+  {
+    "word": "allocate",
+    "phonetic": "/ˈæləkeɪt/",
+    "meaning": "phân bổ",
+    "detail": "(ex.) We should **allocate** more budget to marketing.",
+    "category": "Công việc"
+  },
+  {
+    "word": "approve",
+    "phonetic": "/əˈpruːv/",
+    "meaning": "phê duyệt, chấp thuận",
+    "detail": "(ex.) The manager will **approve** your loan application soon.",
+    "category": "Công việc"
+  },
+  {
+    "word": "automate",
+    "phonetic": "/ˈɔːtəmeɪt/",
+    "meaning": "tự động hóa",
+    "detail": "(ex.) Bots help **automate** repetitive daily notifications.",
+    "category": "Công việc"
+  },
+  {
+    "word": "benchmark",
+    "phonetic": "/ˈbentʃmɑːrk/",
+    "meaning": "tiêu chuẩn đánh giá",
+    "detail": "(ex.) Speed and reliability set the industry **benchmark**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "compliant",
+    "phonetic": "/kəmˈplaɪənt/",
+    "meaning": "tuân thủ quy định",
+    "detail": "(ex.) All financial contracts must be legally **compliant**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "crucial",
+    "phonetic": "/ˈkruːʃl/",
+    "meaning": "cốt yếu, cực kỳ quan trọng",
+    "detail": "(ex.) Timing is **crucial** when entering a new market.",
+    "category": "Công việc"
+  },
+  {
+    "word": "delegate",
+    "phonetic": "/ˈdelɪɡeɪt/",
+    "meaning": "ủy quyền, giao phó",
+    "detail": "(ex.) Good leaders know how to **delegate** routine tasks.",
+    "category": "Công việc"
+  },
+  {
+    "word": "efficient",
+    "phonetic": "/ɪˈfɪʃnt/",
+    "meaning": "hiệu quả, năng suất",
+    "detail": "(ex.) This automated workflow is much more **efficient**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "estimate",
+    "phonetic": "/ˈestɪmeɪt/",
+    "meaning": "ước tính, dự toán",
+    "detail": "(ex.) Can you **estimate** the total cost of the server?",
+    "category": "Công việc"
+  },
+  {
+    "word": "evaluate",
+    "phonetic": "/ɪˈvæljueɪt/",
+    "meaning": "đánh giá, thẩm định",
+    "detail": "(ex.) We **evaluate** credit risk before approving any contract.",
+    "category": "Công việc"
+  },
+  {
+    "word": "implement",
+    "phonetic": "/ˈɪmplɪment/",
+    "meaning": "thực thi, triển khai",
+    "detail": "(ex.) It took two weeks to **implement** the new security rule.",
+    "category": "Công việc"
+  },
+  {
+    "word": "incentive",
+    "phonetic": "/ɪnˈsentɪv/",
+    "meaning": "động lực, chính sách thưởng",
+    "detail": "(ex.) On-time payments earn customers a discount **incentive**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "leverage",
+    "phonetic": "/ˈlevərɪdʒ/",
+    "meaning": "đòn bẩy, tận dụng",
+    "detail": "(ex.) Smart founders **leverage** technology to scale fast.",
+    "category": "Công việc"
+  },
+  {
+    "word": "priority",
+    "phonetic": "/praɪˈɔːrəti/",
+    "meaning": "sự ưu tiên",
+    "detail": "(ex.) Data security is always our number one **priority**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "scalable",
+    "phonetic": "/ˈskeɪləbl/",
+    "meaning": "có thể mở rộng quy mô",
+    "detail": "(ex.) Cloud hosting makes the backend easily **scalable**.",
     "category": "Công việc"
   }
 ]

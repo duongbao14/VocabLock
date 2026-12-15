@@ -9,8 +9,8 @@
     "titleEn": "English Elementary (A1–A2)",
     "subtitleVi": "Từ vựng giao tiếp nền tảng",
     "subtitleEn": "Core elementary vocabulary",
-    "wordCount": 10,
-    "sizeLabel": "10 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/en_a1_a2.json"
   },
   {
@@ -23,8 +23,8 @@
     "titleEn": "English Intermediate & Work (B1–B2)",
     "subtitleVi": "Từ vựng công sở, tài chính, công nghệ",
     "subtitleEn": "Workplace, finance & tech vocabulary",
-    "wordCount": 10,
-    "sizeLabel": "10 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/en_b1_b2.json"
   },
   {
@@ -37,8 +37,8 @@
     "titleEn": "English Advanced & IELTS (C1–C2)",
     "subtitleVi": "Từ vựng học thuật band 7.0+",
     "subtitleEn": "Band 7.0+ academic vocabulary",
-    "wordCount": 8,
-    "sizeLabel": "8 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/en_c1_c2.json"
   },
   {
@@ -51,8 +51,8 @@
     "titleEn": "Japanese Beginner (JLPT N5)",
     "subtitleVi": "Từ vựng Kanji + Hiragana + Romaji N5",
     "subtitleEn": "JLPT N5 vocabulary",
-    "wordCount": 8,
-    "sizeLabel": "8 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ja_n5.json"
   },
   {
@@ -65,8 +65,8 @@
     "titleEn": "Japanese Intermediate (JLPT N4–N3)",
     "subtitleVi": "Từ vựng đời sống & văn phòng",
     "subtitleEn": "Daily & office Japanese vocabulary",
-    "wordCount": 6,
-    "sizeLabel": "6 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ja_n4_n3.json"
   },
   {
@@ -79,8 +79,8 @@
     "titleEn": "Japanese Advanced (JLPT N2–N1)",
     "subtitleVi": "Từ vựng thương mại, báo chí & kính ngữ",
     "subtitleEn": "Advanced business & media Japanese",
-    "wordCount": 0,
-    "sizeLabel": "0 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ja_n2_n1.json"
   },
   {
@@ -93,8 +93,8 @@
     "titleEn": "Korean Beginner (TOPIK I)",
     "subtitleVi": "Từ vựng giao tiếp sinh hoạt TOPIK 1–2",
     "subtitleEn": "TOPIK I vocabulary",
-    "wordCount": 8,
-    "sizeLabel": "8 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ko_topik1.json"
   },
   {
@@ -107,8 +107,8 @@
     "titleEn": "Korean Intermediate (TOPIK II 3–4)",
     "subtitleVi": "Từ vựng công sở, du học và xã hội",
     "subtitleEn": "Workplace & social Korean",
-    "wordCount": 6,
-    "sizeLabel": "6 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ko_topik2_mid.json"
   },
   {
@@ -121,8 +121,8 @@
     "titleEn": "Korean Advanced (TOPIK II 5–6)",
     "subtitleVi": "Từ vựng chuyên ngành & học thuật",
     "subtitleEn": "Specialized & academic Korean",
-    "wordCount": 0,
-    "sizeLabel": "0 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/ko_topik2_high.json"
   },
   {
@@ -135,8 +135,8 @@
     "titleEn": "Chinese Beginner (HSK 1–2)",
     "subtitleVi": "Chữ Hán giản thể + Pinyin HSK 1–2",
     "subtitleEn": "HSK 1–2 vocabulary",
-    "wordCount": 8,
-    "sizeLabel": "8 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/zh_hsk1_2.json"
   },
   {
@@ -149,8 +149,8 @@
     "titleEn": "Chinese Intermediate (HSK 3–4)",
     "subtitleVi": "Từ vựng giao tiếp, đặt hàng và công việc",
     "subtitleEn": "Business & fluent Chinese",
-    "wordCount": 6,
-    "sizeLabel": "6 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/zh_hsk3_4.json"
   },
   {
@@ -163,8 +163,8 @@
     "titleEn": "Chinese Advanced (HSK 5–6)",
     "subtitleVi": "Từ vựng chuyên sâu và thành ngữ",
     "subtitleEn": "Advanced Chinese & idioms",
-    "wordCount": 0,
-    "sizeLabel": "0 từ",
+    "wordCount": 25,
+    "sizeLabel": "25 từ",
     "remoteUrl": "https://raw.githubusercontent.com/duongbao14/VocabLock/main/packs/zh_hsk5_6.json"
   }
 ]

@@ -1,1 +1,177 @@
-[]
+[
+  {
+    "word": "合同",
+    "phonetic": "hétong",
+    "meaning": "hợp đồng",
+    "detail": "(ex.) 仔细阅读**合同**条款。(Đọc kỹ các điều khoản hợp đồng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "策略",
+    "phonetic": "cèlüè",
+    "meaning": "sách lược, chiến lược",
+    "detail": "(ex.) 调整市场营销**策略**。(Điều chỉnh chiến lược tiếp thị.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "谈判",
+    "phonetic": "tánpàn",
+    "meaning": "đàm phán",
+    "detail": "(ex.) 双方正在进行商务**谈判**。(Hai bên đang tiến hành đàm phán thương mại.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "分析",
+    "phonetic": "fēnxī",
+    "meaning": "phân tích",
+    "detail": "(ex.) 深入**分析**用户数据。(Phân tích chuyên sâu dữ liệu người dùng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "利润",
+    "phonetic": "lìrùn",
+    "meaning": "lợi nhuận",
+    "detail": "(ex.) 企业的净**利润**稳步增长。(Lợi nhuận ròng của doanh nghiệp tăng trưởng ổn định.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "投资",
+    "phonetic": "tóuzī",
+    "meaning": "đầu tư",
+    "detail": "(ex.) 谨慎评估**投资**风险。(Đánh giá thận trọng rủi ro đầu tư.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "保障",
+    "phonetic": "bǎozhàng",
+    "meaning": "bảo đảm",
+    "detail": "(ex.) 全力**保障**资金安全。(Dốc toàn lực bảo đảm an toàn nguồn vốn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "信任",
+    "phonetic": "xìnrèn",
+    "meaning": "sự tín nhiệm, tin cậy",
+    "detail": "(ex.) 赢得客户的长期**信任**。(Giành được sự tin cậy lâu dài của khách hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "责任",
+    "phonetic": "zérèn",
+    "meaning": "trách nhiệm",
+    "detail": "(ex.) 勇于承担**责任**。(Dũng cảm gánh vác trách nhiệm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "改善",
+    "phonetic": "gǎishàn",
+    "meaning": "cải thiện",
+    "detail": "(ex.) 不断**改善**产品质量。(Không ngừng cải thiện chất lượng sản phẩm.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "维持",
+    "phonetic": "wéichí",
+    "meaning": "duy trì",
+    "detail": "(ex.) **维持**良好的合作关系。(Duy trì mối quan hệ hợp tác tốt đẹp.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "扩大",
+    "phonetic": "kuòdà",
+    "meaning": "mở rộng",
+    "detail": "(ex.) 进一步**扩大**业务范围。(Mở rộng hơn nữa phạm vi nghiệp vụ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "根据",
+    "phonetic": "gēnjù",
+    "meaning": "căn cứ, dựa theo",
+    "detail": "(ex.) **根据**实际情况做出调整。(Dựa theo tình hình thực tế để điều chỉnh.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "现象",
+    "phonetic": "xiànxiàng",
+    "meaning": "hiện tượng",
+    "detail": "(ex.) 这种社会**现象**值得关注。(Hiện tượng xã hội này đáng được quan tâm.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "趋势",
+    "phonetic": "qūshì",
+    "meaning": "xu thế, xu hướng",
+    "detail": "(ex.) 顺应数字化发展的**趋势**。(Thuận theo xu thế phát triển số hóa.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "风险",
+    "phonetic": "fēngxiǎn",
+    "meaning": "rủi ro",
+    "detail": "(ex.) 有效控制信贷**风险**。(Kiểm soát hiệu quả rủi ro tín dụng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "措施",
+    "phonetic": "cuòshī",
+    "meaning": "biện pháp",
+    "detail": "(ex.) 采取严格的安全**措施**。(Áp dụng các biện pháp an toàn nghiêm ngặt.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "系统",
+    "phonetic": "xìtǒng",
+    "meaning": "hệ thống",
+    "detail": "(ex.) 升级后台管理**系统**。(Nâng cấp hệ thống quản lý hậu đài.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "评估",
+    "phonetic": "pínggū",
+    "meaning": "đánh giá, thẩm định",
+    "detail": "(ex.) 全面**评估**项目可行性。(Đánh giá toàn diện tính khả thi của dự án.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "稳定",
+    "phonetic": "wěndìng",
+    "meaning": "ổn định",
+    "detail": "(ex.) 保持系统长期**稳定**运行。(Duy trì hệ thống vận hành ổn định lâu dài.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "持续",
+    "phonetic": "chíxù",
+    "meaning": "liên tục, bền vững",
+    "detail": "(ex.) 实现业务**持续**增长。(Thực hiện tăng trưởng kinh doanh bền vững.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "创新",
+    "phonetic": "chuàngxīn",
+    "meaning": "đổi mới, sáng tạo",
+    "detail": "(ex.) 技术**创新**是核心竞争力。(Đổi mới công nghệ là năng lực cạnh tranh cốt lõi.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "贡献",
+    "phonetic": "gòngxiàn",
+    "meaning": "cống hiến, đóng góp",
+    "detail": "(ex.) 为团队做出重要**贡献**。(Đóng góp quan trọng cho đội ngũ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "掌握",
+    "phonetic": "zhǎngwò",
+    "meaning": "nắm vững",
+    "detail": "(ex.) 熟练**掌握**多种外语。(Nắm vững thành thạo nhiều ngoại ngữ.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "突破",
+    "phonetic": "tūpò",
+    "meaning": "đột phá",
+    "detail": "(ex.) 在技术领域取得重大**突破**。(Đạt được đột phá lớn trong lĩnh vực công nghệ.)",
+    "category": "Học thuật"
+  }
+]

@@ -1,9 +1,23 @@
 [
   {
+    "word": "회사",
+    "phonetic": "hoesa",
+    "meaning": "công ty",
+    "detail": "(ex.) 우리 **회사**는 서울에 있습니다。(Công ty chúng tôi ở Seoul.)",
+    "category": "Công việc"
+  },
+  {
     "word": "회의",
     "phonetic": "hoeui",
     "meaning": "cuộc họp",
     "detail": "(ex.) 오전 열 시에 중요한 **회의**가 있어요。(10 giờ sáng có cuộc họp quan trọng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "준비하다",
+    "phonetic": "junbihada",
+    "meaning": "chuẩn bị",
+    "detail": "(ex.) 내일 발표를 **준비하다**。(Chuẩn bị cho bài thuyết trình ngày mai.)",
     "category": "Công việc"
   },
   {
@@ -28,6 +42,13 @@
     "category": "Công việc"
   },
   {
+    "word": "경험",
+    "phonetic": "gyeongheom",
+    "meaning": "kinh nghiệm, trải nghiệm",
+    "detail": "(ex.) 아주 값진 **경험**을 했습니다。(Tôi đã có một trải nghiệm rất quý giá.)",
+    "category": "Học thuật"
+  },
+  {
     "word": "목표",
     "phonetic": "mokpyo",
     "meaning": "mục tiêu",
@@ -35,10 +56,122 @@
     "category": "Công việc"
   },
   {
+    "word": "방법",
+    "phonetic": "bangbeop",
+    "meaning": "phương pháp, cách thức",
+    "detail": "(ex.) 더 효율적인 **방법**을 찾다。(Tìm phương pháp hiệu quả hơn.)",
+    "category": "Học thuật"
+  },
+  {
     "word": "발전하다",
     "phonetic": "baljeonhada",
     "meaning": "phát triển",
     "detail": "(ex.) 기술이 빠르게 **발전하다**。(Công nghệ phát triển nhanh chóng.)",
     "category": "Học thuật"
+  },
+  {
+    "word": "계획",
+    "phonetic": "gyehoek",
+    "meaning": "kế hoạch",
+    "detail": "(ex.) 이번 달 **계획**을 세우다。(Lập kế hoạch tháng này.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "해결하다",
+    "phonetic": "haegyeolhada",
+    "meaning": "giải quyết",
+    "detail": "(ex.) 문제를 빠르고 정확하게 **해결하다**。(Giải quyết vấn đề nhanh và chính xác.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "연락하다",
+    "phonetic": "yeollakhada",
+    "meaning": "liên lạc",
+    "detail": "(ex.) 도착하면 바로 **연락하다**。(Khi đến nơi hãy liên lạc ngay.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "설명하다",
+    "phonetic": "seolmyeonghada",
+    "meaning": "giải thích",
+    "detail": "(ex.) 고객에게 조건을 자세히 **설명하다**。(Giải thích chi tiết điều kiện cho khách hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "선택하다",
+    "phonetic": "seontaekhada",
+    "meaning": "lựa chọn",
+    "detail": "(ex.) 가장 좋은 옵션을 **선택하다**。(Lựa chọn phương án tốt nhất.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "관리하다",
+    "phonetic": "gwallihada",
+    "meaning": "quản lý",
+    "detail": "(ex.) 일정을 체계적으로 **관리하다**。(Quản lý lịch trình một cách có hệ thống.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "신청하다",
+    "phonetic": "sincheonghada",
+    "meaning": "đăng ký, nộp đơn",
+    "detail": "(ex.) 온라인으로 대출을 **신청하다**。(Đăng ký hồ sơ trực tuyến.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "승인하다",
+    "phonetic": "seunginhada",
+    "meaning": "phê duyệt, chấp thuận",
+    "detail": "(ex.) 관리자가 요청을 **승인하다**。(Quản lý phê duyệt yêu cầu.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "안전하다",
+    "phonetic": "anjeonhada",
+    "meaning": "an toàn",
+    "detail": "(ex.) 이 시스템은 매우 **안전하다**。(Hệ thống này rất an toàn.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "편리하다",
+    "phonetic": "pyeollihada",
+    "meaning": "tiện lợi",
+    "detail": "(ex.) 모바일 결제가 정말 **편리하다**。(Thanh toán di động thật sự tiện lợi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "결과",
+    "phonetic": "gyeolgwa",
+    "meaning": "kết quả",
+    "detail": "(ex.) 좋은 **결과**를 기대합니다。(Tôi kỳ vọng một kết quả tốt đẹp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "과정",
+    "phonetic": "gwajeong",
+    "meaning": "quá trình",
+    "detail": "(ex.) 모든 **과정**을 투명하게 공개하다。(Công khai minh bạch toàn bộ quá trình.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "협력하다",
+    "phonetic": "hyeomnyeokhada",
+    "meaning": "hợp tác",
+    "detail": "(ex.) 두 팀이 서로 **협력하다**。(Hai nhóm hợp tác lẫn nhau.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "달성하다",
+    "phonetic": "dalseonghada",
+    "meaning": "đạt được",
+    "detail": "(ex.) 일일 학습 목표를 **달성하다**。(Đạt được mục tiêu học tập hàng ngày.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "추천하다",
+    "phonetic": "chucheonhada",
+    "meaning": "gợi ý, đề cử",
+    "detail": "(ex.) 이 앱을 친구에게 **추천하다**。(Giới thiệu ứng dụng này cho bạn bè.)",
+    "category": "Giao tiếp"
   }
 ]

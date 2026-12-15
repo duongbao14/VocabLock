@@ -1,1 +1,177 @@
-[]
+[
+  {
+    "word": "계약서",
+    "phonetic": "gyeyakseo",
+    "meaning": "bản hợp đồng",
+    "detail": "(ex.) **계약서** 내용을 꼼꼼히 검토하다。(Xem xét kỹ lưỡng nội dung bản hợp đồng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "효율성",
+    "phonetic": "hyoyulseong",
+    "meaning": "tính hiệu quả, hiệu suất",
+    "detail": "(ex.) 업무의 **효율성**을 극대화하다。(Tối đa hóa hiệu suất công việc.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "전략",
+    "phonetic": "jeollyak",
+    "meaning": "chiến lược",
+    "detail": "(ex.) 새로운 마케팅 **전략**을 수립하다。(Thiết lập chiến lược tiếp thị mới.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "협상",
+    "phonetic": "hyeopsang",
+    "meaning": "sự đàm phán, thương lượng",
+    "detail": "(ex.) 유리한 조건으로 **협상**을 마치다。(Kết thúc đàm phán với điều kiện có lợi.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "분석하다",
+    "phonetic": "bunseokhada",
+    "meaning": "phân tích",
+    "detail": "(ex.) 시장 데이터를 정확히 **분석하다**。(Phân tích chính xác dữ liệu thị trường.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "수익",
+    "phonetic": "suik",
+    "meaning": "lợi nhuận, doanh thu",
+    "detail": "(ex.) 안정적인 **수익** 구조를 만들다。(Tạo dựng cơ cấu lợi nhuận ổn định.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "투자하다",
+    "phonetic": "tujahada",
+    "meaning": "đầu tư",
+    "detail": "(ex.) 미래 가치에 과감히 **투자하다**。(Mạnh dạn đầu tư vào giá trị tương lai.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "보장하다",
+    "phonetic": "bojanghada",
+    "meaning": "bảo đảm",
+    "detail": "(ex.) 개인 정보 보호를 철저히 **보장하다**。(Bảo đảm triệt để việc bảo vệ thông tin cá nhân.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "신뢰",
+    "phonetic": "silloe",
+    "meaning": "sự tin cậy, tín nhiệm",
+    "detail": "(ex.) 고객과의 **신뢰**가 가장 중요하다。(Sự tin cậy với khách hàng là quan trọng nhất.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "책임감",
+    "phonetic": "chaegimgam",
+    "meaning": "tinh thần trách nhiệm",
+    "detail": "(ex.) 강한 **책임감**을 가지고 일하다。(Làm việc với tinh thần trách nhiệm cao.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "개선하다",
+    "phonetic": "gaeseonhada",
+    "meaning": "cải thiện, cải tiến",
+    "detail": "(ex.) 사용자 경험을 지속적으로 **개선하다**。(Liên tục cải thiện trải nghiệm người dùng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "유지하다",
+    "phonetic": "yujihada",
+    "meaning": "duy trì",
+    "detail": "(ex.) 높은 품질 수준을 **유지하다**。(Duy trì tiêu chuẩn chất lượng cao.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "확장하다",
+    "phonetic": "hwakjanghada",
+    "meaning": "mở rộng",
+    "detail": "(ex.) 해외 시장으로 사업을 **확장하다**。(Mở rộng kinh doanh ra thị trường nước ngoài.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "근거",
+    "phonetic": "geungeo",
+    "meaning": "căn cứ, cơ sở",
+    "detail": "(ex.) 객관적인 **근거**를 제시하다。(Đưa ra căn cứ khách quan.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "현상",
+    "phonetic": "hyeonsang",
+    "meaning": "hiện tượng",
+    "detail": "(ex.) 이러한 경제 **현상**을 연구하다。(Nghiên cứu hiện tượng kinh tế này.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "추세",
+    "phonetic": "chuse",
+    "meaning": "xu thế, xu hướng",
+    "detail": "(ex.) 최근 기술 **추세**를 빠르게 파악하다。(Nắm bắt nhanh xu thế công nghệ gần đây.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "위험",
+    "phonetic": "wiheom",
+    "meaning": "rủi ro, nguy hiểm",
+    "detail": "(ex.) 금융 **위험**을 사전에 예방하다。(Phòng ngừa trước rủi ro tài chính.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "대책",
+    "phonetic": "daechaek",
+    "meaning": "đối sách, giải pháp",
+    "detail": "(ex.) 효과적인 **대책**을 마련하다。(Chuẩn bị đối sách hiệu quả.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "보안",
+    "phonetic": "boan",
+    "meaning": "bảo mật, an ninh",
+    "detail": "(ex.) 서버 **보안**을 한층 강화하다。(Tăng cường hơn nữa bảo mật máy chủ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "자동화",
+    "phonetic": "jadonghwa",
+    "meaning": "tự động hóa",
+    "detail": "(ex.) 업무 프로세스 **자동화**를 구축하다。(Xây dựng tự động hóa quy trình công việc.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "평가하다",
+    "phonetic": "pyeonggahada",
+    "meaning": "đánh giá, thẩm định",
+    "detail": "(ex.) 성과를 공정하게 **평가하다**。(Đánh giá thành quả một cách công bằng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "체계적",
+    "phonetic": "chegyejeok",
+    "meaning": "có hệ thống",
+    "detail": "(ex.) **체계적**인 학습 습관을 기르다。(Rèn luyện thói quen học tập có hệ thống.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "지속적",
+    "phonetic": "jisokjeok",
+    "meaning": "liên tục, bền vững",
+    "detail": "(ex.) **지속적**인 성장을 이루다。(Đạt được sự tăng trưởng bền vững.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "혁신",
+    "phonetic": "hyeoksin",
+    "meaning": "đổi mới, cách tân",
+    "detail": "(ex.) 끊임없는 기술 **혁신**을 추구하다。(Theo đuổi sự đổi mới công nghệ không ngừng.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "기여하다",
+    "phonetic": "giyeohada",
+    "meaning": "đóng góp, cống hiến",
+    "detail": "(ex.) 회사 발전에 크게 **기여하다**。(Đóng góp lớn cho sự phát triển của công ty.)",
+    "category": "Công việc"
+  }
+]

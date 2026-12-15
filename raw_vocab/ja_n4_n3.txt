@@ -1,6 +1,25 @@
 仕事 | しごと · shigoto | công việc | (ex.) **仕事**が忙しいです。(Công việc đang bận rộn.) | Công việc
+会社 | かいしゃ · kaisha | công ty | (ex.) 朝八時に**会社**へ行きます。(8 giờ sáng đi đến công ty.) | Công việc
 会議 | かいぎ · kaigi | cuộc họp | (ex.) 午後から重要な**会議**があります。(Từ chiều có cuộc họp quan trọng.) | Công việc
+準備 | じゅんび · junbi | chuẩn bị | (ex.) 資料の**準備**をする。(Chuẩn bị tài liệu.) | Công việc
 確認 | かくにん · kakunin | xác nhận, kiểm tra | (ex.) 内容をもう一度**確認**してください。(Vui lòng kiểm tra lại nội dung.) | Công việc
 連絡 | れんらく · renraku | liên lạc, báo tin | (ex.) 後でメールで**連絡**します。(Tôi sẽ liên lạc qua email sau.) | Công việc
 報告 | ほうこく · hōkoku | báo cáo | (ex.) 上司に結果を**報告**する。(Báo cáo kết quả cho cấp trên.) | Công việc
+経験 | けいけん · keiken | kinh nghiệm | (ex.) いい**経験**になりました。(Đã trở thành một kinh nghiệm quý.) | Học thuật
+必要 | ひつよう · hitsuyō | cần thiết | (ex.) パスポートが**必要**です。(Cần có hộ chiếu.) | Cơ bản
+問題 | もんだい · mondai | vấn đề, câu hỏi | (ex.) 全く**問題**ありません。(Hoàn toàn không có vấn đề gì.) | Công việc
 解決 | かいけつ · kaiketsu | giải quyết | (ex.) トラブルを早く**解決**する。(Giải quyết sự cố nhanh chóng.) | Công việc
+成功 | せいこう · seikō | thành công | (ex.) プロジェクトが**成功**した。(Dự án đã thành công.) | Công việc
+予定 | よてい · yotei | dự định, lịch trình | (ex.) 来週出張する**予定**です。(Tuần sau tôi dự định đi công tác.) | Công việc
+説明 | せつめい · setsumei | giải thích | (ex.) 詳しく**説明**してください。(Hãy giải thích chi tiết.) | Giao tiếp
+相談 | そうだん · sōdan | trao đổi, bàn bạc | (ex.) 先輩に**相談**する。(Bàn bạc với tiền bối.) | Công việc
+決定 | けってい · kettei | quyết định | (ex.) 会議で方針が**決定**した。(Phương hướng đã được quyết định trong cuộc họp.) | Công việc
+安全 | あんぜん · anzen | an toàn | (ex.) **安全**第一で作業する。(Làm việc đặt an toàn lên hàng đầu.) | Cơ bản
+便利 | べんり · benri | tiện lợi | (ex.) この駅はとても**便利**です。(Nhà ga này rất tiện lợi.) | Cơ bản
+努力 | どりょく · doryoku | nỗ lực | (ex.) 毎日**努力**を続ける。(Tiếp tục nỗ lực mỗi ngày.) | Cơ bản
+目標 | もくひょう · mokuhyō | mục tiêu | (ex.) 高い**目標**を達成する。(Đạt được mục tiêu cao.) | Công việc
+管理 | かんり · kanri | quản lý | (ex.) データをしっかり**管理**する。(Quản lý dữ liệu chặt chẽ.) | Công việc
+予約 | よやく · yoyaku | đặt trước | (ex.) ホテルを**予約**しました。(Tôi đã đặt trước khách sạn.) | Giao tiếp
+変更 | へんこう · henkō | thay đổi | (ex.) 時間の**変更**をお願いします。(Vui lòng thay đổi thời gian.) | Công việc
+安心 | あんしん · anshin | yên tâm | (ex.) それを聞いて**安心**しました。(Nghe vậy tôi đã yên tâm.) | Giao tiếp
+参加 | さんか · sanka | tham gia | (ex.) イベントに**参加**する。(Tham gia sự kiện.) | Giao tiếp

@@ -1,8 +1,25 @@
-ambiguous | /æmˈbɪɡjuəs/ | mơ hồ, đa nghĩa | (ex.) Avoid **ambiguous** terms in legal contracts. | Học thuật
-catalyst | /ˈkætəlɪst/ | chất xúc tác, động lực thúc đẩy | (ex.) AI acted as a **catalyst** for rapid innovation. | Học thuật
-fluctuate | /ˈflʌktʃueɪt/ | biến động, dao động | (ex.) Crypto prices **fluctuate** wildly every hour. | Học thuật
-mitigate | /ˈmɪtɪɡeɪt/ | giảm thiểu, làm dịu bớt | (ex.) Risk controls help **mitigate** financial losses. | Học thuật
-paradigm | /ˈpærədaɪm/ | mô hình, hệ tư tưởng chuẩn | (ex.) Cloud computing created a new **paradigm**. | Học thuật
-resilient | /rɪˈzɪliənt/ | kiên cường, bền bỉ | (ex.) Small businesses proved remarkably **resilient**. | Học thuật
-substantiate | /səbˈstænʃieɪt/ | chứng minh bằng bằng chứng | (ex.) Please **substantiate** your claim with real metrics. | Học thuật
-viable | /ˈvaɪəbl/ | khả thi, có thể tồn tại | (ex.) Subscription is a **viable** revenue model. | Học thuật
+ambiguous | /æmˈbɪɡjuəs/ | mơ hồ, đa nghĩa | (ex.) Avoid **ambiguous** clauses in binding agreements. | Học thuật
+catalyst | /ˈkætəlɪst/ | chất xúc tác, động lực | (ex.) Artificial intelligence acted as a **catalyst** for growth. | Học thuật
+fluctuate | /ˈflʌktʃueɪt/ | biến động, dao động | (ex.) Market prices **fluctuate** rapidly during major news. | Học thuật
+mitigate | /ˈmɪtɪɡeɪt/ | giảm thiểu, làm dịu bớt | (ex.) Strict verification helps **mitigate** default risks. | Học thuật
+paradigm | /ˈpærədaɪm/ | mô hình, hệ chuẩn mực | (ex.) Remote work created a completely new **paradigm**. | Học thuật
+resilient | /rɪˈzɪliənt/ | kiên cường, bền bỉ | (ex.) Small enterprises proved remarkably **resilient**. | Học thuật
+substantiate | /səbˈstænʃieɪt/ | chứng minh bằng bằng chứng | (ex.) Please **substantiate** your proposal with real metrics. | Học thuật
+viable | /ˈvaɪəbl/ | khả thi, có thể tồn tại | (ex.) Subscription is a **viable** long-term business model. | Học thuật
+accumulate | /əˈkjuːmjəleɪt/ | tích lũy | (ex.) Investors **accumulate** assets steadily over time. | Học thuật
+advocate | /ˈædvəkeɪt/ | ủng hộ, biện hộ | (ex.) Experts **advocate** transparent lending policies. | Học thuật
+coherent | /koʊˈhɪrənt/ | mạch lạc, chặt chẽ | (ex.) She presented a clear and **coherent** business strategy. | Học thuật
+comprehensive | /ˌkɑːmprɪˈhensɪv/ | toàn diện, bao quát | (ex.) The report offers a **comprehensive** risk analysis. | Học thuật
+consolidate | /kənˈsɑːlɪdeɪt/ | củng cố, hợp nhất | (ex.) The company plans to **consolidate** its regional branches. | Học thuật
+deteriorate | /dɪˈtɪriəreɪt/ | xấu đi, suy thoái | (ex.) Relations may **deteriorate** without honest communication. | Học thuật
+discrepancy | /dɪˈskrepənsi/ | sự chênh lệch, sai khác | (ex.) Auditors found a minor **discrepancy** in the ledger. | Học thuật
+empirical | /ɪmˈpɪrɪkl/ | thực nghiệm, dựa trên thực tế | (ex.) Our conclusions are backed by **empirical** evidence. | Học thuật
+exacerbate | /ɪɡˈzæsərbeɪt/ | làm trầm trọng thêm | (ex.) High interest rates can **exacerbate** borrower stress. | Học thuật
+feasible | /ˈfiːzəbl/ | khả thi, thực hiện được | (ex.) Expanding into Europe is financially **feasible** next year. | Học thuật
+hypothesis | /haɪˈpɑːθəsɪs/ | giả thuyết | (ex.) User testing confirmed our initial product **hypothesis**. | Học thuật
+inevitable | /ɪnˈevɪtəbl/ | không thể tránh khỏi | (ex.) Digital transformation is **inevitable** in banking. | Học thuật
+intrinsic | /ɪnˈtrɪnzɪk/ | nội tại, bản chất | (ex.) Gold holds **intrinsic** value across every century. | Học thuật
+lucrative | /ˈluːkrətɪv/ | sinh lời cao | (ex.) Enterprise software is a highly **lucrative** sector. | Học thuật
+predominant | /prɪˈdɑːmɪnənt/ | chiếm ưu thế, nổi trội | (ex.) Mobile payments are now **predominant** in Asia. | Học thuật
+scrutinize | /ˈskruːtənaɪz/ | xem xét kỹ lưỡng | (ex.) Regulators **scrutinize** every cross-border transfer. | Học thuật
+ubiquitous | /juːˈbɪkwɪtəs/ | có mặt ở khắp nơi | (ex.) QR codes have become **ubiquitous** in retail stores. | Học thuật

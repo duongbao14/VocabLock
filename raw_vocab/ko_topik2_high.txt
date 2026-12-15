@@ -1,0 +1,25 @@
+계약서 | gyeyakseo | bản hợp đồng | (ex.) **계약서** 내용을 꼼꼼히 검토하다。(Xem xét kỹ lưỡng nội dung bản hợp đồng.) | Công việc
+효율성 | hyoyulseong | tính hiệu quả, hiệu suất | (ex.) 업무의 **효율성**을 극대화하다。(Tối đa hóa hiệu suất công việc.) | Công việc
+전략 | jeollyak | chiến lược | (ex.) 새로운 마케팅 **전략**을 수립하다。(Thiết lập chiến lược tiếp thị mới.) | Công việc
+협상 | hyeopsang | sự đàm phán, thương lượng | (ex.) 유리한 조건으로 **협상**을 마치다。(Kết thúc đàm phán với điều kiện có lợi.) | Công việc
+분석하다 | bunseokhada | phân tích | (ex.) 시장 데이터를 정확히 **분석하다**。(Phân tích chính xác dữ liệu thị trường.) | Học thuật
+수익 | suik | lợi nhuận, doanh thu | (ex.) 안정적인 **수익** 구조를 만들다。(Tạo dựng cơ cấu lợi nhuận ổn định.) | Công việc
+투자하다 | tujahada | đầu tư | (ex.) 미래 가치에 과감히 **투자하다**。(Mạnh dạn đầu tư vào giá trị tương lai.) | Công việc
+보장하다 | bojanghada | bảo đảm | (ex.) 개인 정보 보호를 철저히 **보장하다**。(Bảo đảm triệt để việc bảo vệ thông tin cá nhân.) | Công việc
+신뢰 | silloe | sự tin cậy, tín nhiệm | (ex.) 고객과의 **신뢰**가 가장 중요하다。(Sự tin cậy với khách hàng là quan trọng nhất.) | Công việc
+책임감 | chaegimgam | tinh thần trách nhiệm | (ex.) 강한 **책임감**을 가지고 일하다。(Làm việc với tinh thần trách nhiệm cao.) | Công việc
+개선하다 | gaeseonhada | cải thiện, cải tiến | (ex.) 사용자 경험을 지속적으로 **개선하다**。(Liên tục cải thiện trải nghiệm người dùng.) | Công việc
+유지하다 | yujihada | duy trì | (ex.) 높은 품질 수준을 **유지하다**。(Duy trì tiêu chuẩn chất lượng cao.) | Học thuật
+확장하다 | hwakjanghada | mở rộng | (ex.) 해외 시장으로 사업을 **확장하다**。(Mở rộng kinh doanh ra thị trường nước ngoài.) | Công việc
+근거 | geungeo | căn cứ, cơ sở | (ex.) 객관적인 **근거**를 제시하다。(Đưa ra căn cứ khách quan.) | Học thuật
+현상 | hyeonsang | hiện tượng | (ex.) 이러한 경제 **현상**을 연구하다。(Nghiên cứu hiện tượng kinh tế này.) | Học thuật
+추세 | chuse | xu thế, xu hướng | (ex.) 최근 기술 **추세**를 빠르게 파악하다。(Nắm bắt nhanh xu thế công nghệ gần đây.) | Học thuật
+위험 | wiheom | rủi ro, nguy hiểm | (ex.) 금융 **위험**을 사전에 예방하다。(Phòng ngừa trước rủi ro tài chính.) | Công việc
+대책 | daechaek | đối sách, giải pháp | (ex.) 효과적인 **대책**을 마련하다。(Chuẩn bị đối sách hiệu quả.) | Học thuật
+보안 | boan | bảo mật, an ninh | (ex.) 서버 **보안**을 한층 강화하다。(Tăng cường hơn nữa bảo mật máy chủ.) | Công việc
+자동화 | jadonghwa | tự động hóa | (ex.) 업무 프로세스 **자동화**를 구축하다。(Xây dựng tự động hóa quy trình công việc.) | Công việc
+평가하다 | pyeonggahada | đánh giá, thẩm định | (ex.) 성과를 공정하게 **평가하다**。(Đánh giá thành quả một cách công bằng.) | Công việc
+체계적 | chegyejeok | có hệ thống | (ex.) **체계적**인 학습 습관을 기르다。(Rèn luyện thói quen học tập có hệ thống.) | Học thuật
+지속적 | jisokjeok | liên tục, bền vững | (ex.) **지속적**인 성장을 이루다。(Đạt được sự tăng trưởng bền vững.) | Học thuật
+혁신 | hyeoksin | đổi mới, cách tân | (ex.) 끊임없는 기술 **혁신**을 추구하다。(Theo đuổi sự đổi mới công nghệ không ngừng.) | Học thuật
+기여하다 | giyeohada | đóng góp, cống hiến | (ex.) 회사 발전에 크게 **기여하다**。(Đóng góp lớn cho sự phát triển của công ty.) | Công việc

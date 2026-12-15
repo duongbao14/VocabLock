@@ -1,6 +1,25 @@
+회사 | hoesa | công ty | (ex.) 우리 **회사**는 서울에 있습니다。(Công ty chúng tôi ở Seoul.) | Công việc
 회의 | hoeui | cuộc họp | (ex.) 오전 열 시에 중요한 **회의**가 있어요。(10 giờ sáng có cuộc họp quan trọng.) | Công việc
+준비하다 | junbihada | chuẩn bị | (ex.) 내일 발표를 **준비하다**。(Chuẩn bị cho bài thuyết trình ngày mai.) | Công việc
 결정하다 | gyeoljeonghada | quyết định | (ex.) 신중하게 생각하고 **결정하다**。(Suy nghĩ cẩn trọng rồi quyết định.) | Công việc
 확인하다 | hwaginhada | xác nhận, kiểm tra | (ex.) 입금 내역을 다시 **확인하다**。(Kiểm tra lại lịch sử chuyển khoản.) | Công việc
 성공하다 | seonggonghada | thành công | (ex.) 새로운 사업이 크게 **성공하다**。(Dự án mới thành công lớn.) | Công việc
+경험 | gyeongheom | kinh nghiệm, trải nghiệm | (ex.) 아주 값진 **경험**을 했습니다。(Tôi đã có một trải nghiệm rất quý giá.) | Học thuật
 목표 | mokpyo | mục tiêu | (ex.) 올해의 **목표**를 달성하다。(Đạt được mục tiêu của năm nay.) | Công việc
+방법 | bangbeop | phương pháp, cách thức | (ex.) 더 효율적인 **방법**을 찾다。(Tìm phương pháp hiệu quả hơn.) | Học thuật
 발전하다 | baljeonhada | phát triển | (ex.) 기술이 빠르게 **발전하다**。(Công nghệ phát triển nhanh chóng.) | Học thuật
+계획 | gyehoek | kế hoạch | (ex.) 이번 달 **계획**을 세우다。(Lập kế hoạch tháng này.) | Công việc
+해결하다 | haegyeolhada | giải quyết | (ex.) 문제를 빠르고 정확하게 **해결하다**。(Giải quyết vấn đề nhanh và chính xác.) | Công việc
+연락하다 | yeollakhada | liên lạc | (ex.) 도착하면 바로 **연락하다**。(Khi đến nơi hãy liên lạc ngay.) | Giao tiếp
+설명하다 | seolmyeonghada | giải thích | (ex.) 고객에게 조건을 자세히 **설명하다**。(Giải thích chi tiết điều kiện cho khách hàng.) | Công việc
+선택하다 | seontaekhada | lựa chọn | (ex.) 가장 좋은 옵션을 **선택하다**。(Lựa chọn phương án tốt nhất.) | Cơ bản
+관리하다 | gwallihada | quản lý | (ex.) 일정을 체계적으로 **관리하다**。(Quản lý lịch trình một cách có hệ thống.) | Công việc
+신청하다 | sincheonghada | đăng ký, nộp đơn | (ex.) 온라인으로 대출을 **신청하다**。(Đăng ký hồ sơ trực tuyến.) | Công việc
+승인하다 | seunginhada | phê duyệt, chấp thuận | (ex.) 관리자가 요청을 **승인하다**。(Quản lý phê duyệt yêu cầu.) | Công việc
+안전하다 | anjeonhada | an toàn | (ex.) 이 시스템은 매우 **안전하다**。(Hệ thống này rất an toàn.) | Cơ bản
+편리하다 | pyeollihada | tiện lợi | (ex.) 모바일 결제가 정말 **편리하다**。(Thanh toán di động thật sự tiện lợi.) | Cơ bản
+결과 | gyeolgwa | kết quả | (ex.) 좋은 **결과**를 기대합니다。(Tôi kỳ vọng một kết quả tốt đẹp.) | Công việc
+과정 | gwajeong | quá trình | (ex.) 모든 **과정**을 투명하게 공개하다。(Công khai minh bạch toàn bộ quá trình.) | Học thuật
+협력하다 | hyeomnyeokhada | hợp tác | (ex.) 두 팀이 서로 **협력하다**。(Hai nhóm hợp tác lẫn nhau.) | Công việc
+달성하다 | dalseonghada | đạt được | (ex.) 일일 학습 목표를 **달성하다**。(Đạt được mục tiêu học tập hàng ngày.) | Công việc
+추천하다 | chucheonhada | gợi ý, đề cử | (ex.) 이 앱을 친구에게 **추천하다**。(Giới thiệu ứng dụng này cho bạn bè.) | Giao tiếp

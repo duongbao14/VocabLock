@@ -7,10 +7,24 @@
     "category": "Công việc"
   },
   {
+    "word": "会社",
+    "phonetic": "かいしゃ · kaisha",
+    "meaning": "công ty",
+    "detail": "(ex.) 朝八時に**会社**へ行きます。(8 giờ sáng đi đến công ty.)",
+    "category": "Công việc"
+  },
+  {
     "word": "会議",
     "phonetic": "かいぎ · kaigi",
     "meaning": "cuộc họp",
     "detail": "(ex.) 午後から重要な**会議**があります。(Từ chiều có cuộc họp quan trọng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "準備",
+    "phonetic": "じゅんび · junbi",
+    "meaning": "chuẩn bị",
+    "detail": "(ex.) 資料の**準備**をする。(Chuẩn bị tài liệu.)",
     "category": "Công việc"
   },
   {
@@ -35,10 +49,129 @@
     "category": "Công việc"
   },
   {
+    "word": "経験",
+    "phonetic": "けいけん · keiken",
+    "meaning": "kinh nghiệm",
+    "detail": "(ex.) いい**経験**になりました。(Đã trở thành một kinh nghiệm quý.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "必要",
+    "phonetic": "ひつよう · hitsuyō",
+    "meaning": "cần thiết",
+    "detail": "(ex.) パスポートが**必要**です。(Cần có hộ chiếu.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "問題",
+    "phonetic": "もんだい · mondai",
+    "meaning": "vấn đề, câu hỏi",
+    "detail": "(ex.) 全く**問題**ありません。(Hoàn toàn không có vấn đề gì.)",
+    "category": "Công việc"
+  },
+  {
     "word": "解決",
     "phonetic": "かいけつ · kaiketsu",
     "meaning": "giải quyết",
     "detail": "(ex.) トラブルを早く**解決**する。(Giải quyết sự cố nhanh chóng.)",
     "category": "Công việc"
+  },
+  {
+    "word": "成功",
+    "phonetic": "せいこう · seikō",
+    "meaning": "thành công",
+    "detail": "(ex.) プロジェクトが**成功**した。(Dự án đã thành công.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "予定",
+    "phonetic": "よてい · yotei",
+    "meaning": "dự định, lịch trình",
+    "detail": "(ex.) 来週出張する**予定**です。(Tuần sau tôi dự định đi công tác.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "説明",
+    "phonetic": "せつめい · setsumei",
+    "meaning": "giải thích",
+    "detail": "(ex.) 詳しく**説明**してください。(Hãy giải thích chi tiết.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "相談",
+    "phonetic": "そうだん · sōdan",
+    "meaning": "trao đổi, bàn bạc",
+    "detail": "(ex.) 先輩に**相談**する。(Bàn bạc với tiền bối.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "決定",
+    "phonetic": "けってい · kettei",
+    "meaning": "quyết định",
+    "detail": "(ex.) 会議で方針が**決定**した。(Phương hướng đã được quyết định trong cuộc họp.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "安全",
+    "phonetic": "あんぜん · anzen",
+    "meaning": "an toàn",
+    "detail": "(ex.) **安全**第一で作業する。(Làm việc đặt an toàn lên hàng đầu.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "便利",
+    "phonetic": "べんり · benri",
+    "meaning": "tiện lợi",
+    "detail": "(ex.) この駅はとても**便利**です。(Nhà ga này rất tiện lợi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "努力",
+    "phonetic": "どりょく · doryoku",
+    "meaning": "nỗ lực",
+    "detail": "(ex.) 毎日**努力**を続ける。(Tiếp tục nỗ lực mỗi ngày.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "目標",
+    "phonetic": "もくひょう · mokuhyō",
+    "meaning": "mục tiêu",
+    "detail": "(ex.) 高い**目標**を達成する。(Đạt được mục tiêu cao.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "管理",
+    "phonetic": "かんり · kanri",
+    "meaning": "quản lý",
+    "detail": "(ex.) データをしっかり**管理**する。(Quản lý dữ liệu chặt chẽ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "予約",
+    "phonetic": "よやく · yoyaku",
+    "meaning": "đặt trước",
+    "detail": "(ex.) ホテルを**予約**しました。(Tôi đã đặt trước khách sạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "変更",
+    "phonetic": "へんこう · henkō",
+    "meaning": "thay đổi",
+    "detail": "(ex.) 時間の**変更**をお願いします。(Vui lòng thay đổi thời gian.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "安心",
+    "phonetic": "あんしん · anshin",
+    "meaning": "yên tâm",
+    "detail": "(ex.) それを聞いて**安心**しました。(Nghe vậy tôi đã yên tâm.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "参加",
+    "phonetic": "さんか · sanka",
+    "meaning": "tham gia",
+    "detail": "(ex.) イベントに**参加**する。(Tham gia sự kiện.)",
+    "category": "Giao tiếp"
   }
 ]

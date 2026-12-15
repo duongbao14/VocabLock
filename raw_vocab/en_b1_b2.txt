@@ -1,10 +1,25 @@
 accurate | /ˈækjərət/ | chính xác | (ex.) Please make sure the data is **accurate** before sending. | Công việc
-collaborate | /kəˈlæbəreɪt/ | hợp tác, cộng tác | (ex.) Two teams will **collaborate** on this project. | Công việc
+collaborate | /kəˈlæbəreɪt/ | hợp tác, cộng tác | (ex.) Two teams will **collaborate** on this mobile project. | Công việc
 confidential | /ˌkɑːnfɪˈdenʃl/ | bảo mật, tuyệt mật | (ex.) All client records are strictly **confidential**. | Công việc
 deadline | /ˈdedlaɪn/ | hạn chót | (ex.) We are working hard to meet Friday's **deadline**. | Công việc
 negotiate | /nɪˈɡoʊʃieɪt/ | đàm phán, thương lượng | (ex.) We need to **negotiate** better payment terms. | Công việc
-collateral | /kəˈlætərəl/ | tài sản thế chấp | (ex.) The bank asked for property as **collateral**. | Công việc
-deploy | /dɪˈplɔɪ/ | triển khai lên máy chủ | (ex.) We will **deploy** the update tonight at midnight. | Công việc
-installment | /ɪnˈstɔːlmənt/ | trả góp, kỳ thanh toán | (ex.) You can pay in twelve monthly **installment** plans. | Công việc
-revenue | /ˈrevənuː/ | doanh thu | (ex.) Monthly **revenue** grew by twenty percent. | Công việc
-transaction | /trænˈzækʃn/ | giao dịch | (ex.) Every **transaction** is logged with a timestamp. | Công việc
+collateral | /kəˈlætərəl/ | tài sản thế chấp | (ex.) The lender requires property or devices as **collateral**. | Công việc
+deploy | /dɪˈplɔɪ/ | triển khai lên máy chủ | (ex.) We will **deploy** the new update tonight at midnight. | Công việc
+installment | /ɪnˈstɔːlmənt/ | trả góp, kỳ thanh toán | (ex.) Customers can pay in twelve monthly **installment** plans. | Công việc
+revenue | /ˈrevənuː/ | doanh thu | (ex.) Monthly **revenue** grew by twenty percent this quarter. | Công việc
+transaction | /trænˈzækʃn/ | giao dịch | (ex.) Every **transaction** is logged with an exact timestamp. | Công việc
+allocate | /ˈæləkeɪt/ | phân bổ | (ex.) We should **allocate** more budget to marketing. | Công việc
+approve | /əˈpruːv/ | phê duyệt, chấp thuận | (ex.) The manager will **approve** your loan application soon. | Công việc
+automate | /ˈɔːtəmeɪt/ | tự động hóa | (ex.) Bots help **automate** repetitive daily notifications. | Công việc
+benchmark | /ˈbentʃmɑːrk/ | tiêu chuẩn đánh giá | (ex.) Speed and reliability set the industry **benchmark**. | Công việc
+compliant | /kəmˈplaɪənt/ | tuân thủ quy định | (ex.) All financial contracts must be legally **compliant**. | Công việc
+crucial | /ˈkruːʃl/ | cốt yếu, cực kỳ quan trọng | (ex.) Timing is **crucial** when entering a new market. | Công việc
+delegate | /ˈdelɪɡeɪt/ | ủy quyền, giao phó | (ex.) Good leaders know how to **delegate** routine tasks. | Công việc
+efficient | /ɪˈfɪʃnt/ | hiệu quả, năng suất | (ex.) This automated workflow is much more **efficient**. | Công việc
+estimate | /ˈestɪmeɪt/ | ước tính, dự toán | (ex.) Can you **estimate** the total cost of the server? | Công việc
+evaluate | /ɪˈvæljueɪt/ | đánh giá, thẩm định | (ex.) We **evaluate** credit risk before approving any contract. | Công việc
+implement | /ˈɪmplɪment/ | thực thi, triển khai | (ex.) It took two weeks to **implement** the new security rule. | Công việc
+incentive | /ɪnˈsentɪv/ | động lực, chính sách thưởng | (ex.) On-time payments earn customers a discount **incentive**. | Công việc
+leverage | /ˈlevərɪdʒ/ | đòn bẩy, tận dụng | (ex.) Smart founders **leverage** technology to scale fast. | Công việc
+priority | /praɪˈɔːrəti/ | sự ưu tiên | (ex.) Data security is always our number one **priority**. | Công việc
+scalable | /ˈskeɪləbl/ | có thể mở rộng quy mô | (ex.) Cloud hosting makes the backend easily **scalable**. | Công việc
