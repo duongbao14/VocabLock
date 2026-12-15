@@ -1,15 +1,13 @@
 import { Platform } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import {
-  BUILTIN_STARTER_WORDS,
   LangCode,
   RemotePackItem,
-  SRS_INTERVAL_DAYS,
   VocabItem,
 } from "./languagePacks";
 
-const DB_NAME = "vocablock_v1.db";
-const WEB_FALLBACK_KEY = "@vocablock_sqlite_web_v1";
+const DB_NAME = "vocablock_v2.db";
+const WEB_FALLBACK_KEY = "@vocablock_sqlite_web_v2";
 
 let sqliteDb: any = null;
 let webMemoryCache: VocabItem[] | null = null;
@@ -18,7 +16,8 @@ function mapRowToVocab(row: any): VocabItem {
   return {
     id: String(row.id),
     lang: (row.lang || "en") as LangCode,
-    packId: String(row.pack_id || row.packId || "builtin_en"),
+    levelId: String(row.level_id || row.levelId || ""),
+    packId: String(row.pack_id || row.packId || "custom"),
     word: String(row.word || ""),
     phonetic: String(row.phonetic || ""),
     meaning: String(row.meaning || ""),
@@ -42,12 +41,12 @@ export async function initDatabase(): Promise<void> {
     const raw = await AsyncStorage.getItem(WEB_FALLBACK_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed) && parsed.length > 0) {
+      if (Array.isArray(parsed)) {
         webMemoryCache = parsed.map(mapRowToVocab);
         return;
       }
     }
-    await saveWebCache(BUILTIN_STARTER_WORDS);
+    webMemoryCache = [];
     return;
   }
 
@@ -60,7 +59,8 @@ export async function initDatabase(): Promise<void> {
     CREATE TABLE IF NOT EXISTS vocab (
       id TEXT PRIMARY KEY NOT NULL,
       lang TEXT NOT NULL DEFAULT 'en',
-      pack_id TEXT NOT NULL DEFAULT 'builtin_en',
+      level_id TEXT NOT NULL DEFAULT '',
+      pack_id TEXT NOT NULL DEFAULT 'custom',
       word TEXT NOT NULL,
       phonetic TEXT NOT NULL DEFAULT '',
       meaning TEXT NOT NULL,
@@ -72,16 +72,16 @@ export async function initDatabase(): Promise<void> {
       next_review_at INTEGER NOT NULL
     );
     CREATE INDEX IF NOT EXISTS idx_vocab_lang ON vocab(lang);
+    CREATE INDEX IF NOT EXISTS idx_vocab_level ON vocab(level_id);
     CREATE INDEX IF NOT EXISTS idx_vocab_pack ON vocab(pack_id);
-    CREATE INDEX IF NOT EXISTS idx_vocab_review ON vocab(lang, next_review_at);
   `);
 
-  const countRow = await sqliteDb.getFirstAsync(
-    "SELECT COUNT(*) as cnt FROM vocab;"
-  );
-  if (!countRow || Number(countRow.cnt) === 0) {
-    await insertVocabItems(BUILTIN_STARTER_WORDS);
-  }
+  // Bổ sung cột level_id nếu nâng cấp từ bản cũ
+  try {
+    await sqliteDb.execAsync(
+      "ALTER TABLE vocab ADD COLUMN level_id TEXT NOT NULL DEFAULT '';"
+    );
+  } catch {}
 }
 
 export async function getWordsByLang(lang: LangCode): Promise<VocabItem[]> {
@@ -163,11 +163,12 @@ export async function insertVocabItems(items: VocabItem[]): Promise<void> {
     for (const item of items) {
       await sqliteDb.runAsync(
         `INSERT OR REPLACE INTO vocab
-         (id, lang, pack_id, word, phonetic, meaning, detail, category, learned, created_at, srs_level, next_review_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`,
+         (id, lang, level_id, pack_id, word, phonetic, meaning, detail, category, learned, created_at, srs_level, next_review_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);`,
         [
           item.id,
           item.lang,
+          item.levelId || "",
           item.packId,
           item.word,
           item.phonetic,
@@ -187,6 +188,7 @@ export async function insertVocabItems(items: VocabItem[]): Promise<void> {
 export async function installLanguagePack(
   packId: string,
   lang: LangCode,
+  levelId: string,
   rawItems: RemotePackItem[]
 ): Promise<number> {
   await initDatabase();
@@ -206,6 +208,7 @@ export async function installLanguagePack(
     toInsert.push({
       id: `${packId}_${now}_${idx}`,
       lang,
+      levelId,
       packId,
       word: cleanWord,
       phonetic: (raw.phonetic || "").trim(),
@@ -235,57 +238,23 @@ export async function removeLanguagePack(packId: string): Promise<void> {
   await sqliteDb.runAsync("DELETE FROM vocab WHERE pack_id = ?;", [packId]);
 }
 
-export async function updateWordSRS(
-  id: string,
-  rating: "forgot" | "good" | "easy",
-  currentSrsLevel: number
-): Promise<void> {
-  await initDatabase();
-  const nextLevel =
-    rating === "forgot"
-      ? 0
-      : Math.min(currentSrsLevel + (rating === "easy" ? 2 : 1), 5);
-  const learned = nextLevel >= 2;
-  const nextReviewAt =
-    rating === "forgot"
-      ? Date.now()
-      : Date.now() + SRS_INTERVAL_DAYS[nextLevel] * 86400000;
-
-  if (Platform.OS === "web") {
-    const next = (webMemoryCache || []).map((w) =>
-      w.id === id ? { ...w, srsLevel: nextLevel, learned, nextReviewAt } : w
-    );
-    await saveWebCache(next);
-    return;
-  }
-
-  await sqliteDb.runAsync(
-    "UPDATE vocab SET srs_level = ?, learned = ?, next_review_at = ? WHERE id = ?;",
-    [nextLevel, learned ? 1 : 0, nextReviewAt, id]
-  );
-}
-
 export async function toggleWordLearnedInDb(
   id: string,
   nextLearned: boolean
 ): Promise<void> {
   await initDatabase();
-  const nextLevel = nextLearned ? 3 : 0;
-
   if (Platform.OS === "web") {
     const next = (webMemoryCache || []).map((w) =>
-      w.id === id
-        ? { ...w, learned: nextLearned, srsLevel: nextLevel }
-        : w
+      w.id === id ? { ...w, learned: nextLearned } : w
     );
     await saveWebCache(next);
     return;
   }
 
-  await sqliteDb.runAsync(
-    "UPDATE vocab SET learned = ?, srs_level = ? WHERE id = ?;",
-    [nextLearned ? 1 : 0, nextLevel, id]
-  );
+  await sqliteDb.runAsync("UPDATE vocab SET learned = ? WHERE id = ?;", [
+    nextLearned ? 1 : 0,
+    id,
+  ]);
 }
 
 export async function deleteWordFromDb(id: string): Promise<void> {

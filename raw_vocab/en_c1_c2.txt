@@ -1,0 +1,8 @@
+ambiguous | /æmˈbɪɡjuəs/ | mơ hồ, đa nghĩa | (ex.) Avoid **ambiguous** terms in legal contracts. | Học thuật
+catalyst | /ˈkætəlɪst/ | chất xúc tác, động lực thúc đẩy | (ex.) AI acted as a **catalyst** for rapid innovation. | Học thuật
+fluctuate | /ˈflʌktʃueɪt/ | biến động, dao động | (ex.) Crypto prices **fluctuate** wildly every hour. | Học thuật
+mitigate | /ˈmɪtɪɡeɪt/ | giảm thiểu, làm dịu bớt | (ex.) Risk controls help **mitigate** financial losses. | Học thuật
+paradigm | /ˈpærədaɪm/ | mô hình, hệ tư tưởng chuẩn | (ex.) Cloud computing created a new **paradigm**. | Học thuật
+resilient | /rɪˈzɪliənt/ | kiên cường, bền bỉ | (ex.) Small businesses proved remarkably **resilient**. | Học thuật
+substantiate | /səbˈstænʃieɪt/ | chứng minh bằng bằng chứng | (ex.) Please **substantiate** your claim with real metrics. | Học thuật
+viable | /ˈvaɪəbl/ | khả thi, có thể tồn tại | (ex.) Subscription is a **viable** revenue model. | Học thuật

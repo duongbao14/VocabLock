@@ -1,0 +1,72 @@
+[
+  {
+    "word": "accurate",
+    "phonetic": "/ˈækjərət/",
+    "meaning": "chính xác",
+    "detail": "(ex.) Please make sure the data is **accurate** before sending.",
+    "category": "Công việc"
+  },
+  {
+    "word": "collaborate",
+    "phonetic": "/kəˈlæbəreɪt/",
+    "meaning": "hợp tác, cộng tác",
+    "detail": "(ex.) Two teams will **collaborate** on this project.",
+    "category": "Công việc"
+  },
+  {
+    "word": "confidential",
+    "phonetic": "/ˌkɑːnfɪˈdenʃl/",
+    "meaning": "bảo mật, tuyệt mật",
+    "detail": "(ex.) All client records are strictly **confidential**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "deadline",
+    "phonetic": "/ˈdedlaɪn/",
+    "meaning": "hạn chót",
+    "detail": "(ex.) We are working hard to meet Friday's **deadline**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "negotiate",
+    "phonetic": "/nɪˈɡoʊʃieɪt/",
+    "meaning": "đàm phán, thương lượng",
+    "detail": "(ex.) We need to **negotiate** better payment terms.",
+    "category": "Công việc"
+  },
+  {
+    "word": "collateral",
+    "phonetic": "/kəˈlætərəl/",
+    "meaning": "tài sản thế chấp",
+    "detail": "(ex.) The bank asked for property as **collateral**.",
+    "category": "Công việc"
+  },
+  {
+    "word": "deploy",
+    "phonetic": "/dɪˈplɔɪ/",
+    "meaning": "triển khai lên máy chủ",
+    "detail": "(ex.) We will **deploy** the update tonight at midnight.",
+    "category": "Công việc"
+  },
+  {
+    "word": "installment",
+    "phonetic": "/ɪnˈstɔːlmənt/",
+    "meaning": "trả góp, kỳ thanh toán",
+    "detail": "(ex.) You can pay in twelve monthly **installment** plans.",
+    "category": "Công việc"
+  },
+  {
+    "word": "revenue",
+    "phonetic": "/ˈrevənuː/",
+    "meaning": "doanh thu",
+    "detail": "(ex.) Monthly **revenue** grew by twenty percent.",
+    "category": "Công việc"
+  },
+  {
+    "word": "transaction",
+    "phonetic": "/trænˈzækʃn/",
+    "meaning": "giao dịch",
+    "detail": "(ex.) Every **transaction** is logged with a timestamp.",
+    "category": "Công việc"
+  }
+]

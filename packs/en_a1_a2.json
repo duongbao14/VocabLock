@@ -1,0 +1,72 @@
+[
+  {
+    "word": "schedule",
+    "phonetic": "/ˈskedʒuːl/",
+    "meaning": "lịch trình, thời khóa biểu",
+    "detail": "(ex.) Let me check my **schedule** for tomorrow.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "recommend",
+    "phonetic": "/ˌrekəˈmend/",
+    "meaning": "gợi ý, đề xuất",
+    "detail": "(ex.) Can you **recommend** a good local restaurant?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "available",
+    "phonetic": "/əˈveɪləbl/",
+    "meaning": "có sẵn, rảnh rỗi",
+    "detail": "(ex.) Are you **available** for a quick call?",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "convenient",
+    "phonetic": "/kənˈviːniənt/",
+    "meaning": "thuận tiện, tiện lợi",
+    "detail": "(ex.) Online banking is very **convenient**.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "receipt",
+    "phonetic": "/rɪˈsiːt/",
+    "meaning": "hóa đơn, biên lai",
+    "detail": "(ex.) Please keep your **receipt** for warranty.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "confirm",
+    "phonetic": "/kənˈfɜːrm/",
+    "meaning": "xác nhận",
+    "detail": "(ex.) Please **confirm** once you receive the package.",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "experience",
+    "phonetic": "/ɪkˈspɪriəns/",
+    "meaning": "kinh nghiệm, trải nghiệm",
+    "detail": "(ex.) Traveling abroad is a great **experience**.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "improve",
+    "phonetic": "/ɪmˈpruːv/",
+    "meaning": "cải thiện, tiến bộ",
+    "detail": "(ex.) Daily practice will **improve** your memory.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "prepare",
+    "phonetic": "/prɪˈper/",
+    "meaning": "chuẩn bị",
+    "detail": "(ex.) We need to **prepare** documents in advance.",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "solution",
+    "phonetic": "/səˈluːʃn/",
+    "meaning": "giải pháp",
+    "detail": "(ex.) That is a simple and smart **solution**.",
+    "category": "Cơ bản"
+  }
+]

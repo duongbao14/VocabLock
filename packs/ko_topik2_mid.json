@@ -1,0 +1,44 @@
+[
+  {
+    "word": "회의",
+    "phonetic": "hoeui",
+    "meaning": "cuộc họp",
+    "detail": "(ex.) 오전 열 시에 중요한 **회의**가 있어요。(10 giờ sáng có cuộc họp quan trọng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "결정하다",
+    "phonetic": "gyeoljeonghada",
+    "meaning": "quyết định",
+    "detail": "(ex.) 신중하게 생각하고 **결정하다**。(Suy nghĩ cẩn trọng rồi quyết định.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "확인하다",
+    "phonetic": "hwaginhada",
+    "meaning": "xác nhận, kiểm tra",
+    "detail": "(ex.) 입금 내역을 다시 **확인하다**。(Kiểm tra lại lịch sử chuyển khoản.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "성공하다",
+    "phonetic": "seonggonghada",
+    "meaning": "thành công",
+    "detail": "(ex.) 새로운 사업이 크게 **성공하다**。(Dự án mới thành công lớn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "목표",
+    "phonetic": "mokpyo",
+    "meaning": "mục tiêu",
+    "detail": "(ex.) 올해의 **목표**를 달성하다。(Đạt được mục tiêu của năm nay.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "발전하다",
+    "phonetic": "baljeonhada",
+    "meaning": "phát triển",
+    "detail": "(ex.) 기술이 빠르게 **발전하다**。(Công nghệ phát triển nhanh chóng.)",
+    "category": "Học thuật"
+  }
+]

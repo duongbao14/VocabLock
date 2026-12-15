@@ -1,0 +1,44 @@
+[
+  {
+    "word": "仕事",
+    "phonetic": "しごと · shigoto",
+    "meaning": "công việc",
+    "detail": "(ex.) **仕事**が忙しいです。(Công việc đang bận rộn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "会議",
+    "phonetic": "かいぎ · kaigi",
+    "meaning": "cuộc họp",
+    "detail": "(ex.) 午後から重要な**会議**があります。(Từ chiều có cuộc họp quan trọng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "確認",
+    "phonetic": "かくにん · kakunin",
+    "meaning": "xác nhận, kiểm tra",
+    "detail": "(ex.) 内容をもう一度**確認**してください。(Vui lòng kiểm tra lại nội dung.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "連絡",
+    "phonetic": "れんらく · renraku",
+    "meaning": "liên lạc, báo tin",
+    "detail": "(ex.) 後でメールで**連絡**します。(Tôi sẽ liên lạc qua email sau.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "報告",
+    "phonetic": "ほうこく · hōkoku",
+    "meaning": "báo cáo",
+    "detail": "(ex.) 上司に結果を**報告**する。(Báo cáo kết quả cho cấp trên.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "解決",
+    "phonetic": "かいけつ · kaiketsu",
+    "meaning": "giải quyết",
+    "detail": "(ex.) トラブルを早く**解決**する。(Giải quyết sự cố nhanh chóng.)",
+    "category": "Công việc"
+  }
+]

@@ -1,0 +1,10 @@
+accurate | /ˈækjərət/ | chính xác | (ex.) Please make sure the data is **accurate** before sending. | Công việc
+collaborate | /kəˈlæbəreɪt/ | hợp tác, cộng tác | (ex.) Two teams will **collaborate** on this project. | Công việc
+confidential | /ˌkɑːnfɪˈdenʃl/ | bảo mật, tuyệt mật | (ex.) All client records are strictly **confidential**. | Công việc
+deadline | /ˈdedlaɪn/ | hạn chót | (ex.) We are working hard to meet Friday's **deadline**. | Công việc
+negotiate | /nɪˈɡoʊʃieɪt/ | đàm phán, thương lượng | (ex.) We need to **negotiate** better payment terms. | Công việc
+collateral | /kəˈlætərəl/ | tài sản thế chấp | (ex.) The bank asked for property as **collateral**. | Công việc
+deploy | /dɪˈplɔɪ/ | triển khai lên máy chủ | (ex.) We will **deploy** the update tonight at midnight. | Công việc
+installment | /ɪnˈstɔːlmənt/ | trả góp, kỳ thanh toán | (ex.) You can pay in twelve monthly **installment** plans. | Công việc
+revenue | /ˈrevənuː/ | doanh thu | (ex.) Monthly **revenue** grew by twenty percent. | Công việc
+transaction | /trænˈzækʃn/ | giao dịch | (ex.) Every **transaction** is logged with a timestamp. | Công việc

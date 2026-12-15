@@ -1,0 +1,58 @@
+[
+  {
+    "word": "감사합니다",
+    "phonetic": "gamsahamnida",
+    "meaning": "cảm ơn (trang trọng)",
+    "detail": "(ex.) 도와주셔서 정말 **감사합니다**。(Chân thành cảm ơn vì đã giúp đỡ.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "공부하다",
+    "phonetic": "gongbuhada",
+    "meaning": "học tập",
+    "detail": "(ex.) 매일 한국어를 **공부하다**。(Học tiếng Hàn mỗi ngày.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "노력하다",
+    "phonetic": "noryeokhada",
+    "meaning": "nỗ lực, cố gắng",
+    "detail": "(ex.) 꿈을 위해 열심히 **노력하다**。(Nỗ lực hết mình vì ước mơ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "약속",
+    "phonetic": "yaksok",
+    "meaning": "cuộc hẹn, lời hứa",
+    "detail": "(ex.) 오늘 저녁에 친구와 **약속**이 있어요。(Tối nay tôi có hẹn với bạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "봉사 활동",
+    "phonetic": "bongsa hwaldong",
+    "meaning": "hoạt động tình nguyện",
+    "detail": "(ex.) 주말마다 **봉사 활동**에 참여해요。(Mỗi cuối tuần tôi tham gia hoạt động tình nguyện.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "중요하다",
+    "phonetic": "jungyohada",
+    "meaning": "quan trọng",
+    "detail": "(ex.) 안전이 가장 **중요하다**。(An toàn là quan trọng nhất.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "시작하다",
+    "phonetic": "sijakhada",
+    "meaning": "bắt đầu",
+    "detail": "(ex.) 지금 바로 **시작하다**。(Bắt đầu ngay bây giờ.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "기회",
+    "phonetic": "gihoe",
+    "meaning": "cơ hội",
+    "detail": "(ex.) 좋은 **기회**를 놓치지 마세요。(Đừng bỏ lỡ cơ hội tốt.)",
+    "category": "Cơ bản"
+  }
+]

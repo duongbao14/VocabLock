@@ -1,0 +1,58 @@
+[
+  {
+    "word": "学习",
+    "phonetic": "xuéxí",
+    "meaning": "học tập",
+    "detail": "(ex.) 我每天都在**学习**中文。(Ngày nào tôi cũng học tiếng Trung.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "坚持",
+    "phonetic": "jiānchí",
+    "meaning": "kiên trì",
+    "detail": "(ex.) **坚持**就是胜利。(Kiên trì chính là thắng lợi.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "时间",
+    "phonetic": "shíjiān",
+    "meaning": "thời gian",
+    "detail": "(ex.) **时间**就是金钱。(Thời gian chính là tiền bạc.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "重要",
+    "phonetic": "zhòngyào",
+    "meaning": "quan trọng",
+    "detail": "(ex.) 这个决定非常**重要**。(Quyết định này vô cùng quan trọng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "努力",
+    "phonetic": "nǔlì",
+    "meaning": "nỗ lực, chăm chỉ",
+    "detail": "(ex.) 只要**努力**，就一定能做到。(Chỉ cần nỗ lực thì nhất định làm được.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "明白",
+    "phonetic": "míngbai",
+    "meaning": "hiểu rõ",
+    "detail": "(ex.) 我完全**明白**你的意思。(Tôi hoàn toàn hiểu ý của bạn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "安全",
+    "phonetic": "ānquán",
+    "meaning": "an toàn",
+    "detail": "(ex.) 注意**安全**是最重要的。(Chú ý an toàn là điều quan trọng nhất.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "加油",
+    "phonetic": "jiāyóu",
+    "meaning": "cố lên",
+    "detail": "(ex.) 今天的任务也要**加油**哦！(Nhiệm vụ hôm nay cũng phải cố lên nhé!)",
+    "category": "Giao tiếp"
+  }
+]

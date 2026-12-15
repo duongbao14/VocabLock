@@ -1,0 +1,44 @@
+[
+  {
+    "word": "工作",
+    "phonetic": "gōngzuò",
+    "meaning": "công việc, làm việc",
+    "detail": "(ex.) 他在一家科技公司**工作**。(Anh ấy làm việc tại một công ty công nghệ.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "准备",
+    "phonetic": "zhǔnbèi",
+    "meaning": "chuẩn bị",
+    "detail": "(ex.) 我们已经**准备**好了。(Chúng tôi đã chuẩn bị xong rồi.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "机会",
+    "phonetic": "jīhuì",
+    "meaning": "cơ hội",
+    "detail": "(ex.) 这是一个很好的**机会**。(Đây là một cơ hội rất tốt.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "完成",
+    "phonetic": "wánchéng",
+    "meaning": "hoàn thành",
+    "detail": "(ex.) 按时**完成**任务。(Hoàn thành nhiệm vụ đúng hạn.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "确认",
+    "phonetic": "quèren",
+    "meaning": "xác nhận",
+    "detail": "(ex.) 请再次**确认**订单信息。(Vui lòng xác nhận lại thông tin đơn hàng.)",
+    "category": "Công việc"
+  },
+  {
+    "word": "效率",
+    "phonetic": "xiàolǜ",
+    "meaning": "hiệu suất, hiệu quả",
+    "detail": "(ex.) 提高工作**效率**。(Nâng cao hiệu suất công việc.)",
+    "category": "Công việc"
+  }
+]

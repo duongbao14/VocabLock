@@ -1,0 +1,58 @@
+[
+  {
+    "word": "勉強する",
+    "phonetic": "べんきょうする · benkyō suru",
+    "meaning": "học tập",
+    "detail": "(ex.) 毎日日本語を**勉強する**。(Tôi học tiếng Nhật mỗi ngày.)",
+    "category": "Học thuật"
+  },
+  {
+    "word": "食べる",
+    "phonetic": "たべる · taberu",
+    "meaning": "ăn",
+    "detail": "(ex.) 朝ごはんを**食べる**。(Ăn bữa sáng.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "飲む",
+    "phonetic": "のむ · nomu",
+    "meaning": "uống",
+    "detail": "(ex.) コーヒーを**飲む**。(Uống cà phê.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "行く",
+    "phonetic": "いく · iku",
+    "meaning": "đi",
+    "detail": "(ex.) 明日東京へ**行く**。(Ngày mai đi Tokyo.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "時間",
+    "phonetic": "じかん · jikan",
+    "meaning": "thời gian",
+    "detail": "(ex.) 今、**時間**がありますか。(Bây giờ bạn có thời gian không?)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "新しい",
+    "phonetic": "あたらしい · atarashii",
+    "meaning": "mới",
+    "detail": "(ex.) **新しい**アプリを使う。(Dùng ứng dụng mới.)",
+    "category": "Cơ bản"
+  },
+  {
+    "word": "約束",
+    "phonetic": "やくそく · yakusoku",
+    "meaning": "lời hứa, cuộc hẹn",
+    "detail": "(ex.) **約束**の時間を守る。(Giữ đúng giờ hẹn.)",
+    "category": "Giao tiếp"
+  },
+  {
+    "word": "頑張る",
+    "phonetic": "がんばる · ganbaru",
+    "meaning": "cố gắng, nỗ lực",
+    "detail": "(ex.) 目標に向かって**頑張る**。(Cố gắng hướng tới mục tiêu.)",
+    "category": "Giao tiếp"
+  }
+]
