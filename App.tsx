@@ -670,7 +670,10 @@ export default function App() {
     }
   };
 
-  const handleInstallRemotePack = async (pack: LanguagePackMeta) => {
+  const handleInstallRemotePack = async (
+    pack: LanguagePackMeta,
+    isUpdate = false
+  ) => {
     if (downloadingPackId) return;
     setDownloadingPackId(pack.id);
     try {
@@ -689,8 +692,25 @@ export default function App() {
         pack.levelId,
         items
       );
-      playQuizSound("celebrate", soundEnabled);
 
+      if (isUpdate) {
+        await refreshLanguageData(activeLang);
+        if (inserted > 0) {
+          playQuizSound("celebrate", soundEnabled);
+          Alert.alert(
+            "Đã cập nhật giáo trình",
+            `Đã nạp thêm ${inserted} từ mới vào "${pack.titleVi}" và giữ nguyên tiến độ đã thuộc.`
+          );
+        } else {
+          Alert.alert(
+            "Đã là bản mới nhất",
+            `Gói "${pack.titleVi}" hiện không có từ mới hơn trên máy chủ (đã giữ nguyên tiến độ học).`
+          );
+        }
+        return;
+      }
+
+      playQuizSound("celebrate", soundEnabled);
       setActiveLang(pack.lang);
       setTargetLevelId(pack.levelId);
       setCardIndex(0);
@@ -3095,18 +3115,42 @@ export default function App() {
                                   color={theme.green}
                                 />
                                 <Text style={styles.installedText}>
-                                  Đã lưu trong SQLite
+                                  Đã lưu SQLite
                                 </Text>
                               </View>
 
-                              <TouchableOpacity
-                                style={styles.removePackBtn}
-                                onPress={() => handleRemovePack(pack)}
-                              >
-                                <Text style={styles.removePackText}>
-                                  Gỡ gói
-                                </Text>
-                              </TouchableOpacity>
+                              <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
+                                <TouchableOpacity
+                                  style={styles.updatePackBtn}
+                                  disabled={isDownloading}
+                                  onPress={() => handleInstallRemotePack(pack, true)}
+                                >
+                                  {isDownloading ? (
+                                    <ActivityIndicator size="small" color={theme.primary} />
+                                  ) : (
+                                    <>
+                                      <Ionicons
+                                        name="sync-outline"
+                                        size={14}
+                                        color={theme.primary}
+                                      />
+                                      <Text style={styles.updatePackText}>
+                                        Cập nhật
+                                      </Text>
+                                    </>
+                                  )}
+                                </TouchableOpacity>
+
+                                <TouchableOpacity
+                                  style={styles.removePackBtn}
+                                  disabled={isDownloading}
+                                  onPress={() => handleRemovePack(pack)}
+                                >
+                                  <Text style={styles.removePackText}>
+                                    Gỡ gói
+                                  </Text>
+                                </TouchableOpacity>
+                              </View>
                             </>
                           ) : (
                             <TouchableOpacity
@@ -4628,6 +4672,18 @@ function createStyles(theme: ThemePalette, isDark: boolean) {
       paddingVertical: 6,
       borderRadius: 10,
     },
+    updatePackBtn: {
+      flexDirection: "row",
+      alignItems: "center",
+      gap: 4,
+      backgroundColor: theme.primarySoft,
+      paddingHorizontal: 11,
+      paddingVertical: 6,
+      borderRadius: 10,
+      borderWidth: 1,
+      borderColor: theme.primaryBorder,
+    },
+    updatePackText: { color: theme.primary, fontSize: 12, fontWeight: "700" },
     removePackText: { color: theme.red, fontSize: 12, fontWeight: "700" },
     downloadPackBtn: {
       flex: 1,
